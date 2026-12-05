@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Tải phụ đề JSON",
+  "version": "1.0.0",
+  "description": "Gom phụ đề trên trang thành file JSON [{ idx, src, tr }].",
+  "permissions": ["activeTab", "scripting", "downloads", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Tải phụ đề JSON" }
+}

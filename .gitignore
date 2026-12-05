@@ -1,0 +1,3 @@
+# Phụ đề phim có bản quyền: chỉ giữ ở máy
+*.json
+!extension/manifest.json

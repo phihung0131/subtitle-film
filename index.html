@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Học tiếng Anh qua phụ đề</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1c2230; --muted:#667085; --line:#e3e6ec; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#11141a; --card:#1a1f29; --text:#e6e9ef; --muted:#98a2b3; --line:#2b3240; --accent:#6ea8fe; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui,sans-serif; }
+  header { position:sticky; top:0; z-index:1; background:var(--card); border-bottom:1px solid var(--line); padding:10px 16px; }
+  .bar { max-width:820px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  button, select, input { font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:6px 10px; }
+  button { cursor:pointer; }
+  button.on { border-color:var(--accent); color:var(--accent); }
+  #file { display:none; }
+  #search { flex:1; min-width:160px; }
+  #list { max-width:820px; margin:16px auto; padding:0 16px; }
+  .row { display:flex; gap:10px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:8px; content-visibility:auto; contain-intrinsic-size:auto 76px; }
+  .num { color:var(--muted); font-size:12px; min-width:36px; padding-top:4px; }
+  .body { flex:1; min-width:0; overflow-wrap:anywhere; }
+  .src { font-size:17px; }
+  .tr { color:var(--muted); }
+  .hide-src .src, .hide-tr .tr { filter:blur(6px); cursor:pointer; user-select:none; }
+  .row .shown { filter:none !important; }
+  .act { display:flex; gap:4px; align-items:flex-start; }
+  .act button { padding:2px 8px; }
+  .empty { text-align:center; color:var(--muted); padding:60px 16px; border:2px dashed var(--line); border-radius:12px; }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <button id="open">Mở file JSON</button>
+  <input id="file" type="file" accept=".json,application/json" multiple>
+  <select id="library" aria-label="File đã mở"></select>
+  <button id="remove" title="Xóa file này khỏi trình duyệt">Xóa</button>
+  <input id="search" type="search" placeholder="Tìm tiếng Anh hoặc tiếng Việt">
+  <button id="hideSrc">Ẩn tiếng Anh</button>
+  <button id="hideTr">Ẩn tiếng Việt</button>
+  <button id="onlyStar">Chỉ câu đã lưu ★</button>
+  <select id="rate" aria-label="Tốc độ đọc"><option value="0.6">0.6x</option><option value="0.8">0.8x</option><option value="1" selected>1x</option></select>
+  <span id="count"></span>
+</div></header>
+<main id="list"></main>
+<script>
+const $ = (id) => document.getElementById(id);
+let db, current = null, onlyStar = false;
+
+const openDb = () => new Promise((res, rej) => {
+  const r = indexedDB.open('subtitle-film', 1);
+  r.onupgradeneeded = () => r.result.createObjectStore('files', { keyPath: 'name' });
+  r.onsuccess = () => res(r.result);
+  r.onerror = () => rej(r.error);
+});
+const tx = (mode, fn) => new Promise((res, rej) => {
+  const t = db.transaction('files', mode);
+  const r = fn(t.objectStore('files'));
+  t.oncomplete = () => res(r.result);
+  t.onerror = () => rej(t.error);
+});
+const save = () => tx('readwrite', (s) => s.put(current)).catch((e) => alert('Không lưu được: ' + e.message));
+const remember = (name) => { try { localStorage.setItem('last', name); } catch {} };
+
+function parse(text) {
+  const data = JSON.parse(text);
+  if (!Array.isArray(data)) throw new Error('JSON phải là một mảng');
+  const rows = data.filter((x) => x && (x.src || x.tr))
+    .map((x, i) => ({ idx: x.idx ?? i + 1, src: String(x.src ?? ''), tr: String(x.tr ?? '') }));
+  if (!rows.length) throw new Error('Không có dòng nào có "src" hoặc "tr"');
+  return rows;
+}
+
+async function addFiles(files) {
+  for (const f of files) {
+    try {
+      const rows = parse(await f.text());
+      const old = await tx('readonly', (s) => s.get(f.name));
+      current = { name: f.name, rows, stars: old?.stars ?? [] };
+      await save();
+      remember(f.name);
+    } catch (e) { alert(f.name + ': ' + e.message); }
+  }
+  await refreshLibrary();
+}
+
+async function refreshLibrary(name = current?.name) {
+  const names = await tx('readonly', (s) => s.getAllKeys());
+  $('library').replaceChildren(...names.map((n) => new Option(n, n)));
+  $('library').hidden = $('remove').hidden = !names.length;
+  const pick = names.includes(name) ? name : names[0];
+  current = pick ? await tx('readonly', (s) => s.get(pick)) : null;
+  if (pick) $('library').value = pick;
+  render();
+}
+
+const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function speak(text) {
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = Number($('rate').value);
+  speechSynthesis.speak(u);
+}
+
+function render() {
+  const list = $('list');
+  if (!current) {
+    $('count').textContent = '';
+    list.replaceChildren(el('div', 'empty', 'Bấm "Mở file JSON" hoặc kéo thả file vào đây. Định dạng: [{ "idx", "src", "tr" }]. File chỉ lưu trong trình duyệt của bạn.'));
+    return;
+  }
+  const q = $('search').value.trim().toLowerCase();
+  const stars = new Set(current.stars);
+  const rows = current.rows.filter((r) => (!onlyStar || stars.has(r.idx)) && (!q || (r.src + '\n' + r.tr).toLowerCase().includes(q)));
+  $('count').textContent = rows.length + '/' + current.rows.length + ' câu';
+  list.replaceChildren(...rows.map((r) => {
+    const row = el('div', 'row'), body = el('div', 'body'), act = el('div', 'act');
+    const src = el('div', 'src', r.src), tr = el('div', 'tr', r.tr);
+    for (const x of [src, tr]) x.onclick = () => x.classList.toggle('shown');
+    const say = el('button', '', '🔊'); say.title = 'Nghe'; say.onclick = () => speak(r.src);
+    const star = el('button', stars.has(r.idx) ? 'on' : '', stars.has(r.idx) ? '★' : '☆'); star.title = 'Lưu câu';
+    star.onclick = async () => {
+      const s = new Set(current.stars);
+      s.has(r.idx) ? s.delete(r.idx) : s.add(r.idx);
+      current.stars = [...s];
+      await save();
+      if (onlyStar) return render();
+      star.className = s.has(r.idx) ? 'on' : '';
+      star.textContent = s.has(r.idx) ? '★' : '☆';
+      stars.has(r.idx) ? stars.delete(r.idx) : stars.add(r.idx);
+    };
+    body.append(src, tr); act.append(say, star);
+    row.append(el('div', 'num', r.idx), body, act);
+    return row;
+  }));
+}
+
+function toggle(btn, cls) {
+  const on = $('list').classList.toggle(cls);
+  btn.classList.toggle('on', on);
+  document.querySelectorAll('.shown').forEach((e) => e.classList.remove('shown'));
+}
+
+$('open').onclick = () => $('file').click();
+$('file').onchange = async (e) => { await addFiles([...e.target.files]); e.target.value = ''; };
+$('library').onchange = (e) => { remember(e.target.value); refreshLibrary(e.target.value); scrollTo(0, 0); };
+$('remove').onclick = async () => {
+  if (!confirm('Xóa "' + current.name + '" và các câu đã lưu khỏi trình duyệt?')) return;
+  await tx('readwrite', (s) => s.delete(current.name));
+  current = null;
+  refreshLibrary();
+};
+$('search').oninput = render;
+$('hideSrc').onclick = (e) => toggle(e.target, 'hide-src');
+$('hideTr').onclick = (e) => toggle(e.target, 'hide-tr');
+$('onlyStar').onclick = (e) => { onlyStar = !onlyStar; e.target.classList.toggle('on', onlyStar); render(); };
+addEventListener('dragover', (e) => e.preventDefault());
+addEventListener('drop', (e) => { e.preventDefault(); addFiles([...e.dataTransfer.files]); });
+
+openDb().then((d) => {
+  db = d;
+  let last; try { last = localStorage.getItem('last'); } catch {}
+  refreshLibrary(last);
+}).catch((e) => { $('list').textContent = 'Trình duyệt không cho dùng IndexedDB: ' + e.message; });
+</script>
+</body>
+</html>

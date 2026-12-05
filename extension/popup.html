@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<style>
+  body { width:260px; font:14px system-ui,sans-serif; margin:12px; }
+  label { display:block; margin-bottom:8px; }
+  input[type=text] { width:100%; box-sizing:border-box; padding:6px; margin-top:4px; }
+  button { width:100%; padding:8px; cursor:pointer; }
+</style>
+</head>
+<body>
+  <label>Tên file<input id="name" type="text" value="phu-de.json"></label>
+  <label><input id="scroll" type="checkbox" checked> Tự cuộn để lấy hết các dòng</label>
+  <label><input id="saveAs" type="checkbox" checked> Hỏi nơi lưu</label>
+  <button id="go">Tải phụ đề</button>
+  <p id="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
