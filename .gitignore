@@ -1,3 +1,4 @@
-# Phụ đề phim có bản quyền: chỉ giữ ở máy
+# JSON ở thư mục gốc chỉ giữ ở máy; JSON đưa lên web đặt trong data/
 *.json
 !extension/manifest.json
+!data/*.json

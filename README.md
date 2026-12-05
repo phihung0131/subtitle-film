@@ -16,6 +16,10 @@ Mở `index.html` hoặc bản GitHub Pages, rồi bấm **Mở file JSON** (ho�
 [{ "idx": 1, "src": "Hello.", "tr": "Xin chào." }]
 ```
 
+## Thêm phim vào web
+
+Chép file JSON vào `data/`, thêm tên file vào `data/index.json`, rồi commit và push.
+
 ## Extension (Chrome / Edge)
 
 1. Mở `chrome://extensions`, bật **Developer mode**.

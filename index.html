@@ -45,7 +45,7 @@
 <main id="list"></main>
 <script>
 const $ = (id) => document.getElementById(id);
-let db, current = null, onlyStar = false;
+let db, current = null, onlyStar = false, webFiles = [];
 
 const openDb = () => new Promise((res, rej) => {
   const r = indexedDB.open('subtitle-film', 1);
@@ -84,13 +84,35 @@ async function addFiles(files) {
   await refreshLibrary();
 }
 
+async function loadWeb(key) {
+  const res = await fetch('data/' + encodeURIComponent(key.slice(4)), { cache: 'no-cache' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const rows = parse(await res.text());
+  const old = await tx('readonly', (s) => s.get(key));
+  return { name: key, rows, stars: old?.stars ?? [] };
+}
+
 async function refreshLibrary(name = current?.name) {
-  const names = await tx('readonly', (s) => s.getAllKeys());
-  $('library').replaceChildren(...names.map((n) => new Option(n, n)));
-  $('library').hidden = $('remove').hidden = !names.length;
-  const pick = names.includes(name) ? name : names[0];
-  current = pick ? await tx('readonly', (s) => s.get(pick)) : null;
+  const local = (await tx('readonly', (s) => s.getAllKeys())).filter((n) => !n.startsWith('web:'));
+  const web = webFiles.map((n) => 'web:' + n);
+  const group = (label, keys) => {
+    const g = document.createElement('optgroup');
+    g.label = label;
+    g.append(...keys.map((k) => new Option(k.replace(/^web:/, ''), k)));
+    return g;
+  };
+  $('library').replaceChildren(...[['Có sẵn trên web', web], ['Từ máy của bạn', local]].filter(([, k]) => k.length).map(([l, k]) => group(l, k)));
+  const all = [...web, ...local];
+  const pick = all.includes(name) ? name : all[0];
+  $('library').hidden = !pick;
+  $('remove').hidden = !pick || pick.startsWith('web:');
   if (pick) $('library').value = pick;
+  try {
+    current = !pick ? null : pick.startsWith('web:') ? await loadWeb(pick) : await tx('readonly', (s) => s.get(pick));
+  } catch (e) {
+    current = null;
+    alert('Không tải được ' + pick.slice(4) + ': ' + e.message);
+  }
   render();
 }
 
@@ -162,7 +184,10 @@ addEventListener('drop', (e) => { e.preventDefault(); addFiles([...e.dataTransfe
 openDb().then((d) => {
   db = d;
   let last; try { last = localStorage.getItem('last'); } catch {}
-  refreshLibrary(last);
+  return fetch('data/index.json', { cache: 'no-cache' })
+    .then((r) => (r.ok ? r.json() : []))
+    .catch(() => []) // mở bằng file:// thì không đọc được thư mục data
+    .then((files) => { webFiles = files; return refreshLibrary(last); });
 }).catch((e) => { $('list').textContent = 'Trình duyệt không cho dùng IndexedDB: ' + e.message; });
 </script>
 </body>
