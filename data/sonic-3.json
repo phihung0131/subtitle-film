@@ -1,0 +1,6412 @@
+[
+  {
+    "idx": 22,
+    "src": "-Oh, yes! You got donuts. -I already ate all the Boston Cream.",
+    "tr": "Tuyệt vời! Anh có donut. Tôi ăn hết vị kem sô-cô-la rồi."
+  },
+  {
+    "idx": 23,
+    "src": "Kyle!",
+    "tr": "Kyle!"
+  },
+  {
+    "idx": 24,
+    "src": "This place gives me the creeps.",
+    "tr": "Nơi này làm tôi nổi da gà."
+  },
+  {
+    "idx": 25,
+    "src": "Relax. That popsicle hasn’t moved in 50 years.",
+    "tr": "Thoải mái đi. Cây kem lạnh đó không nhúc nhích 50 năm rồi."
+  },
+  {
+    "idx": 26,
+    "src": "-Is that normal? -No.",
+    "tr": "Có bình thường không vậy?"
+  },
+  {
+    "idx": 27,
+    "src": "-Someone’s hacking the system. -What?",
+    "tr": "- Có kẻ xâm nhập hệ thống. - Sao?"
+  },
+  {
+    "idx": 28,
+    "src": "The containment tank is destabilizing. He’s waking up.",
+    "tr": "Bể chứa đang mất ổn định. Hắn đang sống dậy."
+  },
+  {
+    "idx": 29,
+    "src": "-We need more guys. -That is all the guys.",
+    "tr": "Cần thêm người. Có chừng đó người thôi."
+  },
+  {
+    "idx": 30,
+    "src": "- -Wait a second.",
+    "tr": "Đợt chút đã. Tôi tưởng bọn mình đi trượt máng."
+  },
+  {
+    "idx": 31,
+    "src": "I thought we were going tubing.",
+    "tr": "Đợt chút đã. Tôi tưởng bọn mình đi trượt máng."
+  },
+  {
+    "idx": 32,
+    "src": "Hold on, hold on. Is this a race?",
+    "tr": "Ủa khoan. Đừng nói là đua nha?"
+  },
+  {
+    "idx": 33,
+    "src": "You’re going down!",
+    "tr": "Anh sẽ bại trận!"
+  },
+  {
+    "idx": 34,
+    "src": "It is my destiny to claim the throne of Family Champion, Hedgehog.",
+    "tr": "Định mệnh của tôi là chiếm lấy ngôi vị Vô Địch Gia Đình, nhím à."
+  },
+  {
+    "idx": 35,
+    "src": "Cute.",
+    "tr": "Dễ thương."
+  },
+  {
+    "idx": 36,
+    "src": "Are you sure you want to challenge the fastest creature in the universe?",
+    "tr": "Dữ. Hai cậu muốn đua với sinh vật nhanh nhất vũ trụ thật sao?"
+  },
+  {
+    "idx": 37,
+    "src": "I mean, that’s kind of my whole brand.",
+    "tr": "Đó là thương hiệu của tôi á."
+  },
+  {
+    "idx": 38,
+    "src": "-Okay, Tom and Maddie, count us down. -Right!",
+    "tr": "Được rồi, Tom và Maddie, - đếm ngược đi. - Được."
+  },
+  {
+    "idx": 39,
+    "src": "Don’t worry, a little sibling rivalry is healthy.",
+    "tr": "Đừng lo, anh chị em cạnh tranh lành mạnh. Anh và các anh của anh chơi trò này hoài."
+  },
+  {
+    "idx": 40,
+    "src": "Me and my brothers used to do this kind of thing all the time.",
+    "tr": "Đừng lo, anh chị em cạnh tranh lành mạnh. Anh và các anh của anh chơi trò này hoài."
+  },
+  {
+    "idx": 41,
+    "src": "Tom, your brothers are lunatics and neither of them were born",
+    "tr": "Các anh của anh bị khùng và không ai trong số họ có sức mạnh"
+  },
+  {
+    "idx": 42,
+    "src": "with the power to trigger a global cataclysmic event, so.",
+    "tr": "gây ra sự kiện có tính khủng hoảng toàn cầu."
+  },
+  {
+    "idx": 43,
+    "src": "That’s a fair point. Did you hear that, boys?",
+    "tr": "Luận điểm hay đó. Mấy nhóc nghe chứ?"
+  },
+  {
+    "idx": 44,
+    "src": "No cataclysmic events, okay? Let’s keep this cataclysmic-less.",
+    "tr": "Không gây sự kiện toàn cầu, nhé? Vừa vừa nhỏ nhỏ thôi."
+  },
+  {
+    "idx": 45,
+    "src": "-Ten-four! -Understood, Lord of the Donuts.",
+    "tr": "- Nghe rõ! - Rõ, thưa Chúa tể Bánh donut."
+  },
+  {
+    "idx": 46,
+    "src": "Then on your marks, get set… go!",
+    "tr": "Vậy hãy vào vị trí, sẵn sàng, chạy!"
+  },
+  {
+    "idx": 47,
+    "src": "And way out in front, to the surprise of absolutely no one,",
+    "tr": "Và ở đằng trước, không nằm ngoài dự đoán của tất cả mọi người,"
+  },
+  {
+    "idx": 48,
+    "src": "it’s the Blue Blur, the Red-Shoed Rocket,",
+    "tr": "chính là Đám Mây Xanh, Tên Lửa Mang Giày Đỏ,"
+  },
+  {
+    "idx": 49,
+    "src": "-the one, the only-- - Come on, Sonic!",
+    "tr": "- duy nhất, không bản sao… - Thôi nào, Sonic!"
+  },
+  {
+    "idx": 50,
+    "src": "-Catch up! Yeah! -",
+    "tr": "Bắt kịp đi!"
+  },
+  {
+    "idx": 51,
+    "src": "-What in the what, now? -I am also defeating you, Hedgehog!",
+    "tr": "- Cái gì vậy nè? - Tôi cũng đánh bại cậu đây, nhím!"
+  },
+  {
+    "idx": 52,
+    "src": "Seriously? All right, you know what? Time to light the afterburners.",
+    "tr": "Thật hả? Được rồi, biết gì không? Đã đến lúc tăng tốc."
+  },
+  {
+    "idx": 53,
+    "src": "Look! It’s a bird! It’s a plane!",
+    "tr": "Nhìn kìa! Một con chim! Một chiếc máy bay!"
+  },
+  {
+    "idx": 54,
+    "src": "It’s Air Hedgehog!",
+    "tr": "Máy bay nhím!"
+  },
+  {
+    "idx": 55,
+    "src": "Ninety-nine red balloons Floatin' in the summer sky",
+    "tr": "Chín mươi chín quả bóng bay đỏ rực trên bầu trời mùa hè"
+  },
+  {
+    "idx": 56,
+    "src": "The war machine, it springs to life Opens up one eager eye",
+    "tr": "Cỗ máy chiến tranh, nó trỗi dậy, mở một con mắt háo hức"
+  },
+  {
+    "idx": 57,
+    "src": "And focusin' it on the sky As ninety-nine red balloons go by",
+    "tr": "Đích"
+  },
+  {
+    "idx": 58,
+    "src": "Yes! I did it! I…",
+    "tr": "Tuyệt! Mình thắng rồi! Mình…"
+  },
+  {
+    "idx": 59,
+    "src": "…lost? How is that even possible? I do not lose.",
+    "tr": "thua sao? Sao lại thế được? Tôi không thua."
+  },
+  {
+    "idx": 60,
+    "src": "I am also defeating you, Hedgehog.",
+    "tr": "Tôi cũng đánh bại cậu đây, nhím!"
+  },
+  {
+    "idx": 61,
+    "src": "Okay, okay, I get it, man. No need to rub it in.",
+    "tr": "Rồi, rồi. Hiểu rồi. Không cần xát muối như thế."
+  },
+  {
+    "idx": 62,
+    "src": "Come on, Sonic! Catch up! Yeah!",
+    "tr": "Thôi nào, Sonic! Bắt kịp đi!"
+  },
+  {
+    "idx": 63,
+    "src": "Wait, what’s going on?",
+    "tr": "Khoan, có chuyện gì đây?"
+  },
+  {
+    "idx": 64,
+    "src": "Why are you guys acting like…",
+    "tr": "Sao các cậu lại hành động như"
+  },
+  {
+    "idx": 65,
+    "src": "holograms!",
+    "tr": "hình chiếu ảo!"
+  },
+  {
+    "idx": 66,
+    "src": "Which means, I remain the undefeated speed champion of all time!",
+    "tr": "Có nghĩa mình vẫn là nhà vô địch tốc độ bất khả chiến bại mọi thời đại!"
+  },
+  {
+    "idx": 67,
+    "src": "Yes! And the crowd goes wild! But also, what’s going on?",
+    "tr": "Đúng vậy! Và khán giả như phát điên! Nhưng mà chuyện gì đang xảy ra vậy?"
+  },
+  {
+    "idx": 68,
+    "src": "Surprise!",
+    "tr": "Bất ngờ chưa! Mừng ngày hạ Phàm"
+  },
+  {
+    "idx": 69,
+    "src": "But wait a sec, you guys… …what is all this?",
+    "tr": "Nhưng khoan đã, cả nhà, chuyện này là sao?"
+  },
+  {
+    "idx": 70,
+    "src": "\"Happy Be Arthur Day\"?",
+    "tr": "Mừng Ngày Hạ Phà…?"
+  },
+  {
+    "idx": 71,
+    "src": "Oh, it’s \"Happy B-Earth-Day.\"",
+    "tr": "À, đó là Mừng Ngày Hạ Phàm."
+  },
+  {
+    "idx": 72,
+    "src": "Today’s the anniversary of the day you came to Earth, bud.",
+    "tr": "Hôm nay là kỷ niệm ngày con đến với Trái Đất."
+  },
+  {
+    "idx": 73,
+    "src": "It’s your \"Earth Day Birthday.\"",
+    "tr": "Là kỷ niệm \"Ngày Hạ Phàm\" của con."
+  },
+  {
+    "idx": 74,
+    "src": "So, the race was just a distraction, which I totally didn’t fall for,",
+    "tr": "Vậy cuộc đua là chỉ để đánh lạc hướng…"
+  },
+  {
+    "idx": 75,
+    "src": "by the way, good try, though, so you could throw a party for me?",
+    "tr": "Mà con không hề bị mắc bẫy đâu nha. Cũng có cố gắng đó. …để cả nhà tổ chức tiệc cho con hả?"
+  },
+  {
+    "idx": 76,
+    "src": "Today, we honor you, Hedgehog.",
+    "tr": "Hôm nay, cả nhà chúc mừng cậu, nhím."
+  },
+  {
+    "idx": 77,
+    "src": "If it wasn’t for you, none of us would be here right now.",
+    "tr": "Nếu không nhờ cậu, sẽ không ai trong bọn tôi có mặt ở đây."
+  },
+  {
+    "idx": 78,
+    "src": "The boys are right, bud.",
+    "tr": "Mấy đứa nói đúng đó, bạn nhỏ."
+  },
+  {
+    "idx": 79,
+    "src": "You know, the day you came to this planet is the day all our lives changed forever.",
+    "tr": "Ngày con đến với hành tinh này là ngày cuộc sống của chúng ta thay đổi."
+  },
+  {
+    "idx": 80,
+    "src": "And we became a family.",
+    "tr": "Và chúng ta trở thành một nhà."
+  },
+  {
+    "idx": 81,
+    "src": "You stole my hoomans.",
+    "tr": "Các cậu cướp sen của tôi."
+  },
+  {
+    "idx": 82,
+    "src": "You guys, I don’t… I don’t know what to say.",
+    "tr": "Cả nhà, con không biết nói gì luôn."
+  },
+  {
+    "idx": 83,
+    "src": "Except… let’s party!",
+    "tr": "Ngoại trừ… mở tiệc thôi!"
+  },
+  {
+    "idx": 84,
+    "src": "- All right! - Yeah!",
+    "tr": "- Đúng vậy! - Phải!"
+  },
+  {
+    "idx": 85,
+    "src": "It’s now on",
+    "tr": "Quẩy đến khi trời hừng sáng thôi!"
+  },
+  {
+    "idx": 86,
+    "src": "-till the break of dawn! - Toga! Toga!",
+    "tr": "Quẩy đến khi trời hừng sáng thôi!"
+  },
+  {
+    "idx": 87,
+    "src": "Thanks for the surprise party. It really means a lot to me.",
+    "tr": "Cảm ơn vì tiệc bất ngờ. Bữa tiệc có ý nghĩa với con lắm."
+  },
+  {
+    "idx": 88,
+    "src": "Ah, you deserve it, pal.",
+    "tr": "Con xứng đáng mà, anh bạn."
+  },
+  {
+    "idx": 89,
+    "src": "No way. Is that…",
+    "tr": "Không thể nào. Đó là…?"
+  },
+  {
+    "idx": 90,
+    "src": "What? Dude… Could you just for once walk at my speed?",
+    "tr": "Hả? Nhóc, con có thể đi cùng tốc độ với ba không?"
+  },
+  {
+    "idx": 91,
+    "src": "Whoa. Sonic!",
+    "tr": "Sonic!"
+  },
+  {
+    "idx": 92,
+    "src": "-This is your-- -Yep. My old cave.",
+    "tr": "- Đây chính là… - Phải. Cái hang cũ của con."
+  },
+  {
+    "idx": 93,
+    "src": "Oh, man. I can’t believe this is where you lived all those years.",
+    "tr": "Ôi, trời. Không thể tin đây là nơi con sống ngần ấy năm."
+  },
+  {
+    "idx": 94,
+    "src": "Hey-hey! My state-of-the-art security system!",
+    "tr": "Nè! Hệ thống an ninh tối tân của con!"
+  },
+  {
+    "idx": 95,
+    "src": "Still works.",
+    "tr": "Vẫn còn hoạt động."
+  },
+  {
+    "idx": 96,
+    "src": "Hey, bud.",
+    "tr": "Này, anh bạn."
+  },
+  {
+    "idx": 97,
+    "src": "What’s this?",
+    "tr": "Cái gì đây?"
+  },
+  {
+    "idx": 98,
+    "src": "Wow. You know, I drew that on my first night on Earth.",
+    "tr": "Chà. Con đã vẽ nó vào đêm đầu tiên trên trái đất."
+  },
+  {
+    "idx": 99,
+    "src": "I wanted to remember where I came from.",
+    "tr": "Con muốn nhớ về cội nguồn của mình."
+  },
+  {
+    "idx": 100,
+    "src": "I still miss her.",
+    "tr": "Con vẫn nhớ mẹ."
+  },
+  {
+    "idx": 101,
+    "src": "You think Longclaw would be proud of me?",
+    "tr": "Ba nghĩ mẹ Longclaw tự hào về con chứ?"
+  },
+  {
+    "idx": 102,
+    "src": "I know she would, pal.",
+    "tr": "Chắc chắn rồi, con."
+  },
+  {
+    "idx": 103,
+    "src": "Because even though you lost her at such a young age…",
+    "tr": "Bởi ngay cả khi mất mẹ từ lúc rất nhỏ,"
+  },
+  {
+    "idx": 104,
+    "src": "you didn’t let your pain change who you are…",
+    "tr": "con đã không để nỗi đau thay đổi con người mình"
+  },
+  {
+    "idx": 105,
+    "src": "in here.",
+    "tr": "ở đây."
+  },
+  {
+    "idx": 106,
+    "src": "-Yeah. In my lungs. -",
+    "tr": "Đúng. Ở trong phổi con."
+  },
+  {
+    "idx": 107,
+    "src": "-Or your heart. -Heart, right.",
+    "tr": "Hoặc trong tim."
+  },
+  {
+    "idx": 108,
+    "src": "Yeah, makes more sense. Not lungs, heart.",
+    "tr": "Tim, đúng vậy. Nghe có lý hơn. Không phải phổi, mà là tim."
+  },
+  {
+    "idx": 109,
+    "src": "That’s the thing about life, Sonic, it’s all about the choices we make.",
+    "tr": "Đó chính là cuộc sống đó, Sonic. Tất cả đều do chúng ta chọn lựa."
+  },
+  {
+    "idx": 110,
+    "src": "You’re gonna make some good ones and, knowing you,",
+    "tr": "Con sẽ có những chọn lựa đúng đắn"
+  },
+  {
+    "idx": 111,
+    "src": "you’re gonna make some bad ones, but…",
+    "tr": "và vì ba hiểu con, nên con sẽ có những chọn lựa tầm bậy."
+  },
+  {
+    "idx": 112,
+    "src": "as long as you remember to listen to your heart,",
+    "tr": "miễn là lắng nghe con tim mách bảo,"
+  },
+  {
+    "idx": 113,
+    "src": "you’re gonna make the right choice when it matters the most.",
+    "tr": "con sẽ có lựa chọn đúng đắn lúc quan trọng nhất."
+  },
+  {
+    "idx": 114,
+    "src": "Thanks. I don’t know what I’d do without you.",
+    "tr": "Cảm ơn ba. Không có ba, con không biết sao luôn."
+  },
+  {
+    "idx": 115,
+    "src": "I’d probably be a totally different Hedgehog.",
+    "tr": "Con chắc chắn sẽ trở thành một chú nhím hoàn toàn khác."
+  },
+  {
+    "idx": 116,
+    "src": "2024?",
+    "tr": "Năm 2024 ư?"
+  },
+  {
+    "idx": 117,
+    "src": "I’ve been trapped for 50 years?",
+    "tr": "Mình đã bị giam giữ 50 năm sao?"
+  },
+  {
+    "idx": 118,
+    "src": "- Move, move! - Take positions!",
+    "tr": "- Đi, đi! - Vào vị trí!"
+  },
+  {
+    "idx": 119,
+    "src": "- - Get on the ground now!",
+    "tr": "Nằm xuống đất ngay!"
+  },
+  {
+    "idx": 120,
+    "src": "- - We’ve got you surrounded!",
+    "tr": "Ngươi đã bị bao vây!"
+  },
+  {
+    "idx": 121,
+    "src": "-Why won’t you leave me alone? - Take him down!",
+    "tr": "Sao các người không để ta yên? Bắn hạ nó!"
+  },
+  {
+    "idx": 122,
+    "src": "I have dishonored my marshmallow.",
+    "tr": "Tôi đã làm hổ thẹn cục kẹo bông rồi."
+  },
+  {
+    "idx": 123,
+    "src": "It’s really just a question of temperature and distance.",
+    "tr": "Vấn đề chỉ là nhiệt độ và khoảng cách."
+  },
+  {
+    "idx": 124,
+    "src": "It’s not a competition.",
+    "tr": "Có phải thi đâu."
+  },
+  {
+    "idx": 125,
+    "src": "This is so nice.",
+    "tr": "Dễ chịu thật đó."
+  },
+  {
+    "idx": 126,
+    "src": "-Peace. -Quiet.",
+    "tr": "- Bình yên. - Tĩnh lặng."
+  },
+  {
+    "idx": 127,
+    "src": "-Finally. - Finally!",
+    "tr": "Sau bao ngày. Sau bao ngày!"
+  },
+  {
+    "idx": 128,
+    "src": "Hey! We’re trying to have a family moment down here!",
+    "tr": "Này! Gia đình người ta đang đầm ấm ở dưới này!"
+  },
+  {
+    "idx": 129,
+    "src": "-What did we do? -Or what did they do?",
+    "tr": "- Ta đã làm chuyện gì? - Hoặc chúng đã làm chuyện gì?"
+  },
+  {
+    "idx": 130,
+    "src": "-What did you do? -I don’t know. I do a lot of stuff.",
+    "tr": "- Cậu đã làm gì? - Không biết. Tôi làm nhiều lắm."
+  },
+  {
+    "idx": 131,
+    "src": "Mr. and Mrs. Wachowski.",
+    "tr": "Ông bà Wachowski."
+  },
+  {
+    "idx": 132,
+    "src": "-Aliens. -\"Aliens\"? Excuse me?",
+    "tr": "Sinh vật ngoài hành tinh. \"Sinh vật ngoài hành tinh?\" Sao cơ?"
+  },
+  {
+    "idx": 133,
+    "src": "It’s not like we’re from different planet--",
+    "tr": "Đâu phải bọn tôi đến từ hành tinh khác… À, đúng vậy."
+  },
+  {
+    "idx": 134,
+    "src": "Oh, yeah, we are. I guess we are aliens.",
+    "tr": "Có lẽ chúng tôi đến từ ngoài hành tinh. Mời nói tiếp."
+  },
+  {
+    "idx": 135,
+    "src": "-Please continue. -I’m Director Rockwell.",
+    "tr": "Có lẽ chúng tôi đến từ ngoài hành tinh. Mời nói tiếp. Tôi là Giám đốc Rockwell."
+  },
+  {
+    "idx": 136,
+    "src": "There is a very dangerous situation unfolding right now in Tokyo.",
+    "tr": "Có một tình huống rất nguy hiểm đang diễn ra ngay lúc này ở Tokyo."
+  },
+  {
+    "idx": 137,
+    "src": "Commander Walters is requesting Team Sonic’s immediate assistance.",
+    "tr": "Tư lệnh Walters muốn triệu hồi Đội Sonic đến ứng cứu ngay lập tức."
+  },
+  {
+    "idx": 138,
+    "src": "-\"Team Sonic\"? Who picked that name? -Love it! Ten out of ten, no notes.",
+    "tr": "\"Đội Sonic\"? Ai lựa cái tên đó vậy? Tên hay! Mười trên mười, không ý kiến. Ba Tom và mẹ Maddie,"
+  },
+  {
+    "idx": 139,
+    "src": "Tom and Maddie, put the s’mores on ice because Team Sonic is off to save the day!",
+    "tr": "bỏ kẹo bông vào tủ lạnh đi vì Đội Sonic lên đường cứu thế giới đây!"
+  },
+  {
+    "idx": 140,
+    "src": "Remember, make good choices!",
+    "tr": "Nhớ… lựa chọn đúng đắn!"
+  },
+  {
+    "idx": 141,
+    "src": "Good evening and welcome to Tails Air flight 1012.",
+    "tr": "Chào buổi tối và chào mừng đến với chuyến bay 1012 của Hàng không Tails."
+  },
+  {
+    "idx": 142,
+    "src": "We’re looking at an on-time arrival into Tokyo.",
+    "tr": "Chúng ta dự kiến sẽ đến Tokyo đúng theo lịch trình."
+  },
+  {
+    "idx": 143,
+    "src": "Okay, Captain, we got a rogue alien on the loose.",
+    "tr": "Cơ trưởng, một sinh vật ngoài hành tinh đang quậy phá."
+  },
+  {
+    "idx": 144,
+    "src": "-How do we find him? -",
+    "tr": "Làm sao để tìm hắn?"
+  },
+  {
+    "idx": 145,
+    "src": "Uh… Start with the giant fireball?",
+    "tr": "Bắt đầu với cầu lửa khổng lồ đó?"
+  },
+  {
+    "idx": 146,
+    "src": "I love it! Let’s start with the giant fireball.",
+    "tr": "Tôi thích đấy! Bắt đầu với cầu lửa khổng lồ đó đi."
+  },
+  {
+    "idx": 147,
+    "src": "Finally, some action!",
+    "tr": "Cuối cùng cũng được hành động rồi!"
+  },
+  {
+    "idx": 148,
+    "src": "Okay, time to gear up.",
+    "tr": "Được rồi, chuẩn bị sẵn sàng thôi."
+  },
+  {
+    "idx": 149,
+    "src": "Titanium handcuffs, completely indestructible.",
+    "tr": "Còng titan, hoàn toàn không thể bị phá hủy."
+  },
+  {
+    "idx": 150,
+    "src": "I don’t need your silly gizmos, fox. And you know why? Because I am…",
+    "tr": "Tôi không cần đống phụ kiện ngớ ngẩn của cậu, cáo à. Mà biết sao không?"
+  },
+  {
+    "idx": 151,
+    "src": "…one million percent muscle.",
+    "tr": "Bởi vì tôi có một triệu phần trăm cơ bắp."
+  },
+  {
+    "idx": 152,
+    "src": "Yes, good. You’ve been listening.",
+    "tr": "Ừ, đúng vậy. Các cậu lắng nghe tốt đó."
+  },
+  {
+    "idx": 153,
+    "src": "- -We’re over the drop zone.",
+    "tr": "Đã đến vị trí nhảy dù."
+  },
+  {
+    "idx": 154,
+    "src": "All right, here we go. Showtime!",
+    "tr": "Được rồi, đi thôi. Đến giờ diễn rồi!"
+  },
+  {
+    "idx": 155,
+    "src": "Now, look, we don’t know if it’s Godzilla or Hello Kitty down there,",
+    "tr": "Chúng ta không biết bên dưới là Godzilla hay Hello Kitty,"
+  },
+  {
+    "idx": 156,
+    "src": "but as long as we stick together, there is nothing we can’t handle.",
+    "tr": "nhưng miễn là đoàn kết thì không gì chúng ta không thể xử lý."
+  },
+  {
+    "idx": 157,
+    "src": "\"Team Sonic\" on three. One, two, three.",
+    "tr": "Đếm đến ba gọi tên \"Đội Sonic\". Một, hai, ba."
+  },
+  {
+    "idx": 158,
+    "src": "Team…",
+    "tr": "Đội…"
+  },
+  {
+    "idx": 159,
+    "src": "-Sonic! -Knuckles!",
+    "tr": "- Sonic! - Knuckles!"
+  },
+  {
+    "idx": 160,
+    "src": "Talk about low-budget flights. No food or movies?",
+    "tr": "Ví dụ điển hình cho chuyến bay giá rẻ. Không có đồ ăn hay phim sao?"
+  },
+  {
+    "idx": 161,
+    "src": "We’re out of here!",
+    "tr": "Bọn tôi đi đây!"
+  },
+  {
+    "idx": 162,
+    "src": "Neon lights shining bright On the innocent",
+    "tr": "Đèn neon chiếu sáng Trên người vô tội"
+  },
+  {
+    "idx": 163,
+    "src": "Shibuya nights Burning brighter than the sun",
+    "tr": "Đêm Shibuya Cháy rực hơn cả mặt trời"
+  },
+  {
+    "idx": 164,
+    "src": "Neon lights What a time to be living in",
+    "tr": "Đèn neon Thật là một thời gian để sống"
+  },
+  {
+    "idx": 165,
+    "src": "Shibuya nights Live forever 'til the morning comes",
+    "tr": "Đêm Shibuya Sống mãi cho đến khi bình minh lên"
+  },
+  {
+    "idx": 166,
+    "src": "Neon lights shining bright On the innocent",
+    "tr": "Đèn neon chiếu sáng Trên người vô tội"
+  },
+  {
+    "idx": 167,
+    "src": "Every one of them Neon lights",
+    "tr": "Mỗi chiếc đều có đèn neon"
+  },
+  {
+    "idx": 168,
+    "src": "- - What happened here?",
+    "tr": "- Chuyện gì xảy ra ở đây vậy? - Đội Bảo vệ Liên hợp quốc thất bại rồi."
+  },
+  {
+    "idx": 169,
+    "src": "Looks like GUN got their butts kicked.",
+    "tr": "- Chuyện gì xảy ra ở đây vậy? - Đội Bảo vệ Liên hợp quốc thất bại rồi."
+  },
+  {
+    "idx": 170,
+    "src": "-Keep your eyes open. Tails, anything? -",
+    "tr": "Hãy cảnh giác. Tails, có thấy gì không?"
+  },
+  {
+    "idx": 171,
+    "src": "Whoa! These energy readings are off the charts!",
+    "tr": "Máy dò năng lượng bùng cháy luôn!"
+  },
+  {
+    "idx": 172,
+    "src": "- Look out! -",
+    "tr": "Cẩn thận!"
+  },
+  {
+    "idx": 173,
+    "src": "One… million… percent.",
+    "tr": "Một… triệu… phần trăm."
+  },
+  {
+    "idx": 174,
+    "src": "Whoa! Are you guys seeing this?",
+    "tr": "Chà! Các cậu có thấy không?"
+  },
+  {
+    "idx": 175,
+    "src": "-He looks just like you. -Impossible!",
+    "tr": "- Hắn trông y chang cậu. - Không thể nào!"
+  },
+  {
+    "idx": 176,
+    "src": "You’re a colorful bunch.",
+    "tr": "Ngươi là nhúm lông màu mè."
+  },
+  {
+    "idx": 177,
+    "src": "Um… Excuse me. Why do you look like me?",
+    "tr": "Xin lỗi. Tại sao cậu lại giống tôi thế?"
+  },
+  {
+    "idx": 178,
+    "src": "I don’t look like you. You look like me! Why do you look like me?",
+    "tr": "Ta không giống ngươi. Là ngươi giống ta! Tại sao ngươi giống ta thế?"
+  },
+  {
+    "idx": 179,
+    "src": "Hey, you know what? I’ll ask the questions, new hedgehog!",
+    "tr": "Nè, cậu biết không? Tôi mới là người hỏi, nhím mới kia!"
+  },
+  {
+    "idx": 180,
+    "src": "Who are you? Why do you look like me?",
+    "tr": "Cậu là ai? Tại sao cậu lại giống tôi?"
+  },
+  {
+    "idx": 181,
+    "src": "This is a waste of time. Walk away before you get hurt.",
+    "tr": "Thật phí thời gian. Đi đi… kẻo bị đánh tơi bời."
+  },
+  {
+    "idx": 182,
+    "src": "Whoa, whoa, easy, buddy.",
+    "tr": "Khoan đã nào, anh bạn."
+  },
+  {
+    "idx": 183,
+    "src": "-We don’t want to fight you. -Actually, Sonic, I would like to fight.",
+    "tr": "Chúng tôi không muốn đánh nhau với cậu. Thật ra, Sonic… Tôi muốn đánh nhau."
+  },
+  {
+    "idx": 184,
+    "src": "-Not now. -",
+    "tr": "Không phải bây giờ."
+  },
+  {
+    "idx": 185,
+    "src": "Why don’t you stop throwing cars at us for a second and come down here to talk?",
+    "tr": "Sao cậu không ngừng ném xe vào bọn tôi một giây và lại đây nói chuyện xem."
+  },
+  {
+    "idx": 186,
+    "src": "You jumped out of a GUN helicopter. There’s nothing to talk about.",
+    "tr": "Ngươi từ trực thăng của Đội Bảo vệ Liên hợp quốc nhảy ra. Không có gì để nói."
+  },
+  {
+    "idx": 187,
+    "src": "-All right, then. Enough! -Knuckles, no!",
+    "tr": "Vậy thì được thôi. Đủ rồi! Knuckles, không!"
+  },
+  {
+    "idx": 188,
+    "src": "Let us talk with our fists!",
+    "tr": "Để tôi nói chuyện bằng nắm đấm!"
+  },
+  {
+    "idx": 189,
+    "src": "-Knuckles! -Knuckles!",
+    "tr": "Knuckles!"
+  },
+  {
+    "idx": 190,
+    "src": "- Knuckles! Knuckles, are you okay? -No, not really. Ow!",
+    "tr": "Knuckles? Knuckles? Cậu có sao không? Có, có sao rồi. Ối!"
+  },
+  {
+    "idx": 191,
+    "src": "Who is this guy?",
+    "tr": "Gã này là ai?"
+  },
+  {
+    "idx": 192,
+    "src": "He is much more impressive than the hedgehog I fought previously.",
+    "tr": "Hắn còn ấn tượng hơn nhiều so với con nhím trước đây tôi chiến đấu."
+  },
+  {
+    "idx": 193,
+    "src": "Dude, I’m standing right here.",
+    "tr": "Anh bạn… tôi còn đứng ngay đây."
+  },
+  {
+    "idx": 194,
+    "src": "Now, come on! He can’t take us all at once.",
+    "tr": "Nào, lên thôi! Hắn không thể đỡ tất cả chúng ta cùng một lúc."
+  },
+  {
+    "idx": 195,
+    "src": "-Okay, he took us all at once. -",
+    "tr": "Được rồi, hắn có thể đỡ tất cả chúng ta cùng một lúc."
+  },
+  {
+    "idx": 196,
+    "src": "-Weakling. -",
+    "tr": "Lũ yếu ớt."
+  },
+  {
+    "idx": 197,
+    "src": "Don’t try to follow me.",
+    "tr": "Đừng có cố đi theo ta."
+  },
+  {
+    "idx": 198,
+    "src": "Sonic, I know that look. Going after him is a bad idea.",
+    "tr": "Sonic, tôi biết ánh mắt đó. Đi theo hắn là ý tưởng tồi."
+  },
+  {
+    "idx": 199,
+    "src": "When has that ever stopped me?",
+    "tr": "Điều đó đã bao giờ ngăn được tôi chưa?"
+  },
+  {
+    "idx": 200,
+    "src": "I got to ask, one hedgehog to another, who does your highlights?",
+    "tr": "Tôi phải hỏi cậu, cùng là nhím, ai nhuộm highlight cho cậu vậy?"
+  },
+  {
+    "idx": 201,
+    "src": "Hey! Dangerously weaving through traffic is my thing!",
+    "tr": "Nè! Len lỏi nguy hiểm qua đường phố là sở trường của tôi!"
+  },
+  {
+    "idx": 202,
+    "src": "Coming through!",
+    "tr": "Cho qua nha!"
+  },
+  {
+    "idx": 203,
+    "src": "Why are you running away? We were just getting started.",
+    "tr": "Tại sao cậu lại trốn chạy? Chỉ mới vừa bắt đầu thôi mà."
+  },
+  {
+    "idx": 204,
+    "src": "The more you talk, the harder I want to hit you.",
+    "tr": "Ngươi càng nói, ta càng muốn đấm ngươi mạnh hơn."
+  },
+  {
+    "idx": 205,
+    "src": "Watch out!",
+    "tr": "Coi chừng!"
+  },
+  {
+    "idx": 206,
+    "src": "Ugh, I’m gonna throw up!",
+    "tr": "Tôi muốn huệ quá."
+  },
+  {
+    "idx": 207,
+    "src": "Yeah, whoa, whoa, whoa, whoa!",
+    "tr": "Ôi chao!"
+  },
+  {
+    "idx": 208,
+    "src": "- 1.21 gigawatts. -",
+    "tr": "1,21 gigawatt."
+  },
+  {
+    "idx": 209,
+    "src": "-Oh, you’ve got to be kidding me! - Sonic! Are you okay?",
+    "tr": "Ôi, đùa hoài! Sonic! Cậu có sao không?"
+  },
+  {
+    "idx": 210,
+    "src": "I’m fine, guys. And before you ask,",
+    "tr": "Tôi không sao. Mà cậu khỏi hỏi,"
+  },
+  {
+    "idx": 211,
+    "src": "I handcuffed myself for tactical reasons that I do not have time to explain.",
+    "tr": "tôi đã tự còng tay vì lý do chiến lược mà tôi không có thời gian giải thích."
+  },
+  {
+    "idx": 212,
+    "src": "You shouldn’t have gone off on your own. We’re supposed to be a team.",
+    "tr": "Cậu không nên hành động một mình như vậy. Chúng ta là một đội mà."
+  },
+  {
+    "idx": 213,
+    "src": "Sorry, buddy. I’m still working on this teamwork thing.",
+    "tr": "Xin lỗi. Tôi vẫn đang làm quen với ý tưởng là một đội."
+  },
+  {
+    "idx": 214,
+    "src": "So, now what?",
+    "tr": "Vậy giờ sao?"
+  },
+  {
+    "idx": 215,
+    "src": "Well, I’m not jumping out of any more helicopters",
+    "tr": "Tôi sẽ không nhảy khỏi trực thăng nữa"
+  },
+  {
+    "idx": 216,
+    "src": "until we get some answers from GUN. We need somewhere to regroup.",
+    "tr": "cho đến khi Đội Liên hợp quốc trả lời. Mình cần tập hợp lại ở chỗ khác."
+  },
+  {
+    "idx": 217,
+    "src": "I know just the place.",
+    "tr": "Tôi biết chỗ đó."
+  },
+  {
+    "idx": 218,
+    "src": "Lolli lollipop, lolli lollipop Lolli lollipop",
+    "tr": "Kẹo mút kẹo mút, kẹo mút kẹo mút Kẹo mút kẹo mút"
+  },
+  {
+    "idx": 219,
+    "src": "Lolli lollipop, lolli lollipop Lolli lollipop…",
+    "tr": "Kẹo mút, kẹo mút, kẹo mút, kẹo mút…"
+  },
+  {
+    "idx": 220,
+    "src": "- -Hai, chiizu.",
+    "tr": "- -Chào, chiizu."
+  },
+  {
+    "idx": 221,
+    "src": "It’s an ambush! You’ll never take us alive, foul beasts!",
+    "tr": "Có mai phục! Các ngươi sẽ không bắt sống được bọn ta đâu, quái vật!"
+  },
+  {
+    "idx": 222,
+    "src": "Calm down, Knuckles. This is a Chao Garden.",
+    "tr": "Bình tĩnh, Knuckles. Đây là Vườn Chao."
+  },
+  {
+    "idx": 223,
+    "src": "One of the top ten must-see spots in all of Tokyo!",
+    "tr": "Một trong tốp mười nơi phải đi trên toàn cõi Tokyo!"
+  },
+  {
+    "idx": 224,
+    "src": "It’s a perfect place for us to blend in.",
+    "tr": "Đó là nơi hoàn hảo để chúng ta trà trộn."
+  },
+  {
+    "idx": 225,
+    "src": "-Are you Detective Pikachu? -Yes, he is!",
+    "tr": "Cậu là Thám tử Pikachu hả? Đúng, đúng vậy!"
+  },
+  {
+    "idx": 226,
+    "src": "He does look like a Pokémon.",
+    "tr": "Cậu ấy đúng là giống một con Pokémon."
+  },
+  {
+    "idx": 227,
+    "src": "-\"Pika, pika!\" -Commander Walters!",
+    "tr": "Tư lệnh Walters!"
+  },
+  {
+    "idx": 228,
+    "src": "Sonic.",
+    "tr": "Sonic."
+  },
+  {
+    "idx": 229,
+    "src": "Thank God you’re all okay. I’m sure you have questions.",
+    "tr": "Tạ ơn Chúa, mấy đứa đều ổn. Ông biết các con có nhiều câu hỏi."
+  },
+  {
+    "idx": 230,
+    "src": "Just a big ticked-off red and black one. Who was that guy?",
+    "tr": "Con chỉ có một câu hỏi về cái đồ khó ưa đen đỏ. Hắn là ai vậy?"
+  },
+  {
+    "idx": 231,
+    "src": "Shadow’s story began a lot like yours, Sonic.",
+    "tr": "Chuyện của Shadow khởi đầu rất giống con, Sonic."
+  },
+  {
+    "idx": 232,
+    "src": "But where you found family and friends on this planet,",
+    "tr": "Nhưng khi con tìm thấy gia đình và bạn bè ở hành tinh này,"
+  },
+  {
+    "idx": 233,
+    "src": "Shadow found only pain and loss.",
+    "tr": "Shadow chỉ tìm thấy đau thương và mất mát."
+  },
+  {
+    "idx": 234,
+    "src": "It begins over 50 years ago,",
+    "tr": "Chuyện bắt đầu 50 năm trước"
+  },
+  {
+    "idx": 235,
+    "src": "with a meteor crash in a quiet corner of Oklahoma.",
+    "tr": "trong một vụ rơi thiên thạch tại một góc nhỏ ở bang Oklahoma."
+  },
+  {
+    "idx": 236,
+    "src": "The meteorite contained a lifeform.",
+    "tr": "Thiên thạch chứa đựng một dạng sống."
+  },
+  {
+    "idx": 237,
+    "src": "The Ultimate Lifeform.",
+    "tr": "Dạng sống phi thường nhất."
+  },
+  {
+    "idx": 238,
+    "src": "Shadow’s power, his \"chaos energy,\" went far beyond any living creature.",
+    "tr": "Sức mạnh của Shadow, \"năng lượng hỗn độn\" của cậu ấy vượt xa mọi sinh vật sống."
+  },
+  {
+    "idx": 239,
+    "src": "The scientists who discovered him believed this power",
+    "tr": "Nhà khoa học khám phá ra cậu ấy tin rằng sức mạnh này"
+  },
+  {
+    "idx": 240,
+    "src": "would usher in a new era for humanity.",
+    "tr": "sẽ đưa nhân loại tới một kỷ nguyên mới."
+  },
+  {
+    "idx": 241,
+    "src": "But Shadow’s power proved too dangerous.",
+    "tr": "Nhưng sức mạnh của Shadow trở nên quá đáng sợ."
+  },
+  {
+    "idx": 242,
+    "src": "A terrible accident destroyed the lab, taking human lives with it.",
+    "tr": "Một tai nạn kinh hoàng đã phá hủy phòng thí nghiệm, cướp đi nhiều nhân mạng."
+  },
+  {
+    "idx": 243,
+    "src": "The project leader was blamed for the incident and imprisoned.",
+    "tr": "Trưởng dự án bị kỷ luật vì vụ tai nạn và bị bỏ tù."
+  },
+  {
+    "idx": 244,
+    "src": "-With the program canceled… -",
+    "tr": "Chương trình bị hủy bỏ"
+  },
+  {
+    "idx": 245,
+    "src": "…Shadow was a loose end no one knew how to deal with.",
+    "tr": "còn Shadow là một hiểm họa không ai biết cách kiểm soát."
+  },
+  {
+    "idx": 246,
+    "src": "Too dangerous to be walking free, too valuable to destroy.",
+    "tr": "Quá nguy hiểm để có thể sống tự do, quá giá trị để bị hủy diệt."
+  },
+  {
+    "idx": 247,
+    "src": "So, I had him placed into stasis…",
+    "tr": "Vì vậy ông đã cho cậu ấy ngủ đông"
+  },
+  {
+    "idx": 248,
+    "src": "indefinitely.",
+    "tr": "vĩnh viễn."
+  },
+  {
+    "idx": 249,
+    "src": "Wait a second. If Shadow’s been on ice for 50 years,",
+    "tr": "Khoan đã nào. Nếu Shadow bị đóng băng suốt 50 năm,"
+  },
+  {
+    "idx": 250,
+    "src": "-someone had to help him escape. - True.",
+    "tr": "- vậy ai đó đã giúp hắn trốn thoát. - Phải."
+  },
+  {
+    "idx": 251,
+    "src": "But there’s only a few people in the world who even know of Shadow’s existence.",
+    "tr": "Nhưng trên thế giới chỉ có vài người biết về sự tồn tại của Shadow."
+  },
+  {
+    "idx": 252,
+    "src": "A live show? Yeah!",
+    "tr": "Nhạc sống sao? Hay lắm!"
+  },
+  {
+    "idx": 253,
+    "src": "Get down!",
+    "tr": "Nằm xuống!"
+  },
+  {
+    "idx": 254,
+    "src": "- Egg drones? -But Robotnik is supposed to be dead!",
+    "tr": "Trứng không người lái? Nhưng Robotnik đáng ra phải chết rồi chứ!"
+  },
+  {
+    "idx": 255,
+    "src": "Konnichi-what?",
+    "tr": "Konnichi… hả?"
+  },
+  {
+    "idx": 256,
+    "src": "I’m sorry, we already had our big motorcycle chase for the evening.",
+    "tr": "Xin lỗi, bọn tôi đã xong phần rượt đuổi bằng mô-tô cho tối nay."
+  },
+  {
+    "idx": 257,
+    "src": "-Commander Walters! -",
+    "tr": "Tư lệnh Walters!"
+  },
+  {
+    "idx": 258,
+    "src": "Commander Walters, are you okay?",
+    "tr": "Tư lệnh Walters, ông có sao không?"
+  },
+  {
+    "idx": 259,
+    "src": "Sonic…",
+    "tr": "Sonic…"
+  },
+  {
+    "idx": 260,
+    "src": "Take this.",
+    "tr": "cầm lấy."
+  },
+  {
+    "idx": 261,
+    "src": "- What is it? - A key…",
+    "tr": "Đây là gì ạ? Chiếc chìa khóa…"
+  },
+  {
+    "idx": 262,
+    "src": "to the most powerful weapon GUN has ever built.",
+    "tr": "mở ra vũ khí mạnh nhất mà Đội Bảo vệ Liên hợp quốc tạo ra."
+  },
+  {
+    "idx": 263,
+    "src": "You’re the only one I trust to keep it safe.",
+    "tr": "Con là người duy nhất ông tin có thể giữ nó an toàn."
+  },
+  {
+    "idx": 264,
+    "src": "- -Commander Walters…",
+    "tr": "Tư lệnh Walters…"
+  },
+  {
+    "idx": 265,
+    "src": "Alpha team, fan out!",
+    "tr": "Đội Alpha, tản ra!"
+  },
+  {
+    "idx": 266,
+    "src": "Do we have eyes?",
+    "tr": "Có nhìn thấy không?"
+  },
+  {
+    "idx": 267,
+    "src": "Secure the perimeter!",
+    "tr": "Thiết lập hàng rào!"
+  },
+  {
+    "idx": 268,
+    "src": "-Medevac is en route. -",
+    "tr": "Cứu thương đang đến."
+  },
+  {
+    "idx": 269,
+    "src": "His launch key is missing.",
+    "tr": "Chìa khóa phóng bị mất rồi."
+  },
+  {
+    "idx": 270,
+    "src": "I knew they couldn’t be trusted.",
+    "tr": "Tôi biết là chúng không đáng tin mà."
+  },
+  {
+    "idx": 271,
+    "src": "Why are we running from GUN? Aren’t we on the same team?",
+    "tr": "Sao ta phải chạy trốn Đội Bảo vệ Liên hợp quốc? Không phải cùng đội à?"
+  },
+  {
+    "idx": 272,
+    "src": "Until we get more information, we’re not trusting anyone.",
+    "tr": "Cho đến khi có thêm thông tin, không thể tin tưởng ai được. Theo tôi."
+  },
+  {
+    "idx": 273,
+    "src": "-Follow me. -Get it off!",
+    "tr": "Cho đến khi có thêm thông tin, không thể tin tưởng ai được. Theo tôi."
+  },
+  {
+    "idx": 274,
+    "src": "Hold it right there, Tokyo Drift! Who are you?",
+    "tr": "Dừng lại đó, Tokyo Drift! Ngươi là ai?"
+  },
+  {
+    "idx": 275,
+    "src": "It’s the Goat Milker!",
+    "tr": "Đó là Người Vắt Sữa Dê!"
+  },
+  {
+    "idx": 276,
+    "src": "\"It’s the Goat Milker!\"",
+    "tr": "\"Đó là Người vắt sữa dê!\""
+  },
+  {
+    "idx": 277,
+    "src": "Relax. I’m not here to fight.",
+    "tr": "Bình tĩnh. Tôi không đến để gây sự."
+  },
+  {
+    "idx": 278,
+    "src": "-Then why are you here? -And why did you free Shadow?",
+    "tr": "- Vậy ngươi đến đây làm gì? - Và vì sao ngươi thả Shadow ra?"
+  },
+  {
+    "idx": 279,
+    "src": "Are you kidding?",
+    "tr": "Các cậu giỡn hả?"
+  },
+  {
+    "idx": 280,
+    "src": "The last thing we want is more super-powered hedgehogs running around.",
+    "tr": "Chúng tôi không hề muốn nhím siêu năng lực chạy lung tung."
+  },
+  {
+    "idx": 281,
+    "src": "The doctor had nothing to do with it.",
+    "tr": "Tiến sĩ không liên quan đến vụ này."
+  },
+  {
+    "idx": 282,
+    "src": "-And I can prove it. -",
+    "tr": "Và tôi có thể chứng minh điều đó."
+  },
+  {
+    "idx": 283,
+    "src": "Please… join me in the crab.",
+    "tr": "Xin mời… theo tôi vào con cua."
+  },
+  {
+    "idx": 284,
+    "src": "And now back to… La Última Pasión.",
+    "tr": "Và giờ trở lại với \"Đam Mê Cuối Cùng\"."
+  },
+  {
+    "idx": 285,
+    "src": "I have fallen in love with another.",
+    "tr": "Em đã rơi vào lưới tình với người khác."
+  },
+  {
+    "idx": 286,
+    "src": "But who, Gabriella? Tell me who!",
+    "tr": "Đó là ai, Gabriella? Nói anh nghe là ai!"
+  },
+  {
+    "idx": 287,
+    "src": "My twin brother, Pablo?",
+    "tr": "Anh sinh đôi của anh, Pablo?"
+  },
+  {
+    "idx": 288,
+    "src": "Pablo!",
+    "tr": "Pablo!"
+  },
+  {
+    "idx": 289,
+    "src": "-¡Bastardo! -Buenos días, ¡hermano!",
+    "tr": "Đồ khốn! Vĩnh biệt, em trai!"
+  },
+  {
+    "idx": 290,
+    "src": "-No! -",
+    "tr": "Không…"
+  },
+  {
+    "idx": 291,
+    "src": "-Let that be a lesson to you, Juan. -",
+    "tr": "Hãy xem đó là bài học cho ngươi, Juan."
+  },
+  {
+    "idx": 292,
+    "src": "Family is a field of emotional claymores that leave you abandoned, betrayed…",
+    "tr": "Gia đình là cánh đồng cảm xúc đầy bom mìn khiến ngươi cảm thấy bị bỏ rơi, bị phản bội"
+  },
+  {
+    "idx": 293,
+    "src": "and weeping while you eat cake,",
+    "tr": "và vừa khóc vừa ăn uống cho thỏa,"
+  },
+  {
+    "idx": 294,
+    "src": "which creates copious amounts of adipose tissue,",
+    "tr": "từ đó tạo ra một lượng lớn mô mỡ"
+  },
+  {
+    "idx": 295,
+    "src": "and what some calloused individuals refer to as…",
+    "tr": "và thứ mà những tấm chiếu cũ nát gọi là"
+  },
+  {
+    "idx": 296,
+    "src": "…man boobs.",
+    "tr": "dzú xệ."
+  },
+  {
+    "idx": 297,
+    "src": "- -Doctor, we have visitors.",
+    "tr": "Tiến sĩ… chúng ta có khách."
+  },
+  {
+    "idx": 298,
+    "src": "Really?",
+    "tr": "Thật sao?"
+  },
+  {
+    "idx": 299,
+    "src": "I thought I was having an anthropomorphic nightmare.",
+    "tr": "Tưởng ta đang thấy cơn ác mộng nhân hình chứ."
+  },
+  {
+    "idx": 300,
+    "src": "Where the only person I could trust in the world",
+    "tr": "Người duy nhất ta tin tưởng trên thế giới xuất hiện cùng những kẻ thù tệ nhất"
+  },
+  {
+    "idx": 301,
+    "src": "showed up with all my worst enemies, while I was in a bathrobe,",
+    "tr": "Người duy nhất ta tin tưởng trên thế giới xuất hiện cùng những kẻ thù tệ nhất"
+  },
+  {
+    "idx": 302,
+    "src": "playing congas on my big, fat belly!",
+    "tr": "trong khi ta mặc áo choàng tắm, chơi trống bằng cái bụng bự của ta!"
+  },
+  {
+    "idx": 303,
+    "src": "-Sorry, sir. -I don’t believe it. Eggman’s alive?",
+    "tr": "Xin lỗi, thưa ngài. Tôi không tin. Ông Trứng Gà còn sống ư?"
+  },
+  {
+    "idx": 304,
+    "src": "And he’s never looked worse.",
+    "tr": "Và trông ông ta tệ hơn bao giờ hết."
+  },
+  {
+    "idx": 305,
+    "src": "Well, maybe,",
+    "tr": "Thì có lẽ,"
+  },
+  {
+    "idx": 306,
+    "src": "this is what not giving a damn what you think I look like looks like.",
+    "tr": "đây là bằng chứng ta không quan tâm người khác nghĩ gì về vẻ ngoài của mình."
+  },
+  {
+    "idx": 307,
+    "src": "Sir, right now we have an even bigger problem.",
+    "tr": "Thưa ngài, ngay lúc này, chúng ta có một vấn đề lớn hơn."
+  },
+  {
+    "idx": 308,
+    "src": "Oh, come on.",
+    "tr": "Ôi, thôi nào."
+  },
+  {
+    "idx": 309,
+    "src": "There’s an imposter out there using your technology.",
+    "tr": "Có kẻ mạo danh ngoài kia sử dụng công nghệ y hệt ngài."
+  },
+  {
+    "idx": 310,
+    "src": "Imposter. That’s impossi-- What? No.",
+    "tr": "Kẻ mạo danh. Không thể nào… Cái gì? Không."
+  },
+  {
+    "idx": 311,
+    "src": "My sweet, mechanized spawn!",
+    "tr": "Những đứa con cơ khí đáng yêu của ta!"
+  },
+  {
+    "idx": 312,
+    "src": "Whomever this party-pooping posse is looking for has stolen my persona",
+    "tr": "Kẻ mà nhóm phá đám này đang tìm kiếm đã đánh cắp danh tính"
+  },
+  {
+    "idx": 313,
+    "src": "and the precious babies from my egg sac.",
+    "tr": "và cả những đứa con quý giá của ta từ trong bọc trứng."
+  },
+  {
+    "idx": 314,
+    "src": "Well… I’ll soon egg-xact my revenge.",
+    "tr": "Vậy thì, ta sẽ \"trứng\" minh cho ngươi thấy thế nào là trả thù."
+  },
+  {
+    "idx": 315,
+    "src": "-You see what I did there? -",
+    "tr": "Thấy ta đã làm gì chứ?"
+  },
+  {
+    "idx": 316,
+    "src": "It’s time for the dramatic soap-opera twist,",
+    "tr": "Đã đến lúc cho tình tiết phim tâm lý truyền hình,"
+  },
+  {
+    "idx": 317,
+    "src": "where this Pablo reveals his Juan!",
+    "tr": "Pablo ta sẽ lật mặt gã Juan này!"
+  },
+  {
+    "idx": 318,
+    "src": "By cross-referencing the precise coordinates",
+    "tr": "Bằng cách tra cứu tọa độ chính xác"
+  },
+  {
+    "idx": 319,
+    "src": "-of each drone’s energy spikes… -",
+    "tr": "nguồn năng lượng của từng trứng không người lái,"
+  },
+  {
+    "idx": 320,
+    "src": "…I can track my babies to the imposter’s base of operations,",
+    "tr": "ta có thể truy dấu các con ta đến căn cứ đầu não"
+  },
+  {
+    "idx": 321,
+    "src": "-right about there! -Sonic, I hate to say it,",
+    "tr": "của kẻ mạo danh ở ngay đó!"
+  },
+  {
+    "idx": 322,
+    "src": "but I think we’re both after the same person.",
+    "tr": "Sonic, tôi ghét phải nói điều này, nhưng có vẻ hai bên đang tìm cùng một người."
+  },
+  {
+    "idx": 323,
+    "src": "Hold on, hold on. You’re not suggesting we team up",
+    "tr": "Khoan nào. Cậu đang gợi ý chúng ta hợp tác với"
+  },
+  {
+    "idx": 324,
+    "src": "with Doctor Ro-Butt-Stink, are you?",
+    "tr": "Bác sĩ Mặc Áo Khoác Nhà Tắm hả?"
+  },
+  {
+    "idx": 325,
+    "src": "Perhaps the fox is right.",
+    "tr": "Có lẽ cáo nói đúng."
+  },
+  {
+    "idx": 326,
+    "src": "It could be our only chance to find this mysterious,",
+    "tr": "Đây có thể là cơ hội duy nhất để ta tìm ra con nhím bí ẩn,"
+  },
+  {
+    "idx": 327,
+    "src": "-more impressive hedgehog. - All right, Egghead.",
+    "tr": "ấn tượng hơn này."
+  },
+  {
+    "idx": 328,
+    "src": "I hate to say it, but it looks like we’re partners.",
+    "tr": "Rồi, Trứng Gà. Tôi ghét phải nói điều này, nhưng có vẻ chúng ta là đồng minh."
+  },
+  {
+    "idx": 329,
+    "src": "On one condition.",
+    "tr": "Với một điều kiện."
+  },
+  {
+    "idx": 330,
+    "src": "-Dude, you have serious issues. -Ow!",
+    "tr": "Ông ơi, ông thực sự có vấn đề đó."
+  },
+  {
+    "idx": 331,
+    "src": "Let’s…",
+    "tr": "Lên…"
+  },
+  {
+    "idx": 332,
+    "src": "do this!",
+    "tr": "đường thôi!"
+  },
+  {
+    "idx": 333,
+    "src": "I'm the trouble starter Punkin' instigator",
+    "tr": "Tôi là kẻ chủ mưu gây rắc rối cho Punkin'"
+  },
+  {
+    "idx": 334,
+    "src": "I'm the fear addicted The danger illustrated",
+    "tr": "Có người"
+  },
+  {
+    "idx": 335,
+    "src": "-Suck it in! -",
+    "tr": "Lọt đi mà!"
+  },
+  {
+    "idx": 336,
+    "src": "Tinker-tailor? I need room. Think Elvis, circa 1976.",
+    "tr": "Nhà thiết kế đâu? Ta cần áo rộng hơn. Elvis khoảng năm 1976."
+  },
+  {
+    "idx": 337,
+    "src": "But sir, I don’t have the proper materials.",
+    "tr": "Nhưng thưa ngài, tôi không có chất liệu phù hợp."
+  },
+  {
+    "idx": 338,
+    "src": "Found some.",
+    "tr": "Tìm thấy rồi nè."
+  },
+  {
+    "idx": 339,
+    "src": "Resourceful.",
+    "tr": "Biết bào ghê."
+  },
+  {
+    "idx": 340,
+    "src": "Hey! This is a restricted area.",
+    "tr": "Này! Đây là khu vực giới hạn."
+  },
+  {
+    "idx": 341,
+    "src": "Oh, it’s okay. She’s the professor’s granddaughter.",
+    "tr": "Không sao đâu. Cô bé là cháu của giáo sư."
+  },
+  {
+    "idx": 342,
+    "src": "He takes her everywhere.",
+    "tr": "Ông ấy đưa cô bé đi khắp nơi."
+  },
+  {
+    "idx": 343,
+    "src": "Welcome to the lab, Maria. I’m Captain Walters.",
+    "tr": "Chào mừng đến phòng thí nghiệm, Maria. Chú là đại úy Walters."
+  },
+  {
+    "idx": 344,
+    "src": "Oh, do you know where my room is?",
+    "tr": "Chú biết phòng con ở đâu?"
+  },
+  {
+    "idx": 345,
+    "src": "Yeah, down the hall and to the right. Make yourself at home.",
+    "tr": "Có, cuối hành lang quẹo phải. Cháu cứ thoải mái như ở nhà nhé."
+  },
+  {
+    "idx": 346,
+    "src": "But, um, let’s lose the skates, okay, kiddo?",
+    "tr": "Nhưng… đừng trượt pa tin trong này, nhé?"
+  },
+  {
+    "idx": 347,
+    "src": "Okay.",
+    "tr": "Dạ."
+  },
+  {
+    "idx": 348,
+    "src": "Well, it's all right Riding around in the breeze",
+    "tr": "Vâng, không sao cả Đi vòng quanh trong gió nhẹ"
+  },
+  {
+    "idx": 349,
+    "src": "Well, it's all right If you live the life you please",
+    "tr": "Được rồi, không sao đâu Nếu bạn sống cuộc sống mà bạn vui lòng"
+  },
+  {
+    "idx": 350,
+    "src": "Well, it's all right Doing the best you can",
+    "tr": "Được rồi, không sao đâu, hãy làm tốt nhất có thể"
+  },
+  {
+    "idx": 351,
+    "src": "Well, it's all right",
+    "tr": "Ờ, không sao đâu"
+  },
+  {
+    "idx": 352,
+    "src": "As long as you lend a hand",
+    "tr": "Miễn là bạn giúp một tay"
+  },
+  {
+    "idx": 353,
+    "src": "Maybe somewhere down the road aways",
+    "tr": "Có lẽ ở đâu đó cuối con đường"
+  },
+  {
+    "idx": 354,
+    "src": "You'll think of me and wonder Where I am these days",
+    "tr": "Bạn sẽ nghĩ về tôi và tự hỏi dạo này tôi đang ở đâu"
+  },
+  {
+    "idx": 355,
+    "src": "- Maybe somewhere down the road -Look out!",
+    "tr": "Coi chừng."
+  },
+  {
+    "idx": 356,
+    "src": "When somebody plays",
+    "tr": "Khi ai đó chơi"
+  },
+  {
+    "idx": 357,
+    "src": "Purple haze",
+    "tr": "Sương mù tím"
+  },
+  {
+    "idx": 358,
+    "src": "Well, it's all right Even when push comes to shove",
+    "tr": "Vâng, không sao cả Kể cả khi có xô đẩy"
+  },
+  {
+    "idx": 359,
+    "src": "Well, it's all right If you got someone to love",
+    "tr": "Ừ, không sao đâu nếu em có người để yêu"
+  },
+  {
+    "idx": 360,
+    "src": "Well, it's all right",
+    "tr": "Ờ, không sao đâu"
+  },
+  {
+    "idx": 361,
+    "src": "Everything'll work out fine",
+    "tr": "Mọi thứ sẽ diễn ra tốt đẹp"
+  },
+  {
+    "idx": 362,
+    "src": "Well, it's all right We're going to the end of the line",
+    "tr": "Được rồi, không sao đâu Chúng ta sẽ đi đến cuối đường"
+  },
+  {
+    "idx": 363,
+    "src": "- -Wow.",
+    "tr": "Chà."
+  },
+  {
+    "idx": 364,
+    "src": "Look at all those stars.",
+    "tr": "Nhìn những ngôi sao kìa."
+  },
+  {
+    "idx": 365,
+    "src": "They’re like diamonds.",
+    "tr": "Như những viên kim cương vậy."
+  },
+  {
+    "idx": 366,
+    "src": "My grandfather says",
+    "tr": "Ông của mình nói"
+  },
+  {
+    "idx": 367,
+    "src": "it can take hundreds of years for the light of a star to reach Earth.",
+    "tr": "mất hàng trăm năm để ánh sáng của sao đến được Trái Đất."
+  },
+  {
+    "idx": 368,
+    "src": "And by the time you see it, the star might not even exist anymore.",
+    "tr": "Lúc mình nhìn thấy nó thì có thể ngôi sao không còn tồn tại nữa rồi."
+  },
+  {
+    "idx": 369,
+    "src": "Isn’t that crazy?",
+    "tr": "Thật khó tưởng tượng ha?"
+  },
+  {
+    "idx": 370,
+    "src": "A light shines, even though the star is gone.",
+    "tr": "Ánh sáng vẫn chiếu ngay cả khi ngôi sao không còn."
+  },
+  {
+    "idx": 371,
+    "src": "Yeah, it does.",
+    "tr": "Đúng vậy."
+  },
+  {
+    "idx": 372,
+    "src": "I wonder which one you came from, Shadow.",
+    "tr": "- Không biết cậu đến từ ngôi sao nào. - Tôi không biết."
+  },
+  {
+    "idx": 373,
+    "src": "I don’t know. I don’t know anything about my home.",
+    "tr": "Tôi không biết gì về nhà của mình."
+  },
+  {
+    "idx": 374,
+    "src": "This is your home, Shadow. Earth.",
+    "tr": "Đây là nhà của cậu, Shadow ạ."
+  },
+  {
+    "idx": 375,
+    "src": "Maria…",
+    "tr": "Maria,"
+  },
+  {
+    "idx": 376,
+    "src": "do you think I’m…",
+    "tr": "bạn có nghĩ tôi"
+  },
+  {
+    "idx": 377,
+    "src": "dangerous?",
+    "tr": "nguy hiểm không?"
+  },
+  {
+    "idx": 378,
+    "src": "What are you talking about?",
+    "tr": "Cậu nói gì vậy?"
+  },
+  {
+    "idx": 379,
+    "src": "The way the scientists look at me, I can tell they’re afraid.",
+    "tr": "Khi các nhà khoa học nhìn tôi, tôi nhận ra là họ sợ."
+  },
+  {
+    "idx": 380,
+    "src": "Like I’m the horrible thing from that movie we watched.",
+    "tr": "Giống như tôi là thứ kinh khủng trong bộ phim chúng ta xem."
+  },
+  {
+    "idx": 381,
+    "src": "I don’t know… what I am.",
+    "tr": "Tôi không biết… mình là gì."
+  },
+  {
+    "idx": 382,
+    "src": "You’re my friend.",
+    "tr": "Cậu là bạn của tôi."
+  },
+  {
+    "idx": 383,
+    "src": "And you can do or be anything you want.",
+    "tr": "Và cậu có thể làm bất cứ gì hay là bất cứ ai cậu muốn."
+  },
+  {
+    "idx": 384,
+    "src": "Not because of your powers, but because of who you are…",
+    "tr": "Không phải vì sức mạnh của cậu,"
+  },
+  {
+    "idx": 385,
+    "src": "in here.",
+    "tr": "mà vì cậu là ai ở đây."
+  },
+  {
+    "idx": 386,
+    "src": "I don’t know what I’d do without you.",
+    "tr": "Không biết tôi sẽ làm gì nếu không có cậu."
+  },
+  {
+    "idx": 387,
+    "src": "Professor?",
+    "tr": "Giáo sư?"
+  },
+  {
+    "idx": 388,
+    "src": "It’s good to see you, Shadow. I knew you’d come home.",
+    "tr": "Gặp lại cậu, ta rất mừng, Shadow. Ta biết cậu sẽ về nhà."
+  },
+  {
+    "idx": 389,
+    "src": "I can’t get her out of my head. The pain…",
+    "tr": "Tôi không thể quên được bạn ấy. Nỗi đau…"
+  },
+  {
+    "idx": 390,
+    "src": "it’s too much.",
+    "tr": "quá lớn."
+  },
+  {
+    "idx": 391,
+    "src": "And that is why we have to punish them.",
+    "tr": "Và đó là lý do ta phải trừng trị chúng."
+  },
+  {
+    "idx": 392,
+    "src": "Okay, I don’t like you, and you don’t like me.",
+    "tr": "Rồi, tôi không ưa ông và ông không ưa tôi."
+  },
+  {
+    "idx": 393,
+    "src": "Let’s get this over with quickly.",
+    "tr": "Ta hãy giải quyết nhanh chuyện này."
+  },
+  {
+    "idx": 394,
+    "src": "-Out of my way, dorkupine. -\"Dorkupine\"? Really clever.",
+    "tr": "Tránh đường nào, đồ nhím ngố. \"Nhím ngố\"? Ông hay lắm."
+  },
+  {
+    "idx": 395,
+    "src": "This door is six-inch-thick solid steel on a pressurized latch.",
+    "tr": "Cái cửa này bằng thép dày hai gang tay với chốt điều áp."
+  },
+  {
+    "idx": 396,
+    "src": "I’ll need a moment to calculate the molecular density",
+    "tr": "Ta cần chút thời gian để tính toán mật độ phân tử"
+  },
+  {
+    "idx": 397,
+    "src": "and invert the venting mechanics.",
+    "tr": "và đảo ngược cơ chế thông hơi."
+  },
+  {
+    "idx": 398,
+    "src": "I unlocked it.",
+    "tr": "Tôi mở khóa rồi."
+  },
+  {
+    "idx": 399,
+    "src": "Subtle as always, fist-for-brains.",
+    "tr": "Vẫn tinh tế như thường lệ, đầu to óc nho."
+  },
+  {
+    "idx": 400,
+    "src": "Easy, Shadow. Those are the guests I’ve been expecting.",
+    "tr": "Bình tĩnh, Shadow. Ta đang đợi những vị khách đó đến thăm."
+  },
+  {
+    "idx": 401,
+    "src": "Let’s give them a warm welcome.",
+    "tr": "Hãy chào đón họ thật nồng nhiệt nào."
+  },
+  {
+    "idx": 402,
+    "src": "Whoa. What is this place?",
+    "tr": "Nơi đây là gì vậy?"
+  },
+  {
+    "idx": 403,
+    "src": "It looks like a military base, but nobody’s been here for years.",
+    "tr": "Trông như căn cứ quân sự, nhưng bị bỏ hoang nhiều năm rồi."
+  },
+  {
+    "idx": 404,
+    "src": "I wonder if it’s haunted.",
+    "tr": "Không biết có bị ma ám không."
+  },
+  {
+    "idx": 405,
+    "src": "Haunted? Nobody said anything about being haunted.",
+    "tr": "Ma ám? Có ai nói gì đến chuyện ma ám đâu."
+  },
+  {
+    "idx": 406,
+    "src": "What’s the matter? You afraid of g… g… g… ghosts?",
+    "tr": "Sao vậy? Cậu sợ ma à?"
+  },
+  {
+    "idx": 407,
+    "src": "Nothing scares an Echidna warrior.",
+    "tr": "Không gì có thể dọa được chiến binh Echidna."
+  },
+  {
+    "idx": 408,
+    "src": "Uh… Yeah. Do you remember what happened last movie night?",
+    "tr": "Phải. Cậu còn nhớ bộ phim tối qua không?"
+  },
+  {
+    "idx": 409,
+    "src": "Let go, let go, let go!",
+    "tr": "Bỏ ra, bỏ ra, bỏ ra!"
+  },
+  {
+    "idx": 410,
+    "src": "There is no such thing as a friendly ghost.",
+    "tr": "Đã là ma thì không có thân thiện."
+  },
+  {
+    "idx": 411,
+    "src": "- So, which way do we go? -I know!",
+    "tr": "Vậy chúng ta đi đường nào đây?"
+  },
+  {
+    "idx": 412,
+    "src": "We should split up. Everyone with hideous,",
+    "tr": "Tôi biết! Chúng ta nên tách ra."
+  },
+  {
+    "idx": 413,
+    "src": "brightly-colored fur take the left and the middle.",
+    "tr": "Ai mà có lông nhiều màu, gớm ghiếc thì đi bên trái và ở giữa."
+  },
+  {
+    "idx": 414,
+    "src": "Stone and I will go right.",
+    "tr": "Đặc vụ Stone và ta đi bên phải."
+  },
+  {
+    "idx": 415,
+    "src": "No, no, no, no, no. I’m not letting you out of my sight.",
+    "tr": "Không. Tôi không để ông thoát khỏi tầm mắt đâu."
+  },
+  {
+    "idx": 416,
+    "src": "Tails, you and Stone go left.",
+    "tr": "Tails, cậu và Stone đi bên trái."
+  },
+  {
+    "idx": 417,
+    "src": "Knuckles, you take the middle. Eggman, you and me go right.",
+    "tr": "Knuckles, cậu đi lối ở giữa. Trứng Gà, ông và tôi đi bên phải."
+  },
+  {
+    "idx": 418,
+    "src": "By all means.",
+    "tr": "Vậy cũng được."
+  },
+  {
+    "idx": 419,
+    "src": "We could use some time together, to work on your trust issues.",
+    "tr": "Chúng ta cần thời gian để kết nối, xây dựng niềm tin."
+  },
+  {
+    "idx": 420,
+    "src": "You know what? You’re right. I should be more trusting.",
+    "tr": "Ông biết sao không? Ông nói đúng. Tôi nên tin tưởng ông hơn."
+  },
+  {
+    "idx": 421,
+    "src": "I mean, you’ve only tried to kill me twice!",
+    "tr": "Ý là ông chỉ mới cố giết tôi có hai lần chứ mấy!"
+  },
+  {
+    "idx": 422,
+    "src": "Just a dark, creepy hallway. Nothing to be afraid of.",
+    "tr": "Chỉ là một lối đi tăm tối, đáng sợ thôi. Có gì đâu mà phải sợ."
+  },
+  {
+    "idx": 423,
+    "src": "You hear that, ghost? You don’t frighten me!",
+    "tr": "Nghe chưa, hồn ma? Ngươi không khiến ta sợ đâu!"
+  },
+  {
+    "idx": 424,
+    "src": "Get… a… grip.",
+    "tr": "Bình… tĩnh… lại."
+  },
+  {
+    "idx": 425,
+    "src": "-Boo. -",
+    "tr": "Hù."
+  },
+  {
+    "idx": 426,
+    "src": "I’m just gonna come right out and say this.",
+    "tr": "Tôi sẽ nói thẳng không lòng vòng nữa,"
+  },
+  {
+    "idx": 427,
+    "src": "-You’re adorable. - Oh, um, thanks.",
+    "tr": "- cậu thật dễ thương. - Cảm ơn."
+  },
+  {
+    "idx": 428,
+    "src": "So, what’s it like being Sonic’s assistant?",
+    "tr": "Làm trợ lý của Sonic thấy thế nào?"
+  },
+  {
+    "idx": 429,
+    "src": "You have a daily routine? Paid time off? Benefits?",
+    "tr": "Cậu có thời gian biểu hằng ngày không? Nghỉ có lương? Đãi ngộ?"
+  },
+  {
+    "idx": 430,
+    "src": "Oh, I’m not Sonic’s assistant. We’re teammates.",
+    "tr": "Tôi không phải trợ lý của Sonic. Bọn tôi là đồng đội."
+  },
+  {
+    "idx": 431,
+    "src": "He’s the leader, Knuckles is the muscle, and I’m the gadget guy.",
+    "tr": "Cậu ấy là đội trưởng, Knuckles là sức mạnh, còn tôi phụ trách vũ khí."
+  },
+  {
+    "idx": 432,
+    "src": "We all have a role to play. That’s what makes the team so special!",
+    "tr": "Chúng tôi đều có vai trò riêng. Điều đó khiến đội chúng tôi đặc biệt!"
+  },
+  {
+    "idx": 433,
+    "src": "-That and the fact we’re best friends. -You are?",
+    "tr": "Và việc bọn tôi là bạn thân nữa. Thật hả?"
+  },
+  {
+    "idx": 434,
+    "src": "Well, yeah. Just like you and Eggman, right?",
+    "tr": "Thật. Như anh và Trứng Gà vậy, nhỉ?"
+  },
+  {
+    "idx": 435,
+    "src": "Uh-- Yeah, eh… Of course! Yes.",
+    "tr": "Ừ… Dĩ nhiên! Phải."
+  },
+  {
+    "idx": 436,
+    "src": "Me and the doctor, best of friends.",
+    "tr": "Tôi và tiến sĩ, bạn thân nhất."
+  },
+  {
+    "idx": 437,
+    "src": "That’s definitely what we are.",
+    "tr": "Bọn tôi chính xác là vậy."
+  },
+  {
+    "idx": 438,
+    "src": "Hmm.",
+    "tr": "Ừm."
+  },
+  {
+    "idx": 439,
+    "src": "Whoa. Look at all this stuff.",
+    "tr": "Nhìn những thứ này xem."
+  },
+  {
+    "idx": 440,
+    "src": "This was more than just a military base or a lab.",
+    "tr": "Còn hơn cả một căn cứ quân sự hay phòng thí nghiệm."
+  },
+  {
+    "idx": 441,
+    "src": "It was a home. People lived here.",
+    "tr": "Nơi đây là nhà. Có người từng sống ở đây."
+  },
+  {
+    "idx": 442,
+    "src": "He had a family.",
+    "tr": "Cậu ta có gia đình."
+  },
+  {
+    "idx": 443,
+    "src": "Is that what I smell? The stench of domestic harmony?",
+    "tr": "Mùi gì vậy kìa? Mùi thum thủm của gia đình hòa thuận hả?"
+  },
+  {
+    "idx": 444,
+    "src": "You ever wonder what your life would have been like if you had a family?",
+    "tr": "Ông có bao giờ nghĩ cuộc đời sẽ thế nào nếu ông có gia đình không?"
+  },
+  {
+    "idx": 445,
+    "src": "Hmm. No!",
+    "tr": "Không."
+  },
+  {
+    "idx": 446,
+    "src": "Maybe you wouldn’t have gone full supervillain.",
+    "tr": "Có lẽ ông đã không trở thành siêu ác nhân."
+  },
+  {
+    "idx": 447,
+    "src": "I have no parents, no aunts, no uncles.",
+    "tr": "Ta không có cha mẹ, cô dì, chú bác."
+  },
+  {
+    "idx": 448,
+    "src": "And something about my attitude renders me…",
+    "tr": "Và tính cách của ta có nét gì đó"
+  },
+  {
+    "idx": 449,
+    "src": "undesirable to all possible genders.",
+    "tr": "khiến không ai thuộc mọi giới tính thích ta."
+  },
+  {
+    "idx": 450,
+    "src": "My future is a cul-de-sac!",
+    "tr": "Tương lai của ta là ngõ cụt!"
+  },
+  {
+    "idx": 451,
+    "src": "The Robotnik name ends…",
+    "tr": "Họ Robotnik sẽ kết thúc"
+  },
+  {
+    "idx": 452,
+    "src": "avec moi. Yes, I know French.",
+    "tr": "với moi. Phải, ta biết tiếng Pháp."
+  },
+  {
+    "idx": 453,
+    "src": "Whoa.",
+    "tr": "Ối."
+  },
+  {
+    "idx": 454,
+    "src": "Is this where you grew up, Shadow?",
+    "tr": "Đây là nơi cậu lớn lên sao, Shadow?"
+  },
+  {
+    "idx": 455,
+    "src": "No wonder you’re so mad.",
+    "tr": "Hèn chi cậu giận dữ thế."
+  },
+  {
+    "idx": 456,
+    "src": "This place could really use a beanbag chair and some comic books.",
+    "tr": "Giá mà có thêm cái ghế tựa thật mềm và mấy bộ truyện tranh."
+  },
+  {
+    "idx": 457,
+    "src": "What happened here?",
+    "tr": "Chuyện gì đã xảy ra ở đây?"
+  },
+  {
+    "idx": 458,
+    "src": "-I’m tired of giving you warnings! -",
+    "tr": "Ta chán phải cảnh báo ngươi rồi!"
+  },
+  {
+    "idx": 459,
+    "src": "Where’d you go, hedgehog? I wasn’t finished trauma-dumping.",
+    "tr": "Ngươi đi đâu vậy, nhím? Ta chưa than thân trách phận xong mà."
+  },
+  {
+    "idx": 460,
+    "src": "My darlings!",
+    "tr": "Các con yêu!"
+  },
+  {
+    "idx": 461,
+    "src": "My eggy weggies!",
+    "tr": "Các em bé trứng!"
+  },
+  {
+    "idx": 462,
+    "src": "Memories",
+    "tr": "Ký ức"
+  },
+  {
+    "idx": 463,
+    "src": "Light the corners",
+    "tr": "Làm sáng bừng góc tối"
+  },
+  {
+    "idx": 464,
+    "src": "Of my mind",
+    "tr": "Trong tâm trí ta"
+  },
+  {
+    "idx": 465,
+    "src": "Misty watercolor",
+    "tr": "Ký ức như tranh màu nước"
+  },
+  {
+    "idx": 466,
+    "src": "Memories",
+    "tr": "Mờ nhạt"
+  },
+  {
+    "idx": 467,
+    "src": "Of the way",
+    "tr": "Của những ngày"
+  },
+  {
+    "idx": 468,
+    "src": "We were",
+    "tr": "Ta chưa bao giờ"
+  },
+  {
+    "idx": 469,
+    "src": "I…",
+    "tr": "Ta… không tin nổi."
+  },
+  {
+    "idx": 470,
+    "src": "-don’t believe it. -Don’t you?",
+    "tr": "Vậy sao?"
+  },
+  {
+    "idx": 471,
+    "src": "-It’s impossible. -Is it?",
+    "tr": "- Không thể nào. - Vậy à?"
+  },
+  {
+    "idx": 472,
+    "src": "-It couldn’t be. -Couldn’t it?",
+    "tr": "- Không thể. - Thế à?"
+  },
+  {
+    "idx": 473,
+    "src": "-I’m-- -Are you?",
+    "tr": "- Không thể. - Thế à?"
+  },
+  {
+    "idx": 474,
+    "src": "Imposter! You stole my babies!",
+    "tr": "Kẻ mạo danh! Ngươi cướp các con ta!"
+  },
+  {
+    "idx": 475,
+    "src": "But they know who their real daddy is…",
+    "tr": "Nhưng chúng biết ai mới là cha thật của chúng,"
+  },
+  {
+    "idx": 476,
+    "src": "drone-napper!",
+    "tr": "đồ cướp trứng!"
+  },
+  {
+    "idx": 477,
+    "src": "Magnificent creations, my boy.",
+    "tr": "Những sáng tạo tuyệt vời, cháu trai à."
+  },
+  {
+    "idx": 478,
+    "src": "I borrowed them to lure you here and reunite our family.",
+    "tr": "Ta mượn chúng dụ cháu đến đây để họp mặt gia đình."
+  },
+  {
+    "idx": 479,
+    "src": "You see, Ivo…",
+    "tr": "Cháu biết không, Ivo…"
+  },
+  {
+    "idx": 480,
+    "src": "I’m your grandfather.",
+    "tr": "Ta là ông nội cháu."
+  },
+  {
+    "idx": 481,
+    "src": "Gerald Robotnik.",
+    "tr": "Gerald Robotnik."
+  },
+  {
+    "idx": 482,
+    "src": "My grandfather?",
+    "tr": "Ông nội của tôi?"
+  },
+  {
+    "idx": 483,
+    "src": "But how? And why?",
+    "tr": "Nhưng sao lại thế? Tại sao?"
+  },
+  {
+    "idx": 484,
+    "src": "And who did what with whom?",
+    "tr": "Và ai đã làm gì với ai?"
+  },
+  {
+    "idx": 485,
+    "src": "You hail from an ancestry of excellence…",
+    "tr": "Cháu đến từ một dòng dõi xuất chúng,"
+  },
+  {
+    "idx": 486,
+    "src": "tied directly à moi.",
+    "tr": "trực hệ với moi."
+  },
+  {
+    "idx": 487,
+    "src": "Yes, I know French.",
+    "tr": "Đúng, ta biết tiếng Pháp."
+  },
+  {
+    "idx": 488,
+    "src": "You do look like me. But fatter. And older.",
+    "tr": "Ông giống tôi thật. Nhưng mập hơn. Và già hơn."
+  },
+  {
+    "idx": 489,
+    "src": "And there’s that funny smell.",
+    "tr": "Và có mùi hơi kỳ cục."
+  },
+  {
+    "idx": 490,
+    "src": "But the resemblance is uncanny.",
+    "tr": "Nhưng giống nhau đến kì lạ."
+  },
+  {
+    "idx": 491,
+    "src": "It’s as if…",
+    "tr": "Y như thể"
+  },
+  {
+    "idx": 492,
+    "src": "We’re two characters in a movie being played by the same actor.",
+    "tr": "chúng ta là hai nhân vật trong một bộ phim do cùng một diễn viên đóng."
+  },
+  {
+    "idx": 493,
+    "src": "-But I need real proof! -Ivo! We have very little time.",
+    "tr": "- Nhưng ta cần thấy bằng chứng! - Ivo! Chúng ta có rất ít thời gian."
+  },
+  {
+    "idx": 494,
+    "src": "But I could field a couple of queries.",
+    "tr": "Nhưng ta có thể trả lời một vài thắc mắc."
+  },
+  {
+    "idx": 495,
+    "src": "Name the most elegant formula in mathematics.",
+    "tr": "Kể ra công thức toán học tinh tế nhất."
+  },
+  {
+    "idx": 496,
+    "src": "Euler’s Identity. E to the I times pi plus one equals zilch.",
+    "tr": "Đẳng thức Euler. E mũ I nhân pi cộng một bằng không."
+  },
+  {
+    "idx": 497,
+    "src": "European capitals arranged alphabetically by the fourth letter.",
+    "tr": "Các thủ đô châu Âu sắp xếp theo thứ tự abc dựa trên chữ cái thứ tư."
+  },
+  {
+    "idx": 498,
+    "src": "Riga, Monaco, Sarajevo, Tirana.",
+    "tr": "Riga, Monaco, Sarajevo, Tirana."
+  },
+  {
+    "idx": 499,
+    "src": "The speed of light divided by the speed of sound,",
+    "tr": "Vận tốc ánh sáng chia cho vận tốc âm thanh"
+  },
+  {
+    "idx": 500,
+    "src": "divided by the speed of the bus in the movie Speed.",
+    "tr": "chia cho vận tốc của chiếc xe bus trong phim Speed."
+  },
+  {
+    "idx": 501,
+    "src": "17,893.33333…",
+    "tr": "17.893,33333."
+  },
+  {
+    "idx": 502,
+    "src": "-Rounding up? -17,894 mph.",
+    "tr": "- Làm tròn lên là? - 17.894 dặm/ giờ."
+  },
+  {
+    "idx": 503,
+    "src": "And, for all the marbles…",
+    "tr": "Giờ, câu hỏi cần trí tuệ nhất…"
+  },
+  {
+    "idx": 504,
+    "src": "Good. I lost mine.",
+    "tr": "Tốt. Trí thì ta mất rồi."
+  },
+  {
+    "idx": 505,
+    "src": "…a rare lung disease,",
+    "tr": "Một bệnh phổi hiếm gặp"
+  },
+  {
+    "idx": 506,
+    "src": "and the longest word in the English dictionary.",
+    "tr": "và từ dài nhất trong từ điển tiếng Anh."
+  },
+  {
+    "idx": 507,
+    "src": "Um…",
+    "tr": "Ừm…"
+  },
+  {
+    "idx": 508,
+    "src": "Pneumonoultramicroscopic- silicovolcanoconiosis!",
+    "tr": "Pneumonoultramicroscopic- silicovolcanoconiosis!"
+  },
+  {
+    "idx": 509,
+    "src": "-Pap-pap! -In the saggy flesh.",
+    "tr": "- Nội nội! - Bằng xương bằng thịt nhão."
+  },
+  {
+    "idx": 510,
+    "src": "But looking pretty good for 110.",
+    "tr": "Nhưng trông khá ổn ở tuổi 110."
+  },
+  {
+    "idx": 511,
+    "src": "-Oh, Grampy-poo! -",
+    "tr": "Ôi, nội nội."
+  },
+  {
+    "idx": 512,
+    "src": "Where have you been my entire life?",
+    "tr": "Ông đã ở đâu trong cả cuộc đời cháu?"
+  },
+  {
+    "idx": 513,
+    "src": "- - Wait.",
+    "tr": "- - Chờ đợi."
+  },
+  {
+    "idx": 514,
+    "src": "Where have you been… …my entire life?",
+    "tr": "Ông đã ở đâu… trong cả cuộc đời cháu?"
+  },
+  {
+    "idx": 515,
+    "src": "Locked in a top-secret prison for the last 50 years.",
+    "tr": "Biệt giam trong nhà tù tối mật suốt 50 năm qua."
+  },
+  {
+    "idx": 516,
+    "src": "Made it kind of hard to send Christmas cards.",
+    "tr": "Vậy nên hơi khó gửi thiệp Giáng sinh."
+  },
+  {
+    "idx": 517,
+    "src": "Now, you’re probably wondering why I brought you here.",
+    "tr": "Giờ thì… hẳn là cháu đang thắc mắc vì sao ông đưa cháu tới đây."
+  },
+  {
+    "idx": 518,
+    "src": "You didn’t bring me here!",
+    "tr": "Ông không đưa cháu tới đây!"
+  },
+  {
+    "idx": 519,
+    "src": "I used my unparalleled intellect to track you down.",
+    "tr": "Cháu tự dùng trí thông minh vô đối để lần ra ông."
+  },
+  {
+    "idx": 520,
+    "src": "Per the plan I concocted with my unparalleled intellect.",
+    "tr": "Theo đúng kế hoạch ông vạch ra bằng trí thông minh vô đối của ông."
+  },
+  {
+    "idx": 521,
+    "src": "You’ll see.",
+    "tr": "Cháu sẽ thấy."
+  },
+  {
+    "idx": 522,
+    "src": "I have the answer to everything.",
+    "tr": "Ông có câu trả lời cho tất cả mọi thứ."
+  },
+  {
+    "idx": 523,
+    "src": "Come on, kiddo.",
+    "tr": "Đi nào, bé con."
+  },
+  {
+    "idx": 524,
+    "src": "- - Oh, no. Oh, no, no.",
+    "tr": "Ồ, không."
+  },
+  {
+    "idx": 525,
+    "src": "Someone tell me this is some kind of concussion-induced nightmare.",
+    "tr": "Ai đó nói với tôi đây là cơn ác mộng do chấn động não đi."
+  },
+  {
+    "idx": 526,
+    "src": "There’s two Eggmen now?",
+    "tr": "Giờ có tới hai gã Trứng Gà?"
+  },
+  {
+    "idx": 527,
+    "src": "-Double your villains, double your fun! -Two Robotniks are way worse than one.",
+    "tr": "Kẻ ác nhân đôi, trò vui nhân đôi! Hai Robotnik sẽ còn ác đạn hơn một."
+  },
+  {
+    "idx": 528,
+    "src": "Chest bump? No.",
+    "tr": "Đụng ngực không? Không."
+  },
+  {
+    "idx": 529,
+    "src": "Stone, why are you tied up? Do that on your own time. You sicken me.",
+    "tr": "Stone, tại sao ngươi bị trói vậy? Làm thế trong giờ giải lao á. Kỳ cục quá."
+  },
+  {
+    "idx": 530,
+    "src": "You must be the long-lost grandson.",
+    "tr": "Ngươi hẳn là đứa cháu trai bị thất lạc lâu ngày."
+  },
+  {
+    "idx": 531,
+    "src": "And you must be another stinking hedgehog.",
+    "tr": "Còn ngươi hẳn là một con nhím thúi khác."
+  },
+  {
+    "idx": 532,
+    "src": "So you’re the one behind all this.",
+    "tr": "Vậy là ông đứng sau tất cả chuyện này."
+  },
+  {
+    "idx": 533,
+    "src": "-The Shadow breakout. -The attack on Walters.",
+    "tr": "- Vụ giải thoát Shadow. - Vụ tấn công Walters."
+  },
+  {
+    "idx": 534,
+    "src": "That musty old-man smell.",
+    "tr": "Mùi cơ thể kỳ cục."
+  },
+  {
+    "idx": 535,
+    "src": "How dare you insult me with your unsolicited exposition!",
+    "tr": "Sao ngươi dám sỉ nhục ta bằng trò bóc mẽ không ai cần!"
+  },
+  {
+    "idx": 536,
+    "src": "Shadow, get the key.",
+    "tr": "Shadow, lấy chìa khóa."
+  },
+  {
+    "idx": 537,
+    "src": "-Where is it? -Ha! Good one, Hot Topic.",
+    "tr": "Nó đâu rồi? Ha! Hỏi hay lắm, Hot Topic."
+  },
+  {
+    "idx": 538,
+    "src": "Do you really think we’d be that stupid to bring the key right to you?",
+    "tr": "Các người nghĩ bọn tôi ngu ngốc đến mức mang chìa khóa đến chỗ các người?"
+  },
+  {
+    "idx": 539,
+    "src": "-Yep, we’re that stupid. -GUN took everything from us.",
+    "tr": "Phải, bọn tôi ngu thiệt. Đội Bảo vệ Liên hợp quốc cướp mọi thứ của ta. Giờ ta sẽ làm tương tự với chúng."
+  },
+  {
+    "idx": 540,
+    "src": "And now we are going to take everything from them.",
+    "tr": "Đội Bảo vệ Liên hợp quốc cướp mọi thứ của ta. Giờ ta sẽ làm tương tự với chúng."
+  },
+  {
+    "idx": 541,
+    "src": "With this.",
+    "tr": "Với cái này."
+  },
+  {
+    "idx": 542,
+    "src": "My masterpiece of malevolence…",
+    "tr": "Kiệt tác quái ác của ta."
+  },
+  {
+    "idx": 543,
+    "src": "The Eclipse Cannon.",
+    "tr": "Đại bác Thiên Thực."
+  },
+  {
+    "idx": 544,
+    "src": "In exchange for my freedom,",
+    "tr": "Để đổi lại tự do,"
+  },
+  {
+    "idx": 545,
+    "src": "I gave GUN the most powerful weapon mankind has ever seen,",
+    "tr": "ta đã cho Đội Bảo vệ Liên hợp quốc vũ khí hùng mạnh nhất loài người từng thấy,"
+  },
+  {
+    "idx": 546,
+    "src": "capable of delivering a precision strike anywhere on Earth.",
+    "tr": "có thể tấn công chính xác bất cứ đâu trên Trái Đất."
+  },
+  {
+    "idx": 547,
+    "src": "Our first target, GUN Headquarters.",
+    "tr": "Mục tiêu đầu tiên. Trụ sở Đội Bảo vệ Liên hợp quốc."
+  },
+  {
+    "idx": 548,
+    "src": "But firing a weapon that powerful could threaten millions of innocent lives!",
+    "tr": "Nhưng sử dụng một vũ khí đáng sợ như vậy có thể đe dọa hàng triệu sinh mạng vô tội!"
+  },
+  {
+    "idx": 549,
+    "src": "-Yeah, tera-bite me. -",
+    "tr": "Đăng xuất đi cho ta."
+  },
+  {
+    "idx": 550,
+    "src": "This is one of two keys required to launch the Eclipse Cannon.",
+    "tr": "Đây là một trong hai chìa khóa cần có để khởi động Đại bác Thiên Thực."
+  },
+  {
+    "idx": 551,
+    "src": "The other is locked inside GUN headquarters.",
+    "tr": "Chìa khóa kia nằm ở trụ sở Đội Bảo vệ Liên hợp quốc."
+  },
+  {
+    "idx": 552,
+    "src": "Once we have both, I will take rightful control of my weapon.",
+    "tr": "Một khi có cả hai, ta sẽ lại kiểm soát vũ khí mình tạo ra."
+  },
+  {
+    "idx": 553,
+    "src": "I’m in.",
+    "tr": "Cháu tham gia."
+  },
+  {
+    "idx": 554,
+    "src": "Holy crab!",
+    "tr": "Hú hồn con cua!"
+  },
+  {
+    "idx": 555,
+    "src": "Spacious and crustaceous.",
+    "tr": "Rộng rãi và có vỏ."
+  },
+  {
+    "idx": 556,
+    "src": "Thank you so much for inspiring this little adventure.",
+    "tr": "Cảm ơn ngươi đã tạo cảm hứng cho chuyến phiêu lưu nhỏ này."
+  },
+  {
+    "idx": 557,
+    "src": "It really worked out for me.",
+    "tr": "Nó thực sự có lợi cho ta."
+  },
+  {
+    "idx": 558,
+    "src": "And you wonder why I have trust issues!",
+    "tr": "Và ông còn thắc mắc vì sao tôi không tin ông!"
+  },
+  {
+    "idx": 559,
+    "src": "Shadow, wait! Don’t do this. I know you’re hurting,",
+    "tr": "Shadow, chờ đã! Đừng làm thế."
+  },
+  {
+    "idx": 560,
+    "src": "but don’t let that change who you are inside.",
+    "tr": "Tôi biết cậu bị tổn thương, nhưng đừng để điều đó thay đổi con người cậu."
+  },
+  {
+    "idx": 561,
+    "src": "I’ve spent 50 years reliving what they did to her.",
+    "tr": "Ta đã dành 50 năm nhớ lại điều chúng đã làm với bạn ấy."
+  },
+  {
+    "idx": 562,
+    "src": "This is who I am inside.",
+    "tr": "Đây chính là con người của ta."
+  },
+  {
+    "idx": 563,
+    "src": "Uh… Nice magic marble. Real scary.",
+    "tr": "Viên bi ma thuật đẹp quá. Sợ quá cơ."
+  },
+  {
+    "idx": 564,
+    "src": "That actually is real scary!",
+    "tr": "Thực sự đáng sợ đó nha!"
+  },
+  {
+    "idx": 565,
+    "src": "It’s a mini black hole!",
+    "tr": "Đó là một lỗ đen thu nhỏ! Nó sẽ hút mọi vật chất trong căn cứ này!"
+  },
+  {
+    "idx": 566,
+    "src": "It’s going to suck in all the matter in this base!",
+    "tr": "Đó là một lỗ đen thu nhỏ! Nó sẽ hút mọi vật chất trong căn cứ này!"
+  },
+  {
+    "idx": 567,
+    "src": "Fear not, friends.",
+    "tr": "Đừng sợ, các bạn!"
+  },
+  {
+    "idx": 568,
+    "src": "Even my teeth are muscles!",
+    "tr": "Ngay cả hàm răng của tôi cũng là cơ bắp!"
+  },
+  {
+    "idx": 569,
+    "src": "Sonic, try to reach one of my rings!",
+    "tr": "Sonic, cố với tới một cái nhẫn của tôi đi!"
+  },
+  {
+    "idx": 570,
+    "src": "Got one. Check this out. Trick shot!",
+    "tr": "Đây rồi. Nhìn xem nè. Xuất chiêu!"
+  },
+  {
+    "idx": 571,
+    "src": "Come on.",
+    "tr": "Cố lên."
+  },
+  {
+    "idx": 572,
+    "src": "Come on.",
+    "tr": "Cố lên."
+  },
+  {
+    "idx": 573,
+    "src": "-Come on. -",
+    "tr": "Cố lên."
+  },
+  {
+    "idx": 574,
+    "src": "Come on!",
+    "tr": "Cố lên!"
+  },
+  {
+    "idx": 575,
+    "src": "-Yeah! Yes! -",
+    "tr": "Tuyệt vời!"
+  },
+  {
+    "idx": 576,
+    "src": "Yikes.",
+    "tr": "Ớn ghê."
+  },
+  {
+    "idx": 577,
+    "src": "-Somebody better call Google Maps. -",
+    "tr": "Ai đó dò bản đồ của Google đi."
+  },
+  {
+    "idx": 578,
+    "src": "I’ve spent years trying to cleanse the cosmos",
+    "tr": "Cháu đã mất nhiều năm cố trừ khử… không phát hiện sự sống"
+  },
+  {
+    "idx": 579,
+    "src": "of that spiny, blue speed freak.",
+    "tr": "…con quái vật tốc độ màu xanh gai góc đó khỏi vũ trụ."
+  },
+  {
+    "idx": 580,
+    "src": "And you did it…",
+    "tr": "Và ông làm việc đó…"
+  },
+  {
+    "idx": 581,
+    "src": "in one afternoon.",
+    "tr": "chỉ trong một nốt nhạc."
+  },
+  {
+    "idx": 582,
+    "src": "There’s nothing we can’t destroy together, my boy.",
+    "tr": "Không có gì mà chúng ta không thể cùng nhau hủy diệt, cháu trai."
+  },
+  {
+    "idx": 583,
+    "src": "Charting route to GUN Headquarters in London, sirs.",
+    "tr": "Đang lập tuyến đường đến trụ sở Đội Bảo vệ Liên hợp Quốc ở London."
+  },
+  {
+    "idx": 584,
+    "src": "ETA four hours.",
+    "tr": "Thời gian dự kiến là bốn tiếng"
+  },
+  {
+    "idx": 585,
+    "src": "As the crab flies.",
+    "tr": "đường cua bay."
+  },
+  {
+    "idx": 586,
+    "src": "By all accounts, we’re ahead of schedule.",
+    "tr": "Kiểu gì đi nữa, chúng ta cũng sớm hơn lịch trình."
+  },
+  {
+    "idx": 587,
+    "src": "We should take this time to get to know each other better.",
+    "tr": "Chúng ta nên dành thời gian để hiểu nhau nhiều hơn."
+  },
+  {
+    "idx": 588,
+    "src": "Wow. What?",
+    "tr": "Chà. Cái gì?"
+  },
+  {
+    "idx": 589,
+    "src": "You mean, spend some qua-- qua-- quality time?",
+    "tr": "Ông nói dành thời gian cho nhau như một gia đình?"
+  },
+  {
+    "idx": 590,
+    "src": "You’ve waited for this your whole life.",
+    "tr": "Cháu đã chờ khoảnh khắc này cả đời."
+  },
+  {
+    "idx": 591,
+    "src": "How would you choose to spend one perfect day with your new grand pal?",
+    "tr": "Theo cháu, ta nên làm gì để có một ngày hoàn hảo với nội nội mới?"
+  },
+  {
+    "idx": 592,
+    "src": "- - Then we wouldn't have to wait so long",
+    "tr": "- - Thế thì chúng ta sẽ không phải đợi lâu nữa"
+  },
+  {
+    "idx": 593,
+    "src": "And wouldn't it be nice To live together",
+    "tr": "Và chẳng phải sẽ tốt hơn nếu được sống cùng nhau sao?"
+  },
+  {
+    "idx": 594,
+    "src": "In the kind of world where we belong?",
+    "tr": "chúc mừng sinh nhật"
+  },
+  {
+    "idx": 595,
+    "src": "You know it's gonna make it That much better",
+    "tr": "Bạn biết điều đó sẽ làm mọi chuyện tốt hơn nhiều"
+  },
+  {
+    "idx": 596,
+    "src": "When we can say goodnight And stay together",
+    "tr": "Khi chúng ta có thể nói lời chúc ngủ ngon và ở bên nhau"
+  },
+  {
+    "idx": 597,
+    "src": "Wouldn't it be nice?",
+    "tr": "Nó sẽ không tốt đẹp sao?"
+  },
+  {
+    "idx": 598,
+    "src": "Ooh!",
+    "tr": "Ôi!"
+  },
+  {
+    "idx": 599,
+    "src": "You know it seems The more we talk about it",
+    "tr": "Bạn biết đấy, có vẻ như chúng ta càng nói nhiều về nó"
+  },
+  {
+    "idx": 600,
+    "src": "It only makes it worse To live without it",
+    "tr": "Nó chỉ làm cho mọi việc trở nên tồi tệ hơn khi sống mà không có nó"
+  },
+  {
+    "idx": 601,
+    "src": "But let's talk about it",
+    "tr": "Nhưng hãy nói về nó"
+  },
+  {
+    "idx": 602,
+    "src": "- - But wouldn't it be nice?",
+    "tr": "- - Nhưng nó sẽ không tốt sao?"
+  },
+  {
+    "idx": 603,
+    "src": "And done!",
+    "tr": "Và xong!"
+  },
+  {
+    "idx": 604,
+    "src": "-Masterpiece. Look at that. -Yay!",
+    "tr": "- Kiệt tác. Nhìn xem kìa. - Hoan hô!"
+  },
+  {
+    "idx": 605,
+    "src": "It’s really been great having time to ourselves.",
+    "tr": "Thật tuyệt khi chúng ta có thời gian cho nhau."
+  },
+  {
+    "idx": 606,
+    "src": "Right. Absolutely. I just feel so relaxed, you know? Clearheaded.",
+    "tr": "Chuẩn. Anh thấy thật sự thư giãn, em biết chứ? Đầu óc tỉnh táo."
+  },
+  {
+    "idx": 607,
+    "src": "Mm, look at all these new interests we found.",
+    "tr": "Xem những sở thích mới mà ta tìm thấy đi."
+  },
+  {
+    "idx": 608,
+    "src": "-I know, so many hobbies. - So many!",
+    "tr": "- Anh biết, quá nhiều sở thích. - Rất nhiều."
+  },
+  {
+    "idx": 609,
+    "src": "After the action and adventure of the last few years,",
+    "tr": "Sau mấy năm hành động và phiêu lưu,"
+  },
+  {
+    "idx": 610,
+    "src": "-well, I could get used to this. -Same.",
+    "tr": "- anh rất thích thế này. - Em cũng vậy."
+  },
+  {
+    "idx": 611,
+    "src": "Tom! Maddie! We need your help on a super--",
+    "tr": "Tom! Maddie! Bọn con cần ba mẹ giúp…"
+  },
+  {
+    "idx": 612,
+    "src": "-Knuckles, do you mind? -Oh! Excuse me.",
+    "tr": "- Knuckles, cậu có phiền không? - Xin lỗi."
+  },
+  {
+    "idx": 613,
+    "src": "Tom! Maddie! We need your help on a super-dangerous top-secret mission!",
+    "tr": "Tom! Maddie! Bọn con cần ba mẹ giúp một nhiệm vụ tối mật, siêu nguy hiểm!"
+  },
+  {
+    "idx": 614,
+    "src": "Hmm.",
+    "tr": "Ừm."
+  },
+  {
+    "idx": 615,
+    "src": "-Thank God. Yeah, we’re in. -Let’s go.",
+    "tr": "- Ơn Chúa. Ba mẹ tham gia. - Đi thôi."
+  },
+  {
+    "idx": 616,
+    "src": "Really? You’re in? Just like that?",
+    "tr": "Thật sao? Ba mẹ sẽ tham gia? Dễ vậy hả?"
+  },
+  {
+    "idx": 617,
+    "src": "-Yeah. -Yes. It was getting so boring",
+    "tr": "- Ừ. - Đúng. Không có mấy đứa"
+  },
+  {
+    "idx": 618,
+    "src": "-without you guys here. -So…",
+    "tr": "cuộc sống thật chán chường."
+  },
+  {
+    "idx": 619,
+    "src": "-No offense. -…boring. No, none taken.",
+    "tr": "- Không có ý gì đâu. - Không sao."
+  },
+  {
+    "idx": 620,
+    "src": "I mean, whatever crazy plan you’re cooking up,",
+    "tr": "Dù con đang ấp ủ âm mưu điên rồ gì, câu trả lời là đồng ý."
+  },
+  {
+    "idx": 621,
+    "src": "-the answer’s yes. -Yes.",
+    "tr": "Dù con đang ấp ủ âm mưu điên rồ gì, câu trả lời là đồng ý."
+  },
+  {
+    "idx": 622,
+    "src": "Great. But first things first, what is that?",
+    "tr": "Tuyệt. Nhưng trước tiên, cái gì kia?"
+  },
+  {
+    "idx": 623,
+    "src": "Oh! This is…",
+    "tr": "Ối! Cái này là…"
+  },
+  {
+    "idx": 624,
+    "src": "…Lil Tom!",
+    "tr": "…Bé Tom!"
+  },
+  {
+    "idx": 625,
+    "src": "Isn’t he great?",
+    "tr": "Coi tuyệt không nè?"
+  },
+  {
+    "idx": 626,
+    "src": "I told you to get rid of that. It’s very creepy.",
+    "tr": "Em đã nói anh quăng nó đi. Nhìn thấy ghê."
+  },
+  {
+    "idx": 627,
+    "src": "I told him to get rid of you.",
+    "tr": "Con đã nói ba quăng mẹ đi mà."
+  },
+  {
+    "idx": 628,
+    "src": "Okay, that’s, mm…",
+    "tr": "- Như thế hơi quá trớn rồi đấy. - Anh chết chắc rồi."
+  },
+  {
+    "idx": 629,
+    "src": "-crossing a line there. -You are in so much trouble.",
+    "tr": "- Như thế hơi quá trớn rồi đấy. - Anh chết chắc rồi."
+  },
+  {
+    "idx": 630,
+    "src": "Okay, this is it. The belly of the beast.",
+    "tr": "Được rồi, chính là đây. Tâm điểm của nguy hiểm."
+  },
+  {
+    "idx": 631,
+    "src": "GUN Headquarters in London.",
+    "tr": "Trụ sở Đội Bảo vệ Liên hợp Quốc ở London."
+  },
+  {
+    "idx": 632,
+    "src": "Tom, we’re finally gonna get to see London together.",
+    "tr": "Tom, cuối cùng thì mình cũng cùng đi thăm London."
+  },
+  {
+    "idx": 633,
+    "src": "Hey, I told you we’d get there someday, baby.",
+    "tr": "Anh đã nói sẽ có ngày ta đến đây mà."
+  },
+  {
+    "idx": 634,
+    "src": "Okay. So here’s the plan.",
+    "tr": "Được rồi. Kế hoạch như sau."
+  },
+  {
+    "idx": 635,
+    "src": "I run in superfast, fly over that water, no problem,",
+    "tr": "Tôi băng băng chạy vào, lướt qua mặt nước, chuyện nhỏ, và ngay khi tôi đến…"
+  },
+  {
+    "idx": 636,
+    "src": "and right when I get to the--",
+    "tr": "lướt qua mặt nước, chuyện nhỏ, và ngay khi tôi đến…"
+  },
+  {
+    "idx": 637,
+    "src": "What just happened?",
+    "tr": "Chuyện gì vừa xảy ra vậy?"
+  },
+  {
+    "idx": 638,
+    "src": "Congratulations. You just got incinerated by their energy shield.",
+    "tr": "Chúc mừng. Cậu đã hóa thành tro vì trúng khiên chắn năng lượng."
+  },
+  {
+    "idx": 639,
+    "src": "We’ll need to shut it down by planting a USB drive in their server room",
+    "tr": "Ta cần tắt khiên bằng cách cắm ổ USB vào phòng máy chủ"
+  },
+  {
+    "idx": 640,
+    "src": "that will give me full control over it.",
+    "tr": "để tôi có toàn quyền điều khiển nó."
+  },
+  {
+    "idx": 641,
+    "src": "That’s what we need you two for.",
+    "tr": "Đó là lúc cần đến bố mẹ."
+  },
+  {
+    "idx": 642,
+    "src": "Couple of badass spies, that’s what we are.",
+    "tr": "Cặp điệp viên siêu cấp, chính là chúng ta."
+  },
+  {
+    "idx": 643,
+    "src": "Mr. and Mrs. Smith.",
+    "tr": "Ông Bà Smith."
+  },
+  {
+    "idx": 644,
+    "src": "Once we disable the shield, you’ll face the laser hall.",
+    "tr": "Một khi khiên chắn bị tắt, cậu sẽ gặp hành lang la-de."
+  },
+  {
+    "idx": 645,
+    "src": "These high-density bad boys will cut you into tiny pieces.",
+    "tr": "Những tên bất hảo mật độ cao này sẽ cắt cậu thành mảnh vụn."
+  },
+  {
+    "idx": 646,
+    "src": "And cut those pieces into even tinier pieces!",
+    "tr": "Và cắt những mảnh vụn đó thành mảnh vụn hơn nữa!"
+  },
+  {
+    "idx": 647,
+    "src": "Once again…",
+    "tr": "Nữa hả?"
+  },
+  {
+    "idx": 648,
+    "src": "-Can’t we just get Tom Cruise to do this? - Nope.",
+    "tr": "- Hay ta mời Tom Cruise giúp được không? - Không."
+  },
+  {
+    "idx": 649,
+    "src": "Because not even he could break into the vault.",
+    "tr": "Vì kể cả ông ấy cũng không thể đột nhập vào mật thất."
+  },
+  {
+    "idx": 650,
+    "src": "Why is it empty in there?",
+    "tr": "Sao ở đây trống trải vậy?"
+  },
+  {
+    "idx": 651,
+    "src": "Because we have no idea what’s on the other side of that door.",
+    "tr": "Bởi vì chúng ta không biết có gì ở bên kia cánh cửa."
+  },
+  {
+    "idx": 652,
+    "src": "To prevent the vault from ever being accessed by a ring,",
+    "tr": "Để ngăn chặn mật thất bị xâm nhập bằng nhẫn dịch chuyển,"
+  },
+  {
+    "idx": 653,
+    "src": "all images and schematics have been wiped from GUN’s database.",
+    "tr": "mọi hình ảnh, sơ đồ bị xóa khỏi cơ sở dữ liệu Đội Bảo vệ Liên hợp quốc."
+  },
+  {
+    "idx": 654,
+    "src": "So for the last leg of this heist…",
+    "tr": "Nên trong giai đoạn cuối của cuộc đột nhập này…"
+  },
+  {
+    "idx": 655,
+    "src": "We’re going in blind.",
+    "tr": "Chúng ta sẽ tùy cơ ứng biến."
+  },
+  {
+    "idx": 656,
+    "src": "Sorry.",
+    "tr": "Xin lỗi."
+  },
+  {
+    "idx": 657,
+    "src": "Okay, I’m just gonna say it.",
+    "tr": "Rồi, nói thẳng nói thật nha."
+  },
+  {
+    "idx": 658,
+    "src": "It sounds like this plan would work a heck of a lot better",
+    "tr": "Có vẻ như kế hoạch này sẽ hiệu quả hơn rất nhiều"
+  },
+  {
+    "idx": 659,
+    "src": "if Sonic used the Master Emerald to go Golden God mode",
+    "tr": "nếu Sonic dùng Đại Ngọc Lục Bảo để biến thành Hiện thân Hoàng kim"
+  },
+  {
+    "idx": 660,
+    "src": "to get the key.",
+    "tr": "để lấy chìa khóa."
+  },
+  {
+    "idx": 661,
+    "src": "No way, Maddie.",
+    "tr": "Không được, mẹ Maddie. Đại Ngọc Lục Bảo quá mạnh để tiếp tục sử dụng."
+  },
+  {
+    "idx": 662,
+    "src": "The Master Emerald is too powerful to ever use again.",
+    "tr": "Không được, mẹ Maddie. Đại Ngọc Lục Bảo quá mạnh để tiếp tục sử dụng."
+  },
+  {
+    "idx": 663,
+    "src": "We made a promise to each other to keep it hidden.",
+    "tr": "Chúng ta đã hứa với nhau là sẽ giấu nó đi."
+  },
+  {
+    "idx": 664,
+    "src": "In a location only Knuckles knows.",
+    "tr": "Ở nơi chỉ có Knuckles mới biết."
+  },
+  {
+    "idx": 665,
+    "src": "As guardian of the Master Emerald,",
+    "tr": "Là người bảo hộ Đại Ngọc Lục Bảo,"
+  },
+  {
+    "idx": 666,
+    "src": "anyone who tries to take it away for any reason",
+    "tr": "bất cứ ai cố lấy nó vì bất cứ lý do gì"
+  },
+  {
+    "idx": 667,
+    "src": "will become a sworn enemy.",
+    "tr": "sẽ trở thành kẻ thù không đội trời chung."
+  },
+  {
+    "idx": 668,
+    "src": "Okay, okay! Sheesh. No need to get all growly on me, buddy.",
+    "tr": "Được rồi! Trời ạ! Không phải dọa mẹ đâu, anh bạn nhỏ."
+  },
+  {
+    "idx": 669,
+    "src": "You guys are always telling us to make good choices.",
+    "tr": "Ba mẹ lúc nào cũng nói bọn con phải lựa chọn đúng đắn."
+  },
+  {
+    "idx": 670,
+    "src": "Well, this is the right choice.",
+    "tr": "Đây chính là lựa chọn đúng đắn."
+  },
+  {
+    "idx": 671,
+    "src": "Okay. I guess we’re going to…",
+    "tr": "Được rồi. Ba đoán chúng ta sẽ đến…"
+  },
+  {
+    "idx": 672,
+    "src": "Manna got peng tings Inna the London Town",
+    "tr": "Manna có peng tings Inna the London Town"
+  },
+  {
+    "idx": 673,
+    "src": "Peng tings inna the London",
+    "tr": "Peng tings ở London"
+  },
+  {
+    "idx": 674,
+    "src": "Manna got badman Ready to shut it down",
+    "tr": "Manna có kẻ xấu Sẵn sàng tắt nó đi"
+  },
+  {
+    "idx": 675,
+    "src": "Badman ready to shut it down",
+    "tr": "Badman sẵn sàng tắt nó đi"
+  },
+  {
+    "idx": 676,
+    "src": "London, baby!",
+    "tr": "London đây rồi, em yêu!"
+  },
+  {
+    "idx": 677,
+    "src": "- -GUN Headquarters is right there.",
+    "tr": "Trụ sở Đội Bảo vệ Liên hợp quốc ở ngay đó."
+  },
+  {
+    "idx": 678,
+    "src": "Let me go in, get the key and destroy anyone in my way!",
+    "tr": "Hãy để tôi đi vào, lấy chìa khóa và triệt hạ bất kỳ ai cản đường."
+  },
+  {
+    "idx": 679,
+    "src": "I want revenge.",
+    "tr": "Tôi muốn trả thù."
+  },
+  {
+    "idx": 680,
+    "src": "- Patience, Shadow. -",
+    "tr": "Bình tĩnh, Shadow."
+  },
+  {
+    "idx": 681,
+    "src": "Just let us handle this…",
+    "tr": "Hãy để bọn ta giải quyết chuyện này"
+  },
+  {
+    "idx": 682,
+    "src": "and I promise you’ll have revenge",
+    "tr": "và ta hứa cậu sẽ trả được thù"
+  },
+  {
+    "idx": 683,
+    "src": "on a scale you couldn’t possibly imagine.",
+    "tr": "ở quy mô mà cậu không thể tưởng tượng được."
+  },
+  {
+    "idx": 684,
+    "src": "Come on, Granddaddy-O, we’ve got dirt to do!",
+    "tr": "Nào, ông nội thân yêu, chúng ta có… trò hay phải làm đấy!"
+  },
+  {
+    "idx": 685,
+    "src": "Suits.",
+    "tr": "Phục trang."
+  },
+  {
+    "idx": 686,
+    "src": "Right here, sir.",
+    "tr": "Có đây, thưa ngài."
+  },
+  {
+    "idx": 687,
+    "src": "Stone, babysit the hedgehog. Keep the crab on a low boil.",
+    "tr": "Stone, trông chừng con nhím. Giữ con cua ở trạng thái sẵn sàng."
+  },
+  {
+    "idx": 688,
+    "src": "It’s time for more family bonding.",
+    "tr": "Đã đến lúc để gắn kết gia đình hơn."
+  },
+  {
+    "idx": 689,
+    "src": "Come on, Shadow.",
+    "tr": "Đi nào, Shadow."
+  },
+  {
+    "idx": 690,
+    "src": "Got fresh avocados in the crab. We’ll make guac.",
+    "tr": "Chúng ta có bơ tươi trong con cua. Làm xốt bơ thôi."
+  },
+  {
+    "idx": 691,
+    "src": "Revenge guac!",
+    "tr": "Xốt bơ Phục thù!"
+  },
+  {
+    "idx": 692,
+    "src": "Guys, are you ready for me yet? I’ve been waiting here all day.",
+    "tr": "Mọi người đã sẵn sàng để tôi ra tay chưa? Tôi đợi ở đây cả ngày rồi."
+  },
+  {
+    "idx": 693,
+    "src": "Sonic, we literally just started.",
+    "tr": "Sonic, bọn tôi chỉ mới bắt đầu thôi."
+  },
+  {
+    "idx": 694,
+    "src": "Tom, Maddie, are you in position and ready?",
+    "tr": "Tom, Maddie, hai người vào vị trí sẵn sàng chưa?"
+  },
+  {
+    "idx": 695,
+    "src": "-We were born ready. -Let’s do this.",
+    "tr": "- Sinh ra đã sẵn sàng. - Làm thôi."
+  },
+  {
+    "idx": 696,
+    "src": "Knuckles, how about you?",
+    "tr": "Knuckles, còn cậu thì sao?"
+  },
+  {
+    "idx": 697,
+    "src": "I have taken my perch atop the giant clock.",
+    "tr": "Tôi đã đáp xuống nóc cái đồng hồ khổng lồ."
+  },
+  {
+    "idx": 698,
+    "src": "Now, where is this glass I’m supposed to break?",
+    "tr": "Giờ thì tôi phải phá vỡ kính ở đâu đây?"
+  },
+  {
+    "idx": 699,
+    "src": "Actually, Knucks, your job is to \"Break Glass in Case of Emergency.\"",
+    "tr": "Knuckles, việc của cậu là phá kính trong trường hợp khẩn cấp."
+  },
+  {
+    "idx": 700,
+    "src": "Understood.",
+    "tr": "Hiểu rồi. Tôi sẽ phá vỡ kính như đập vỡ hàm của kẻ thù xấu xa."
+  },
+  {
+    "idx": 701,
+    "src": "I will shatter this glass like the jaw of a vile foe.",
+    "tr": "Hiểu rồi. Tôi sẽ phá vỡ kính như đập vỡ hàm của kẻ thù xấu xa."
+  },
+  {
+    "idx": 702,
+    "src": "In case of emergency.",
+    "tr": "Trong trường hợp khẩn cấp."
+  },
+  {
+    "idx": 703,
+    "src": "I will pulverize it like the skull of a loathsome rival!",
+    "tr": "Tôi sẽ nghiền nát nó như hộp sọ của đối thủ đáng ghét!"
+  },
+  {
+    "idx": 704,
+    "src": "Just to be clear, the \"emergency\" is the important part.",
+    "tr": "Tôi chỉ muốn nói rõ, \"trường hợp khẩn cấp\" là vế quan trọng."
+  },
+  {
+    "idx": 705,
+    "src": "The glass will beg for mercy under the shadow of my mighty fist!",
+    "tr": "Tấm kính sẽ phải van xin sự tha thứ dưới bóng nắm đấm hùng mạnh này!"
+  },
+  {
+    "idx": 706,
+    "src": "Guys, remember, we’re a team.",
+    "tr": "Mấy đứa hãy nhớ, chúng ta là một đội. Tập trung."
+  },
+  {
+    "idx": 707,
+    "src": "-Now, let’s focus. -Please.",
+    "tr": "- Làm ơn. - Cậu biết sao không? Cho qua đi."
+  },
+  {
+    "idx": 708,
+    "src": "You know what? Let’s move on.",
+    "tr": "- Làm ơn. - Cậu biết sao không? Cho qua đi."
+  },
+  {
+    "idx": 709,
+    "src": "-All right, everyone knows what to do. -",
+    "tr": "Được rồi, tất cả biết việc mình cần làm."
+  },
+  {
+    "idx": 710,
+    "src": "Tom and Maddie, you guys plant the USB drive.",
+    "tr": "Tom và Maddie, bố mẹ sẽ cài ổ USB."
+  },
+  {
+    "idx": 711,
+    "src": "I’ll disable the traps. Sonic will snag the launch key.",
+    "tr": "Con sẽ vô hiệu hóa những cái bẫy. Sonic sẽ lấy chìa khóa."
+  },
+  {
+    "idx": 712,
+    "src": "And Knuckles, you stand by to--",
+    "tr": "Và Knuckles, cậu sẵn sàng để…"
+  },
+  {
+    "idx": 713,
+    "src": "-Break glass in case of emergency. -See? He gets it.",
+    "tr": "Phá kính trong trường hợp khẩn cấp. Thấy chứ? Cậu ấy hiểu mà."
+  },
+  {
+    "idx": 714,
+    "src": "Then we’re all set.",
+    "tr": "Vậy là ta đã sẵn sàng."
+  },
+  {
+    "idx": 715,
+    "src": "Hologram time.",
+    "tr": "Đến giờ bật hình chiếu ảo."
+  },
+  {
+    "idx": 716,
+    "src": "You go first.",
+    "tr": "Em làm trước đi."
+  },
+  {
+    "idx": 717,
+    "src": "Tom, it’s me, Rachel!",
+    "tr": "Tom! Là tôi, Rachel nè!"
+  },
+  {
+    "idx": 718,
+    "src": "Can you believe it? We’re both in London together.",
+    "tr": "Cậu tin được không? Chúng ta cùng ở London."
+  },
+  {
+    "idx": 719,
+    "src": "Have you met your sister? Try again.",
+    "tr": "Em gặp chị mình chưa? Thử lại đi."
+  },
+  {
+    "idx": 720,
+    "src": "Unless you’re not up for this mission.",
+    "tr": "Trừ khi em chưa sẵn sàng cho nhiệm vụ này."
+  },
+  {
+    "idx": 721,
+    "src": "Yeah, maybe you want to be back in Green Hills,",
+    "tr": "Có lẽ em muốn về Green Hills, nướng bánh mì men chua."
+  },
+  {
+    "idx": 722,
+    "src": "baking sourdough.",
+    "tr": "Có lẽ em muốn về Green Hills, nướng bánh mì men chua."
+  },
+  {
+    "idx": 723,
+    "src": "-Thomas Michael Wachowski! -",
+    "tr": "- Thomas Michael Wachowski! - Vâng?"
+  },
+  {
+    "idx": 724,
+    "src": "You brought aliens to my wedding,",
+    "tr": "Đưa ngoài hành tinh tới đám cưới của tôi, đấm chồng tôi, vùi tôi trong bão tuyết."
+  },
+  {
+    "idx": 725,
+    "src": "punched out my husband and buried me in an avalanche.",
+    "tr": "Đưa ngoài hành tinh tới đám cưới của tôi, đấm chồng tôi, vùi tôi trong bão tuyết."
+  },
+  {
+    "idx": 726,
+    "src": "Your day of reckoning is at hand!",
+    "tr": "Ngày cậu phải trả giá đã đến rồi!"
+  },
+  {
+    "idx": 727,
+    "src": "Yeah, that’s perfect.",
+    "tr": "Đúng vậy, hoàn hảo."
+  },
+  {
+    "idx": 728,
+    "src": "Okay, now for her better half.",
+    "tr": "Được rồi, giờ đến chồng của chị ấy."
+  },
+  {
+    "idx": 729,
+    "src": "Ho-ho, my name is Randall, and I am too much to handle!",
+    "tr": "Tên tôi là Randall và tôi thường hơi khả ố!"
+  },
+  {
+    "idx": 730,
+    "src": "Welcome to the gun show!",
+    "tr": "Chào mừng đến với màn diễn thể hình!"
+  },
+  {
+    "idx": 731,
+    "src": "Baby, would you describe me as jacked, juiced, or shredded?",
+    "tr": "Em yêu, em có cho rằng anh rất cơ bắp, săn chắc và không có mỡ thừa?"
+  },
+  {
+    "idx": 732,
+    "src": "I would describe your head as swollen. Let’s get to work.",
+    "tr": "Em thấy đầu óc anh có vấn đề đấy. Đi làm nhiệm vụ thôi."
+  },
+  {
+    "idx": 733,
+    "src": "Agent Randall Handel.",
+    "tr": "Đặc vụ Randall Handel."
+  },
+  {
+    "idx": 734,
+    "src": "I’m here to have lunch with my lovely wife, Rachel.",
+    "tr": "Tôi đến để ăn trưa với vợ yêu của tôi, Rachel."
+  },
+  {
+    "idx": 735,
+    "src": "I’m sorry, Agent Handel, this facility’s currently locked down.",
+    "tr": "Tôi xin lỗi, đặc vụ Handel, cơ sở này hiện đang bị phong tỏa."
+  },
+  {
+    "idx": 736,
+    "src": "Command-level clearance only.",
+    "tr": "Chỉ có cấp chỉ huy được phép vào."
+  },
+  {
+    "idx": 737,
+    "src": "One minute.",
+    "tr": "Đợi chút."
+  },
+  {
+    "idx": 738,
+    "src": "Tails.",
+    "tr": "Tails…"
+  },
+  {
+    "idx": 739,
+    "src": "-We have a problem here. -",
+    "tr": "ở đây có chuyện rồi."
+  },
+  {
+    "idx": 740,
+    "src": "Wow, they must have tightened security after Shadow’s escape.",
+    "tr": "Chắc họ đã siết chặt an ninh sau khi Shadow vượt ngục."
+  },
+  {
+    "idx": 741,
+    "src": "I got this.",
+    "tr": "Để em."
+  },
+  {
+    "idx": 742,
+    "src": "You must be new here.",
+    "tr": "Chắc cậu là người mới."
+  },
+  {
+    "idx": 743,
+    "src": "Allow me to introduce myself. My name is Rachel.",
+    "tr": "Cho phép tôi tự giới thiệu. Tôi là Rachel."
+  },
+  {
+    "idx": 744,
+    "src": "Rachel Gonnagetyoufired.",
+    "tr": "Rachel Sẽ Cho Cậu Ra Chuồng Gà."
+  },
+  {
+    "idx": 745,
+    "src": "Do you know what GUN stands for?",
+    "tr": "Cậu biết ĐBL là viết tắt của gì không?"
+  },
+  {
+    "idx": 746,
+    "src": "-Well, ’course. Guardian Units-- -",
+    "tr": "Dĩ nhiên. Đội Bảo vệ Liên…"
+  },
+  {
+    "idx": 747,
+    "src": "Getting Ultra Nasty.",
+    "tr": "Đập. Banh. Luôn."
+  },
+  {
+    "idx": 748,
+    "src": "Do you want me to get ultra nasty?",
+    "tr": "Cậu muốn tôi đập cho banh luôn không?"
+  },
+  {
+    "idx": 749,
+    "src": "Nasty-nasty?",
+    "tr": "Banh chành luôn?"
+  },
+  {
+    "idx": 750,
+    "src": "-No, ma’am. -Okay, then.",
+    "tr": "- Không, thưa bà. - Được rồi."
+  },
+  {
+    "idx": 751,
+    "src": "Then go ahead and take those little sad fingers",
+    "tr": "Vậy biết đường thì đưa ngón tay thối"
+  },
+  {
+    "idx": 752,
+    "src": "and start tippity-type-type-typing!",
+    "tr": "bấm mật khẩu mở cửa đi!"
+  },
+  {
+    "idx": 753,
+    "src": "-Mm-hmm. That’s right, go on. -",
+    "tr": "Đúng vậy. Lẹ lên."
+  },
+  {
+    "idx": 754,
+    "src": "-Sorry for the inconvenience, ma’am. -Mm-hmm.",
+    "tr": "Xin lỗi vì sự bất tiện, thưa bà."
+  },
+  {
+    "idx": 755,
+    "src": "That’s what I thought!",
+    "tr": "Phải vậy mới được!"
+  },
+  {
+    "idx": 756,
+    "src": "My God, I love being Rachel!",
+    "tr": "Ôi trời ơi, em thích làm Rachel!"
+  },
+  {
+    "idx": 757,
+    "src": "-Did it work? -Oh, yeah.",
+    "tr": "- Có tác dụng không? - Có chứ."
+  },
+  {
+    "idx": 758,
+    "src": "Oh! Ouch!",
+    "tr": "Úi!"
+  },
+  {
+    "idx": 759,
+    "src": "Director Rockwell seeking access to the server room.",
+    "tr": "Giám đốc Rockwell yêu cầu được vào phòng máy chủ."
+  },
+  {
+    "idx": 760,
+    "src": "Just one moment, ma’am.",
+    "tr": "Chỉ một phút thôi, thưa cô."
+  },
+  {
+    "idx": 761,
+    "src": "Oh, no. No, no, no, no. It’s her. It’s the real her!",
+    "tr": "Ôi, không. Là cô ta. Là người thật!"
+  },
+  {
+    "idx": 762,
+    "src": "-The incident in Colorado? -We’re still assessing.",
+    "tr": "- Báo cáo sự việc ở Colorado? - Đang đánh giá."
+  },
+  {
+    "idx": 763,
+    "src": "What do you mean, we’re still assessing?",
+    "tr": "Vẫn đang đánh giá là sao?"
+  },
+  {
+    "idx": 764,
+    "src": "- What do we do? -Quick, change faces!",
+    "tr": "- Làm sao đây? - Nhanh, đổi mặt nhanh!"
+  },
+  {
+    "idx": 765,
+    "src": "Okay. Did it work? Who am I? What’s going on?",
+    "tr": "Được rồi. Có tác dụng không? Anh là ai?"
+  },
+  {
+    "idx": 766,
+    "src": "Why are you looking at me like that? What am I doing wrong?",
+    "tr": "Gì vậy? Sao em lại nhìn anh như thế? Anh đang làm gì sai à?"
+  },
+  {
+    "idx": 767,
+    "src": "Ow!",
+    "tr": "Ôi!"
+  },
+  {
+    "idx": 768,
+    "src": "Aye-aye, Captain!",
+    "tr": "Xin chào, thuyền trưởng!"
+  },
+  {
+    "idx": 769,
+    "src": "\"Aye-aye, Captain\"? Who are you, Popeye?",
+    "tr": "\"Xin chào, chuyền trưởng\"? Anh là ai, Popeye hả?"
+  },
+  {
+    "idx": 770,
+    "src": "-I panicked! I was panicking! - Jeez!",
+    "tr": "- Anh hoảng! Anh bị hoảng! - Trời ạ!"
+  },
+  {
+    "idx": 771,
+    "src": "Get it together!",
+    "tr": "Bình tĩnh lại đi!"
+  },
+  {
+    "idx": 772,
+    "src": "Okay, Tails, what are we looking for?",
+    "tr": "Được rồi, Tails, giờ cần làm gì?"
+  },
+  {
+    "idx": 773,
+    "src": "The security server is in the 7th row, 23rd cabinet.",
+    "tr": "Máy chủ an ninh nằm ở hàng thứ 7, hộc thứ 23."
+  },
+  {
+    "idx": 774,
+    "src": "Are you guys finished yet? This is taking forever.",
+    "tr": "Mọi người đã xong chưa? Lâu quá trời lâu."
+  },
+  {
+    "idx": 775,
+    "src": "- - Uh-oh.",
+    "tr": "Ối."
+  },
+  {
+    "idx": 776,
+    "src": "Has the time come to break the glass? Or at least break something?",
+    "tr": "Đã đến lúc cần phá kính chưa vậy? Hoặc ít nhất là phá một cái gì đó?"
+  },
+  {
+    "idx": 777,
+    "src": "All right, hang tight, guys. Maddie’s about to insert the drive.",
+    "tr": "Mọi người giữ vị trí. Maddie chuẩn bị cắm thẻ nhớ."
+  },
+  {
+    "idx": 778,
+    "src": "Ready?",
+    "tr": "Sẵn sàng chưa?"
+  },
+  {
+    "idx": 779,
+    "src": "Three, two, one…",
+    "tr": "Ba, hai, một."
+  },
+  {
+    "idx": 780,
+    "src": "Go.",
+    "tr": "Lên."
+  },
+  {
+    "idx": 781,
+    "src": "-It didn’t work. -Did you put it in the right way?",
+    "tr": "- Không được. - Có cắm đúng cách không?"
+  },
+  {
+    "idx": 782,
+    "src": "-Try punching it. -Do not try punching it.",
+    "tr": "- Thử đấm nó xem. - Đừng có làm vậy."
+  },
+  {
+    "idx": 783,
+    "src": "Oh!",
+    "tr": "Ồ!"
+  },
+  {
+    "idx": 784,
+    "src": "-Take it out and blow on it. -Yes!",
+    "tr": "- Lấy nó ra thổi rồi cắm lại. - Phải!"
+  },
+  {
+    "idx": 785,
+    "src": "-Oh, come on, Tom. -",
+    "tr": "Thôi mà, Tom."
+  },
+  {
+    "idx": 786,
+    "src": "There’s absolutely no scientific evidence to support--",
+    "tr": "Không hề có bằng chứng khoa học cho thấy…"
+  },
+  {
+    "idx": 787,
+    "src": "Never mind. It worked!",
+    "tr": "Bỏ đi. Có tác dụng rồi!"
+  },
+  {
+    "idx": 788,
+    "src": "-Little trick from the ’90s. -I mean, best decade ever. Right?",
+    "tr": "- Một mánh phổ biến hồi 90. - Thập niên tuyệt nhất. Phải không?"
+  },
+  {
+    "idx": 789,
+    "src": "I’m shutting down the outside sensors now.",
+    "tr": "Con tắt cảm biến ở bên ngoài đây."
+  },
+  {
+    "idx": 790,
+    "src": "Yes! Uh…",
+    "tr": "Tuyệt!"
+  },
+  {
+    "idx": 791,
+    "src": "Hold on. Is there supposed to be another USB drive here?",
+    "tr": "Khoan đã. Có… thêm một cái USB khác ở đây thì có sao không?"
+  },
+  {
+    "idx": 792,
+    "src": "One with a giant mustache on it?",
+    "tr": "Nó có gắng bộ ria mép khổng lồ?"
+  },
+  {
+    "idx": 793,
+    "src": "Oh, no.",
+    "tr": "Ôi, không."
+  },
+  {
+    "idx": 794,
+    "src": "I’ve got two heat signatures en-route to the vault.",
+    "tr": "Có hai dấu hiệu nhiệt đang tiếp cận mật thất."
+  },
+  {
+    "idx": 795,
+    "src": "Which can only mean…",
+    "tr": "Chỉ có thể là…"
+  },
+  {
+    "idx": 796,
+    "src": "The Robotniks have entered the chat.",
+    "tr": "Gia đình Robotnik đã tham gia cuộc trò chuyện."
+  },
+  {
+    "idx": 797,
+    "src": "Wait. Poppyseed?",
+    "tr": "Khoan. Nội nội?"
+  },
+  {
+    "idx": 798,
+    "src": "Grand-geezer?",
+    "tr": "Ông nội ơi?"
+  },
+  {
+    "idx": 799,
+    "src": "-¿Dónde está? -I’m right here.",
+    "tr": "Ông đâu rồi? Ta ở ngay đây."
+  },
+  {
+    "idx": 800,
+    "src": "If you weren’t family, I could have gut you like a pheasant.",
+    "tr": "Nếu cháu không phải cháu ông thì ông đã đem đi làm mắm rồi."
+  },
+  {
+    "idx": 801,
+    "src": "I mean, try to keep up.",
+    "tr": "Ý ông là ráng lên."
+  },
+  {
+    "idx": 802,
+    "src": "And now back to La Última Pasión.",
+    "tr": "Giờ quay lại với \"Đam Mê Cuối Cùng\"."
+  },
+  {
+    "idx": 803,
+    "src": "Última Pasión…",
+    "tr": "Đam mê Cuối cùng"
+  },
+  {
+    "idx": 804,
+    "src": "can only belong to one.",
+    "tr": "chỉ có thể thuộc về một người."
+  },
+  {
+    "idx": 805,
+    "src": "No.",
+    "tr": "Không."
+  },
+  {
+    "idx": 806,
+    "src": "It can only belong to Juan!",
+    "tr": "Nó chỉ có thể thuộc về… Juan!"
+  },
+  {
+    "idx": 807,
+    "src": "Gabriella should kill them both.",
+    "tr": "Gabriella nên giết chết cả hai."
+  },
+  {
+    "idx": 808,
+    "src": "She’s not a prize to be won.",
+    "tr": "Cô ấy đâu phải phần thưởng để giành giật."
+  },
+  {
+    "idx": 809,
+    "src": "\"Kill this. Murder that.\"",
+    "tr": "\"Giết cái này. Giết cái kia.\""
+  },
+  {
+    "idx": 810,
+    "src": "You need to lighten up, Shadow. We’re about to rule the world.",
+    "tr": "Cậu cần phải vui lên, Shadow. Chúng ta sắp thống trị thế giới rồi."
+  },
+  {
+    "idx": 811,
+    "src": "When we’re done…",
+    "tr": "Khi chúng ta xong việc,"
+  },
+  {
+    "idx": 812,
+    "src": "there won’t be anything left to rule.",
+    "tr": "sẽ không còn lại gì để thống trị."
+  },
+  {
+    "idx": 813,
+    "src": "That is dark. Even for you.",
+    "tr": "Nghe buồn quá. Kể cả với cậu."
+  },
+  {
+    "idx": 814,
+    "src": "What are you and the professor up to?",
+    "tr": "Cậu và giáo sư đang âm mưu gì vậy?"
+  },
+  {
+    "idx": 815,
+    "src": "Hello! What’s this?",
+    "tr": "Xin chào! Đây là gì?"
+  },
+  {
+    "idx": 816,
+    "src": "I knew I saw an outside signal!",
+    "tr": "Biết ngay là có tín hiệu từ bên ngoài!"
+  },
+  {
+    "idx": 817,
+    "src": "Cheerio! I guess someone forgot to flush.",
+    "tr": "Xin chào! Chắc là có người quên xả bồn cầu."
+  },
+  {
+    "idx": 818,
+    "src": "What now, my cunning cohort?",
+    "tr": "Giờ sao, cộng sự xảo quyệt của ông?"
+  },
+  {
+    "idx": 819,
+    "src": "Just a little teamwork!",
+    "tr": "Thì làm việc như một đội thôi!"
+  },
+  {
+    "idx": 820,
+    "src": "Hey…",
+    "tr": "Này,"
+  },
+  {
+    "idx": 821,
+    "src": "The lasers…",
+    "tr": "tia laser"
+  },
+  {
+    "idx": 822,
+    "src": "don’t seem to be penetrating my suit.",
+    "tr": "không xuyên qua được bộ đồ của ông."
+  },
+  {
+    "idx": 823,
+    "src": "They’re conforming to the shape of my bodacious bod.",
+    "tr": "Chúng uốn theo đường cong cơ thể hoàn mỹ của ông."
+  },
+  {
+    "idx": 824,
+    "src": "Of course.",
+    "tr": "Tất nhiên rồi."
+  },
+  {
+    "idx": 825,
+    "src": "I designed these suits to create a field of laser-bending thermal distortion.",
+    "tr": "Cháu đã thiết kế những bộ đồ này để tạo ra trường biến nhiệt uốn cong tia laser."
+  },
+  {
+    "idx": 826,
+    "src": "Wasn’t sure it would work till now.",
+    "tr": "Không chắc có hiệu quả cho đến khi ông thử."
+  },
+  {
+    "idx": 827,
+    "src": "You’re heartless, son.",
+    "tr": "Cháu thật vô tâm, cháu trai."
+  },
+  {
+    "idx": 828,
+    "src": "-Hmm! -Rotten to the core.",
+    "tr": "Vô tâm tới tận xương tủy."
+  },
+  {
+    "idx": 829,
+    "src": "-Mm-hmm. -I’m…",
+    "tr": "Ông… rất tự hào."
+  },
+  {
+    "idx": 830,
+    "src": "so proud. So now we can just dance right through.",
+    "tr": "Vậy giờ mình cứ thế mà khiêu vũ qua thôi."
+  },
+  {
+    "idx": 831,
+    "src": "That sounds like a challenge.",
+    "tr": "Nghe có vẻ thử thách ha."
+  },
+  {
+    "idx": 832,
+    "src": "Don't hold back 'Cause you woke up in the morning",
+    "tr": "Đừng chần chừ vì bạn đã thức dậy vào buổi sáng"
+  },
+  {
+    "idx": 833,
+    "src": "With initiative to move So why make it harder",
+    "tr": "Có chủ động di chuyển Vậy tại sao lại làm khó"
+  },
+  {
+    "idx": 834,
+    "src": "Don't hold back, if you think about it",
+    "tr": "Đừng giữ lại, nếu bạn nghĩ về nó"
+  },
+  {
+    "idx": 835,
+    "src": "So many people do Be cool, man, look smarter",
+    "tr": "Rất nhiều người đã làm như vậy. Hãy ngầu đi, anh bạn, trông thông minh hơn đấy"
+  },
+  {
+    "idx": 836,
+    "src": "Don't hold back And you shouldn't even care",
+    "tr": "Đừng giữ lại Và bạn thậm chí không nên quan tâm"
+  },
+  {
+    "idx": 837,
+    "src": "'Bout those noses in the air And their crooked stares",
+    "tr": "'Bout những cái mũi trong không khí và cái nhìn quanh co của họ"
+  },
+  {
+    "idx": 838,
+    "src": "Don't hold back 'Cause there's a party over here",
+    "tr": "Đừng chần chừ vì ở đây đang có tiệc"
+  },
+  {
+    "idx": 839,
+    "src": "So you might as well be here Where the people care",
+    "tr": "Vậy nên bạn cũng có thể ở đây Nơi mọi người quan tâm"
+  },
+  {
+    "idx": 840,
+    "src": "Don't hold back, world You're holding back",
+    "tr": "Đừng kìm nén, thế giới Bạn đang kìm nén"
+  },
+  {
+    "idx": 841,
+    "src": "- The time has come to - World",
+    "tr": "- Thời cơ đã đến - Thế giới"
+  },
+  {
+    "idx": 842,
+    "src": "Galvanize",
+    "tr": "mạ điện"
+  },
+  {
+    "idx": 843,
+    "src": "Come on, come on, come on with it",
+    "tr": "Thôi nào, thôi nào, cố lên nào"
+  },
+  {
+    "idx": 844,
+    "src": "- - My finger is on the button",
+    "tr": "Ngón tay tôi nằm trên cái nút"
+  },
+  {
+    "idx": 845,
+    "src": "Push the button",
+    "tr": "Chỉ cần bấm nút"
+  },
+  {
+    "idx": 846,
+    "src": "- Time has come to -",
+    "tr": "- Đã đến lúc -"
+  },
+  {
+    "idx": 847,
+    "src": "The Robotniks are almost at the vault!",
+    "tr": "Nhà Robotnik đến gần mật thất rồi!"
+  },
+  {
+    "idx": 848,
+    "src": "We’re out of time. I’m going.",
+    "tr": "Chúng ta hết thời gian rồi. Tôi đi đây."
+  },
+  {
+    "idx": 849,
+    "src": "No, Sonic! I haven’t disabled the traps yet!",
+    "tr": "Không, Sonic! Tôi vẫn chưa vô hiệu hóa được bẫy."
+  },
+  {
+    "idx": 850,
+    "src": "Too late!",
+    "tr": "Quá trễ rồi!"
+  },
+  {
+    "idx": 851,
+    "src": "Look at me! I’m running on the wrong side of the road!",
+    "tr": "Nhìn tôi nè! Tôi đang chạy sai làn đường!"
+  },
+  {
+    "idx": 852,
+    "src": "Well, I got to take in the sights.",
+    "tr": "Thì cũng phải ngắm cảnh chút chứ."
+  },
+  {
+    "idx": 853,
+    "src": "Paul, John, George, the other one!",
+    "tr": "Paul, John, George và người thứ tư!"
+  },
+  {
+    "idx": 854,
+    "src": "Loud American coming through! Excuse me. Pardon me.",
+    "tr": "Người Mỹ ồn ào đang đi qua đây! Xin lỗi. Xin bỏ qua."
+  },
+  {
+    "idx": 855,
+    "src": "’Ello, guv’nor! Which way to Hogwarts?",
+    "tr": "Xin lỗi! Đường nào tới Hogwarts?"
+  },
+  {
+    "idx": 856,
+    "src": "Hear ye, hear ye! Sonic the Hedgehog wants a cuppa tea!",
+    "tr": "Nghe này, nghe này! Nhím Sonic muốn một tách trà!"
+  },
+  {
+    "idx": 857,
+    "src": "Hold this for me, please.",
+    "tr": "Cầm dùm tôi đi."
+  },
+  {
+    "idx": 858,
+    "src": "You’re not gonna make it!",
+    "tr": "Cậu sẽ không kịp đâu!"
+  },
+  {
+    "idx": 859,
+    "src": "I can make it.",
+    "tr": "Tôi sẽ kịp."
+  },
+  {
+    "idx": 860,
+    "src": "You’re not gonna make it!",
+    "tr": "Cậu sẽ không kịp đâu!"
+  },
+  {
+    "idx": 861,
+    "src": "I’m gonna make it.",
+    "tr": "Sẽ kịp mà."
+  },
+  {
+    "idx": 862,
+    "src": "I’m not gonna make it.",
+    "tr": "Tôi không kịp rồi."
+  },
+  {
+    "idx": 863,
+    "src": "I’m not gonna make it!",
+    "tr": "Tôi không kịp rồi!"
+  },
+  {
+    "idx": 864,
+    "src": "-Made it! -Whoo!",
+    "tr": "Kịp nha!"
+  },
+  {
+    "idx": 865,
+    "src": "Excuse me. Coming through. No time for autographs.",
+    "tr": "Xin lỗi. Cho tôi qua. Không có thời gian ký tặng. Phải đi rồi, tạm biệt!"
+  },
+  {
+    "idx": 866,
+    "src": "Gotta go, bye!",
+    "tr": "Xin lỗi. Cho tôi qua. Không có thời gian ký tặng. Phải đi rồi, tạm biệt!"
+  },
+  {
+    "idx": 867,
+    "src": "Our destiny awaits.",
+    "tr": "Định mệnh đang vẫy gọi."
+  },
+  {
+    "idx": 868,
+    "src": "-Stop right there, Roboscum! -",
+    "tr": "Dừng ngay đó, tên Rô-bô-bô!"
+  },
+  {
+    "idx": 869,
+    "src": "-Let’s do this! -Copy!",
+    "tr": "- Xông lên nào! - Rõ!"
+  },
+  {
+    "idx": 870,
+    "src": "Too slow, Eggmen. Now if you don’t mind,",
+    "tr": "Chậm quá, Trứng Gà."
+  },
+  {
+    "idx": 871,
+    "src": "I’ve got to get that key-- Whoa!",
+    "tr": "Giờ nếu các người không phiền, tôi phải lấy chìa khóa."
+  },
+  {
+    "idx": 872,
+    "src": "My feet. Why can’t I use my beautiful feet?",
+    "tr": "Chân tôi. Sao tôi không thể dùng cái chân xinh đẹp này?"
+  },
+  {
+    "idx": 873,
+    "src": "- - Because…",
+    "tr": "Bởi vì…"
+  },
+  {
+    "idx": 874,
+    "src": "this vault is armed with variable gravity.",
+    "tr": "mật thất này được trang bị trọng lực tùy biến."
+  },
+  {
+    "idx": 875,
+    "src": "No kidding.",
+    "tr": "Đừng đùa chứ."
+  },
+  {
+    "idx": 876,
+    "src": "Green goes up and red takes you down hard.",
+    "tr": "Xanh lơ lửng và đỏ thì ngươi dập… mặt."
+  },
+  {
+    "idx": 877,
+    "src": "Rockwell, listen to me. The Robotniks are planning to--",
+    "tr": "Rockwell, nghe tôi này. Nhà Robotnik đang lên kế hoạch…"
+  },
+  {
+    "idx": 878,
+    "src": "Oh, they’re planning on stealing a second key, just like you are?",
+    "tr": "Họ cũng âm mưu lấy cái chìa khóa thứ hai, giống cậu hả?"
+  },
+  {
+    "idx": 879,
+    "src": "Yes, I’m aware.",
+    "tr": "Phải, tôi biết rồi."
+  },
+  {
+    "idx": 880,
+    "src": "I called it the second Commander Walters was attacked. So…",
+    "tr": "Tôi đã đoán ra kể từ giây phút Tư lệnh Walters bị tấn công. Nên…"
+  },
+  {
+    "idx": 881,
+    "src": "thank you for taking the bait and falling right into my trap.",
+    "tr": "cảm ơn vì đã cắn câu và rơi ngay vào bẫy của tôi."
+  },
+  {
+    "idx": 882,
+    "src": "-I don’t believe this. - I know, grandson.",
+    "tr": "Ta không tin chuyện này. Ta biết, cháu trai."
+  },
+  {
+    "idx": 883,
+    "src": "A woman in the military!",
+    "tr": "Trong quân đội lại có phụ nữ!"
+  },
+  {
+    "idx": 884,
+    "src": "Let’s go.",
+    "tr": "Đi thôi."
+  },
+  {
+    "idx": 885,
+    "src": "Go, positions! Full perimeter.",
+    "tr": "Lên, vào vị trí! Bịt kín vòng vây."
+  },
+  {
+    "idx": 886,
+    "src": "Robotnik. Going full spandex, huh? Who’s the fossil?",
+    "tr": "Robotnik. Mặc đồ bó toàn thân luôn hả? Ông bất tử nào đây?"
+  },
+  {
+    "idx": 887,
+    "src": "That’s my grandfather, you dough-eating dimbecile.",
+    "tr": "Đó là ông nội của ta, cái đồ kém trí tuệ thích ăn bột."
+  },
+  {
+    "idx": 888,
+    "src": "-Who are they? -A couple of bleeding hearts,",
+    "tr": "- Chúng là ai? - Một cặp đôi bao đồng,"
+  },
+  {
+    "idx": 889,
+    "src": "here to rescue their emotional-support animals.",
+    "tr": "đến để giải cứu đám thú vật hỗ trợ tinh thần của chúng."
+  },
+  {
+    "idx": 890,
+    "src": "Enough! It’s over.",
+    "tr": "Đủ rồi! Kết thúc rồi."
+  },
+  {
+    "idx": 891,
+    "src": "The only way you’re leaving here is in handcuffs.",
+    "tr": "Cách duy nhất ngươi rời khỏi đây… là chịu còng tay."
+  },
+  {
+    "idx": 892,
+    "src": "-There is no other way out. -",
+    "tr": "Không còn cách nào khác đâu."
+  },
+  {
+    "idx": 893,
+    "src": "You know, there might be one other way out.",
+    "tr": "Cô biết không, còn có một cách khác đó."
+  },
+  {
+    "idx": 894,
+    "src": "And what is that supposed to mean?",
+    "tr": "Và như thế nghĩa là gì?"
+  },
+  {
+    "idx": 895,
+    "src": "Hey, big guy, I think it’s time to…",
+    "tr": "Này, anh bạn, tôi nghĩ đã đến lúc…"
+  },
+  {
+    "idx": 896,
+    "src": "Break glass in case of emergency!",
+    "tr": "Phá vỡ kính trong trường hợp khẩn cấp!"
+  },
+  {
+    "idx": 897,
+    "src": "Ha! Nothing can stop Team Knuckles!",
+    "tr": "Ha! Không gì có thể ngăn đội Knuckles!"
+  },
+  {
+    "idx": 898,
+    "src": "Open fire!",
+    "tr": "Khai hỏa!"
+  },
+  {
+    "idx": 899,
+    "src": "Knuckles, turn this stuff off!",
+    "tr": "Knuckles, tắt cái thứ này đi!"
+  },
+  {
+    "idx": 900,
+    "src": "-Hurry! -On it.",
+    "tr": "- Nhanh lên! - Có ngay!"
+  },
+  {
+    "idx": 901,
+    "src": "Uh-oh.",
+    "tr": "Ối."
+  },
+  {
+    "idx": 902,
+    "src": "Ha! See how you like it--",
+    "tr": "Xem cô có thích không…"
+  },
+  {
+    "idx": 903,
+    "src": "-Can you move? -No, not at all.",
+    "tr": "- Em cử động được không? - Không được."
+  },
+  {
+    "idx": 904,
+    "src": "-Tails, can you? -No, I’m stuck.",
+    "tr": "- Tails, cháu thì sao? - Không. Cháu kẹt rồi."
+  },
+  {
+    "idx": 905,
+    "src": "We might be here a while.",
+    "tr": "Chúng ta ở đây chắc lâu."
+  },
+  {
+    "idx": 906,
+    "src": "-Whoa! Whoa. Whoa. Whoa. -",
+    "tr": "-Ồ! Ối. Ối. Ối. -"
+  },
+  {
+    "idx": 907,
+    "src": "Where’s the key?",
+    "tr": "Chìa khóa đâu?"
+  },
+  {
+    "idx": 908,
+    "src": "Whoa!",
+    "tr": "Ối!"
+  },
+  {
+    "idx": 909,
+    "src": "-What was that? -We might have a problem.",
+    "tr": "- Cái gì vậy? - Chúng ta gặp vấn đề rồi."
+  },
+  {
+    "idx": 910,
+    "src": "No, no, no, no!",
+    "tr": "Không, không, không!"
+  },
+  {
+    "idx": 911,
+    "src": "- -I’m moving.",
+    "tr": "Ta nhích nè."
+  },
+  {
+    "idx": 912,
+    "src": "I’m moving!",
+    "tr": "Ta nhích nè!"
+  },
+  {
+    "idx": 913,
+    "src": "You go get it, grandson!",
+    "tr": "Lấy đi, cháu trai!"
+  },
+  {
+    "idx": 914,
+    "src": "Hey!",
+    "tr": "Ế!"
+  },
+  {
+    "idx": 915,
+    "src": "Oh, whoa, whoa!",
+    "tr": "Ồ, ôi, ôi!"
+  },
+  {
+    "idx": 916,
+    "src": "No. No, no!",
+    "tr": "Không. Không, không!"
+  },
+  {
+    "idx": 917,
+    "src": "I’m almost there!",
+    "tr": "Cháu sắp tới rồi!"
+  },
+  {
+    "idx": 918,
+    "src": "Whoa!",
+    "tr": "Ối!"
+  },
+  {
+    "idx": 919,
+    "src": "Sonic!",
+    "tr": "Sonic!"
+  },
+  {
+    "idx": 920,
+    "src": "That was so not worth it!",
+    "tr": "Thật không đáng chút nào!"
+  },
+  {
+    "idx": 921,
+    "src": "Ooh!",
+    "tr": "Ôi!"
+  },
+  {
+    "idx": 922,
+    "src": "-You okay? -Yeah. You good?",
+    "tr": "- Em ổn không? - Có. Anh thì sao?"
+  },
+  {
+    "idx": 923,
+    "src": "- Sonic! Hey. -",
+    "tr": "Sonic!"
+  },
+  {
+    "idx": 924,
+    "src": "Sonic, one, concrete boulder, zero.",
+    "tr": "Sonic, một. Tảng đá bê tông, không điểm."
+  },
+  {
+    "idx": 925,
+    "src": "- -Thanks for the save.",
+    "tr": "Cảm ơn con đã cứu mạng."
+  },
+  {
+    "idx": 926,
+    "src": "Cutting it a little close, don’t you think?",
+    "tr": "Suýt nữa thì không kịp nhỉ?"
+  },
+  {
+    "idx": 927,
+    "src": "- -Secure the room!",
+    "tr": "Bảo vệ căn phòng!"
+  },
+  {
+    "idx": 928,
+    "src": "She’s got the key.",
+    "tr": "Cô ta đã lấy cái chìa khóa."
+  },
+  {
+    "idx": 929,
+    "src": "I got an idea.",
+    "tr": "Anh có ý này."
+  },
+  {
+    "idx": 930,
+    "src": "- -Commander Walters. Sir.",
+    "tr": "Tư lệnh Walters. Thưa ngài,"
+  },
+  {
+    "idx": 931,
+    "src": "-You’re… -Still alive?",
+    "tr": "- ngài… - Vẫn còn sống?"
+  },
+  {
+    "idx": 932,
+    "src": "I’ll die before I let that key fall into the wrong hands.",
+    "tr": "Tôi thà chết chứ không để chìa khóa lọt vào tay của kẻ thù."
+  },
+  {
+    "idx": 933,
+    "src": "Thanks for keeping it safe. I’ll take it from here.",
+    "tr": "Cảm ơn cô đã giữ nó an toàn. Tôi sẽ tiếp nhận nó từ đây."
+  },
+  {
+    "idx": 934,
+    "src": "That’s an order, Director Rockwell.",
+    "tr": "Đó là lệnh, giám đốc Rockwell."
+  },
+  {
+    "idx": 935,
+    "src": "Now, organize the reinforcements.",
+    "tr": "Giờ, cô hãy điều động quân tiếp viện."
+  },
+  {
+    "idx": 936,
+    "src": "Yes, sir.",
+    "tr": "Vâng, thưa ngài."
+  },
+  {
+    "idx": 937,
+    "src": "Guys, guys, I got the key. I repeat, I got the key.",
+    "tr": "Tôi có chìa khóa rồi. Nhắc lại, tôi có chìa khóa."
+  },
+  {
+    "idx": 938,
+    "src": "Now let’s get out of here.",
+    "tr": "Giờ ra khỏi đây thôi."
+  },
+  {
+    "idx": 939,
+    "src": "Commander Walters.",
+    "tr": "Tư lệnh Walters."
+  },
+  {
+    "idx": 940,
+    "src": "No, no. No. Wait!",
+    "tr": "Không, không. Khoan!"
+  },
+  {
+    "idx": 941,
+    "src": "- -What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 942,
+    "src": "Tom! Everyone’s clear! Come on, let’s go!",
+    "tr": "Ba Tom! Mọi người ra khỏi đó rồi! Nhanh nào, đi thôi!"
+  },
+  {
+    "idx": 943,
+    "src": "-You. What are you… -",
+    "tr": "Cậu. Cậu đang làm…?"
+  },
+  {
+    "idx": 944,
+    "src": "Tom!",
+    "tr": "Ba Tom!"
+  },
+  {
+    "idx": 945,
+    "src": "Tom. Tom, what happened?",
+    "tr": "Ba Tom, Tom, có chuyện gì vậy?"
+  },
+  {
+    "idx": 946,
+    "src": "Speak to me. Come on. Come on, come on. Come on, it’s gonna be okay.",
+    "tr": "Nói chuyện với con đi mà. Đi mà, mọi chuyện sẽ ổn thôi."
+  },
+  {
+    "idx": 947,
+    "src": "Please, please, please get up. Hey, come on, please wake up.",
+    "tr": "Làm ơn, làm ơn tỉnh dậy đi. Nào, đi mà, làm ơn tỉnh dậy."
+  },
+  {
+    "idx": 948,
+    "src": "Wake up, wake up, come on.",
+    "tr": "Tỉnh dậy, tỉnh dậy đi nào."
+  },
+  {
+    "idx": 949,
+    "src": "Wake up, wake up, wake up!",
+    "tr": "Tỉnh dậy, tỉnh dậy đi!"
+  },
+  {
+    "idx": 950,
+    "src": "Maria.",
+    "tr": "Maria."
+  },
+  {
+    "idx": 951,
+    "src": "What did you do?",
+    "tr": "Ngươi đã làm gì?"
+  },
+  {
+    "idx": 952,
+    "src": "What I had to.",
+    "tr": "Việc ta phải làm."
+  },
+  {
+    "idx": 953,
+    "src": "Oh, my God. Tom!",
+    "tr": "Ôi trời ơi. Tom!"
+  },
+  {
+    "idx": 954,
+    "src": "Help me up, kid.",
+    "tr": "Giúp ông đứng dậy nào."
+  },
+  {
+    "idx": 955,
+    "src": "Freeze! Don’t move!",
+    "tr": "Đứng im! Cấm động đậy!"
+  },
+  {
+    "idx": 956,
+    "src": "Any tricks up your sleeve, Captain Grandtastic?",
+    "tr": "Ông có mánh gì không, Ông nội Tuyệt vời của cháu?"
+  },
+  {
+    "idx": 957,
+    "src": "We got what we came for.",
+    "tr": "Chúng ta đã có được thứ mình muốn."
+  },
+  {
+    "idx": 958,
+    "src": "Great job, Shadow.",
+    "tr": "Giỏi lắm, Shadow."
+  },
+  {
+    "idx": 959,
+    "src": "We have both keys.",
+    "tr": "Ta đã có đủ hai chìa khóa."
+  },
+  {
+    "idx": 960,
+    "src": "So where’s your little science project?",
+    "tr": "Vậy dự án khoa học nhỏ của ông ở đâu?"
+  },
+  {
+    "idx": 961,
+    "src": "It’s closer than you think, my boy.",
+    "tr": "Gần hơn cháu nghĩ đó, cháu trai."
+  },
+  {
+    "idx": 962,
+    "src": "-Welcome… -",
+    "tr": "Chào mừng đến với kiệt tác của ta!"
+  },
+  {
+    "idx": 963,
+    "src": "…to my masterpiece!",
+    "tr": "Chào mừng đến với kiệt tác của ta!"
+  },
+  {
+    "idx": 964,
+    "src": "I must hand it to GUN.",
+    "tr": "Ta phải cảm ơn Đội Bảo vệ Liên hợp quốc."
+  },
+  {
+    "idx": 965,
+    "src": "They built her to my exact specifications.",
+    "tr": "Chúng xây chính xác như thiết kế của ta."
+  },
+  {
+    "idx": 966,
+    "src": "It’s…",
+    "tr": "Thật…"
+  },
+  {
+    "idx": 967,
+    "src": "-remarkable! -Mm-hmm.",
+    "tr": "đỉnh nóc!"
+  },
+  {
+    "idx": 968,
+    "src": "-Astounding! -Yes.",
+    "tr": "- Kịch trần! - Phải."
+  },
+  {
+    "idx": 969,
+    "src": "-That’s my genius grand-genome! -And I have one more surprise.",
+    "tr": "Thế mới là ông nội thiên tài của cháu! Và ông còn có một bất ngờ nữa."
+  },
+  {
+    "idx": 970,
+    "src": "It’s a new suit!",
+    "tr": "Là một bộ cánh mới!"
+  },
+  {
+    "idx": 971,
+    "src": "- -Gee.",
+    "tr": "Trời ạ."
+  },
+  {
+    "idx": 972,
+    "src": "I’m a chip off the old block I’m a chip off the old block",
+    "tr": "Ta là cháu của ông nội ta"
+  },
+  {
+    "idx": 973,
+    "src": "- I’m a chip off the old block -",
+    "tr": "Ta là cháu của ông nội ta!"
+  },
+  {
+    "idx": 974,
+    "src": "What do you want, Stone? I’m busy.",
+    "tr": "Ngươi muốn gì, Stone? Ta bận rồi."
+  },
+  {
+    "idx": 975,
+    "src": "Doctor, I have a bad feeling about this.",
+    "tr": "Tiến sĩ, tôi có linh cảm không hay về việc này."
+  },
+  {
+    "idx": 976,
+    "src": "I don’t think your grandfather’s been completely honest with us.",
+    "tr": "Tôi nghĩ ông nội ngài đã không hoàn toàn thành thật."
+  },
+  {
+    "idx": 977,
+    "src": "It was something Shadow said.",
+    "tr": "Tôi nghi vì điều Shadow nói."
+  },
+  {
+    "idx": 978,
+    "src": "There’s more to their plan.",
+    "tr": "Kế hoạch của họ còn gì đó."
+  },
+  {
+    "idx": 979,
+    "src": "How dare you!",
+    "tr": "Sao ngươi dám!"
+  },
+  {
+    "idx": 980,
+    "src": "You have been jealous of my long-lost grand-Pop-Tart",
+    "tr": "Ngươi ghen tị với ông nội thất lạc của ta ngay từ đầu!"
+  },
+  {
+    "idx": 981,
+    "src": "since the very beginning!",
+    "tr": "Ngươi ghen tị với ông nội thất lạc của ta ngay từ đầu!"
+  },
+  {
+    "idx": 982,
+    "src": "I no longer require your obsequious groveling.",
+    "tr": "Ta không cần ngươi khúm núm xu nịnh nữa."
+  },
+  {
+    "idx": 983,
+    "src": "Consider this your notice of termination.",
+    "tr": "Hãy xem đây là thông báo chấm dứt hợp đồng."
+  },
+  {
+    "idx": 984,
+    "src": "Your letter of reference will be L for loser.",
+    "tr": "Thư giới thiệu dành cho ngươi sẽ chỉ có chữ Kẻ Thảm bại."
+  },
+  {
+    "idx": 985,
+    "src": "Of course, I’ll expect you to stay on until you’ve been successfully cloned.",
+    "tr": "Tất nhiên, ta mong ngươi ở lại đến khi ta tạo ra bản sao của ngươi."
+  },
+  {
+    "idx": 986,
+    "src": "But you and I are done!",
+    "tr": "Nhưng ngươi và ta coi như xong!"
+  },
+  {
+    "idx": 987,
+    "src": "Like a blackened catfish dinner!",
+    "tr": "Gương vỡ rồi khỏi lành nữa!"
+  },
+  {
+    "idx": 988,
+    "src": "Sir, it’s too dangerous, and I’m not there to protect you.",
+    "tr": "Thưa ngài, không có tôi bảo vệ ngài thì quá nguy hiểm."
+  },
+  {
+    "idx": 989,
+    "src": "I already lost you once! I--",
+    "tr": "- Tôi đã mất ngài một lần! Tôi… - Ngưng nhận thư. Đã chặn và báo cáo."
+  },
+  {
+    "idx": 990,
+    "src": "Unsubscribed, blocked and reported.",
+    "tr": "- Tôi đã mất ngài một lần! Tôi… - Ngưng nhận thư. Đã chặn và báo cáo."
+  },
+  {
+    "idx": 991,
+    "src": "I can’t lose you again.",
+    "tr": "Tôi không thể mất ngài lần nữa."
+  },
+  {
+    "idx": 992,
+    "src": "Do the honors,",
+    "tr": "Vinh dự này dành cho…"
+  },
+  {
+    "idx": 993,
+    "src": "grandson.",
+    "tr": "cháu trai."
+  },
+  {
+    "idx": 994,
+    "src": "Here we go.",
+    "tr": "Bắt đầu thôi."
+  },
+  {
+    "idx": 995,
+    "src": "-It’ll be okay, Sonic. -It’ll be okay?",
+    "tr": "Sẽ ổn thôi, Sonic. Sẽ ổn sao?"
+  },
+  {
+    "idx": 996,
+    "src": "Tom is fighting for his life, and you think it’ll be okay?",
+    "tr": "Ba Tom đang phải chiến đấu giành mạng sống mà cậu nghĩ là ổn hả?"
+  },
+  {
+    "idx": 997,
+    "src": "The fox is simply trying to comfort you.",
+    "tr": "Cáo đơn giản là đang an ủi cậu thôi."
+  },
+  {
+    "idx": 998,
+    "src": "Comfort’s not what I need right now.",
+    "tr": "Lúc này tôi không cần an ủi."
+  },
+  {
+    "idx": 999,
+    "src": "I need to stop them. By any means necessary.",
+    "tr": "Tôi phải chặn chúng lại. Bằng mọi cách cần thiết."
+  },
+  {
+    "idx": 1000,
+    "src": "Wait, you don’t mean--",
+    "tr": "Khoan, ý cậu là…"
+  },
+  {
+    "idx": 1001,
+    "src": "The Master Emerald.",
+    "tr": "Đại Ngọc Lục Bảo."
+  },
+  {
+    "idx": 1002,
+    "src": "The Emerald must never be wielded for vengeance.",
+    "tr": "Không bao giờ được sử dụng Đại Ngọc Lục Bảo để báo thù."
+  },
+  {
+    "idx": 1003,
+    "src": "Not ever! We swore a sacred oath.",
+    "tr": "Không bao giờ! Chúng ta đã thề lời thề linh thiêng."
+  },
+  {
+    "idx": 1004,
+    "src": "Don’t talk to me about oaths. Not now!",
+    "tr": "Đừng nói với tôi về lời thề. Đâu phải lúc chứ!"
+  },
+  {
+    "idx": 1005,
+    "src": "But you told Tom using the Emerald wasn’t the right choice.",
+    "tr": "Nhưng cậu bảo ba Tom là dùng Ngọc Lục Bảo không phải lựa chọn đúng."
+  },
+  {
+    "idx": 1006,
+    "src": "Well, now it’s the only choice.",
+    "tr": "Giờ thì nó là lựa chọn duy nhất."
+  },
+  {
+    "idx": 1007,
+    "src": "And if neither of you have the guts to help me,",
+    "tr": "Và nếu cả hai cậu không dám giúp tôi, tôi sẽ làm một mình."
+  },
+  {
+    "idx": 1008,
+    "src": "then I’ll do it alone.",
+    "tr": "Và nếu cả hai cậu không dám giúp tôi, tôi sẽ làm một mình."
+  },
+  {
+    "idx": 1009,
+    "src": "But I thought the three of us were a team.",
+    "tr": "Nhưng tôi tưởng ba chúng ta là một đội."
+  },
+  {
+    "idx": 1010,
+    "src": "I thought that’s what made us special.",
+    "tr": "Tôi tưởng chính điều đó làm chúng ta đặc biệt."
+  },
+  {
+    "idx": 1011,
+    "src": "-I’m not asking you twice, Knuckles. -",
+    "tr": "Tôi không hỏi hai lần đâu, Knuckles."
+  },
+  {
+    "idx": 1012,
+    "src": "Where is the Master Emerald?",
+    "tr": "Đại Ngọc Lục Bảo ở đâu?"
+  },
+  {
+    "idx": 1013,
+    "src": "Your heart is being consumed by anger, hedgehog.",
+    "tr": "Trái tim cậu đang bị sự giận dữ chiếm lĩnh, nhím à."
+  },
+  {
+    "idx": 1014,
+    "src": "You are in no condition to make decisions right now.",
+    "tr": "Giờ cậu không bình tĩnh để ra quyết định."
+  },
+  {
+    "idx": 1015,
+    "src": "I know you’re upset about Tom. We all are.",
+    "tr": "Tôi biết cậu buồn về chuyện ba Tom. Tất cả đều buồn."
+  },
+  {
+    "idx": 1016,
+    "src": "Last chance. Where is it?",
+    "tr": "Cơ hội cuối. Nó đâu?"
+  },
+  {
+    "idx": 1017,
+    "src": "Don’t do this.",
+    "tr": "Đừng làm vậy."
+  },
+  {
+    "idx": 1018,
+    "src": "Part of our oath is to trust each other.",
+    "tr": "Một phần của lời thề là tin tưởng lẫn nhau."
+  },
+  {
+    "idx": 1019,
+    "src": "And I must abide by that promise, even if you have chosen to break it.",
+    "tr": "Và tôi phải tuân theo lời thề đó, ngay cả khi cậu chọn phá vỡ nó."
+  },
+  {
+    "idx": 1020,
+    "src": "But heed this warning.",
+    "tr": "Nhưng nghe lời cảnh báo này."
+  },
+  {
+    "idx": 1021,
+    "src": "The Master Emerald is guarded by a fearsome warrior.",
+    "tr": "Đại Ngọc Lục Bảo do một chiến binh đáng sợ canh giữ."
+  },
+  {
+    "idx": 1022,
+    "src": "And to seize this ultimate power, you will have to go through him.",
+    "tr": "Và để lấy được sức mạnh tối thượng, cậu phải vượt qua ông ta."
+  },
+  {
+    "idx": 1023,
+    "src": "Okay, Wade, all comes down to this.",
+    "tr": "Được rồi, Wade, đây chính là phút quyết định."
+  },
+  {
+    "idx": 1024,
+    "src": "Last few seconds. Whipple down the ice.",
+    "tr": "Một vài giây cuối cùng. Whipple tràn xuống."
+  },
+  {
+    "idx": 1025,
+    "src": "He shoots, he scores!",
+    "tr": "Anh ấy sút, ghi bàn!"
+  },
+  {
+    "idx": 1026,
+    "src": "Wade Whipple is a champion again!",
+    "tr": "Một lần nữa, Wade Whipple là nhà vô địch!"
+  },
+  {
+    "idx": 1027,
+    "src": "Oh, hey, Sonic. See my goal? Pretty sick, right?",
+    "tr": "Chào, Sonic. Thấy chú ghi bàn không? Khá là ngầu hả?"
+  },
+  {
+    "idx": 1028,
+    "src": "I’m here for the Emerald.",
+    "tr": "Cháu đến lấy ngọc Lục Bảo."
+  },
+  {
+    "idx": 1029,
+    "src": "Look, Sonic, I’m sorry.",
+    "tr": "Nghe này, Sonic. Chú xin lỗi."
+  },
+  {
+    "idx": 1030,
+    "src": "I promised to guard this emerald with my life.",
+    "tr": "Chú đã hứa sẽ canh giữ viên ngọc này bằng tính mạng."
+  },
+  {
+    "idx": 1031,
+    "src": "I will do whatever it takes--",
+    "tr": "Chú sẽ làm tất cả mọi thứ…"
+  },
+  {
+    "idx": 1032,
+    "src": "Well, I tried.",
+    "tr": "Chà, chú đã cố."
+  },
+  {
+    "idx": 1033,
+    "src": "Sonic!",
+    "tr": "Sonic!"
+  },
+  {
+    "idx": 1034,
+    "src": "Too bright!",
+    "tr": "Chói quá!"
+  },
+  {
+    "idx": 1035,
+    "src": "This is an urgent national emergency broadcast.",
+    "tr": "Đây là chương trình phát sóng khẩn cấp toàn quốc."
+  },
+  {
+    "idx": 1036,
+    "src": "A spacecraft designed by the agency GUN",
+    "tr": "Một phi thuyền của Đội Bảo vệ Liên hợp quốc"
+  },
+  {
+    "idx": 1037,
+    "src": "has been hijacked and launched out of the River Thames.",
+    "tr": "đã bị không tặc cướp và bay lên từ sông Thames."
+  },
+  {
+    "idx": 1038,
+    "src": "All residents are urged to seek immediate shelter.",
+    "tr": "Mọi công dân lập tức tìm nơi trú ẩn."
+  },
+  {
+    "idx": 1039,
+    "src": "It’s time, Shadow.",
+    "tr": "Đến lúc rồi, Shadow à."
+  },
+  {
+    "idx": 1040,
+    "src": "Professor, is this really what Maria would have wanted?",
+    "tr": "Giáo sư, đây có thực sự là điều Maria muốn không?"
+  },
+  {
+    "idx": 1041,
+    "src": "The question isn’t what Maria would have wanted.",
+    "tr": "Câu hỏi không phải Maria muốn gì."
+  },
+  {
+    "idx": 1042,
+    "src": "It’s what do they deserve.",
+    "tr": "Mà là chúng xứng đáng nhận điều gì."
+  },
+  {
+    "idx": 1043,
+    "src": "Remember what she meant to us.",
+    "tr": "Hãy nhớ Maria có ý nghĩa thế nào với chúng ta."
+  },
+  {
+    "idx": 1044,
+    "src": "Remember what they took from us.",
+    "tr": "Hãy nhớ chúng đã lấy đi những gì của chúng ta."
+  },
+  {
+    "idx": 1045,
+    "src": "-Kids! We have to go, now! -",
+    "tr": "Mấy đứa! Chúng ta phải đi ngay!"
+  },
+  {
+    "idx": 1046,
+    "src": "They want to take Shadow away from us, Maria!",
+    "tr": "Họ muốn cướp Shadow khỏi chúng ta, Maria!"
+  },
+  {
+    "idx": 1047,
+    "src": "Hey! Hey! What are you doing? Those are children.",
+    "tr": "Này này! Các người làm gì? Chúng là trẻ con!"
+  },
+  {
+    "idx": 1048,
+    "src": "-We’ve got our orders, Walters! -Stand down!",
+    "tr": "- Chúng tôi có lệnh, Walters! - Lùi lại!"
+  },
+  {
+    "idx": 1049,
+    "src": "Huh?",
+    "tr": "Hả?"
+  },
+  {
+    "idx": 1050,
+    "src": "Maria!",
+    "tr": "Maria!"
+  },
+  {
+    "idx": 1051,
+    "src": "Excuse me, Grand Paso Doble.",
+    "tr": "Xin lỗi, thưa ông nội yêu quý."
+  },
+  {
+    "idx": 1052,
+    "src": "What is that thermonuclear gerbil doing?",
+    "tr": "Con chuột nhảy nhiệt hạch kia đang làm gì vậy?"
+  },
+  {
+    "idx": 1053,
+    "src": "Infusing the core with chaos energy.",
+    "tr": "Hòa lõi năng lượng với năng lượng hỗn độn."
+  },
+  {
+    "idx": 1054,
+    "src": "That’s my little secret.",
+    "tr": "Đó là bí mật nho nhỏ của ta."
+  },
+  {
+    "idx": 1055,
+    "src": "The Eclipse Cannon is about to turn this planet",
+    "tr": "Đại bác Thiên Thực sẽ biến hành tinh này thành đống đổ nát hoang tàn,"
+  },
+  {
+    "idx": 1056,
+    "src": "into a flaming pile of rubble,",
+    "tr": "Đại bác Thiên Thực sẽ biến hành tinh này thành đống đổ nát hoang tàn,"
+  },
+  {
+    "idx": 1057,
+    "src": "wiping out everything in a 25,000-mile radius.",
+    "tr": "xóa sạch mọi thứ trong vòng bán kính 25.000 dặm."
+  },
+  {
+    "idx": 1058,
+    "src": "Including us.",
+    "tr": "Kể cả chúng ta."
+  },
+  {
+    "idx": 1059,
+    "src": "What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 1060,
+    "src": "We can’t annihilate the Earth!",
+    "tr": "Chúng ta không thể hủy diệt Trái Đất!"
+  },
+  {
+    "idx": 1061,
+    "src": "Hmm?",
+    "tr": "Ừm?"
+  },
+  {
+    "idx": 1062,
+    "src": "By combining our genius, we can rule humanity. Together!",
+    "tr": "Bằng cách kết hợp trí tuệ thiên tài, chúng ta có thể thống trị nhân loại cùng nhau!"
+  },
+  {
+    "idx": 1063,
+    "src": "Humanity is a failed experiment.",
+    "tr": "Nhân loại là một thí nghiệm thất bại."
+  },
+  {
+    "idx": 1064,
+    "src": "If anyone should know that, it’s you.",
+    "tr": "Hơn ai hết, cháu phải biết thế chứ."
+  },
+  {
+    "idx": 1065,
+    "src": "All your life, you’ve been rejected by this world.",
+    "tr": "Cả cuộc đời, cháu đã bị thế giới này từ chối."
+  },
+  {
+    "idx": 1066,
+    "src": "You have nothing down there.",
+    "tr": "Cháu không có gì dưới đó cả."
+  },
+  {
+    "idx": 1067,
+    "src": "No one who cares about you.",
+    "tr": "Không ai quan tâm đến cháu."
+  },
+  {
+    "idx": 1068,
+    "src": "But I have you now.",
+    "tr": "Nhưng giờ cháu đã có ông."
+  },
+  {
+    "idx": 1069,
+    "src": "We’re family.",
+    "tr": "Chúng ta là gia đình."
+  },
+  {
+    "idx": 1070,
+    "src": "We have each other.",
+    "tr": "Chúng ta có nhau."
+  },
+  {
+    "idx": 1071,
+    "src": "Oh, Ivo…",
+    "tr": "Ồ, Ivo,"
+  },
+  {
+    "idx": 1072,
+    "src": "you’re no Maria.",
+    "tr": "cháu không phải là Maria."
+  },
+  {
+    "idx": 1073,
+    "src": "The moment I lost her, my family was gone forever!",
+    "tr": "Giây phút ta mất con bé, gia đình của ta đã mãi mãi không còn!"
+  },
+  {
+    "idx": 1074,
+    "src": "The only way to give Maria’s life meaning",
+    "tr": "Điều duy nhất khiến cuộc đời Maria có ý nghĩa"
+  },
+  {
+    "idx": 1075,
+    "src": "is to destroy the world that took her from me.",
+    "tr": "là hủy diệt thế giới đã cướp con bé khỏi ta."
+  },
+  {
+    "idx": 1076,
+    "src": "So, I’m burning it all down!",
+    "tr": "Nên ta sẽ hủy diệt tất cả!"
+  },
+  {
+    "idx": 1077,
+    "src": "It’s done.",
+    "tr": "Xong rồi."
+  },
+  {
+    "idx": 1078,
+    "src": "Good work, Shadow.",
+    "tr": "Tốt lắm, Shadow."
+  },
+  {
+    "idx": 1079,
+    "src": "I’m prepping the firing sequence.",
+    "tr": "Ta đang chuẩn bị tiến trình khai hỏa."
+  },
+  {
+    "idx": 1080,
+    "src": "The weapon will be fully charged in ten minutes.",
+    "tr": "Vũ khí sẽ được nạp đầy năng lượng trong mười phút."
+  },
+  {
+    "idx": 1081,
+    "src": "It’s almost finished, Maria.",
+    "tr": "Sắp xong rồi, Maria."
+  },
+  {
+    "idx": 1082,
+    "src": "You will have justice.",
+    "tr": "Cậu sẽ đòi lại được công bằng."
+  },
+  {
+    "idx": 1083,
+    "src": "What is that?",
+    "tr": "Cái gì vậy?"
+  },
+  {
+    "idx": 1084,
+    "src": "Is GUN launching missiles at us?",
+    "tr": "Đội Bảo vệ Liên hợp quốc phóng tên lửa về phía ta?"
+  },
+  {
+    "idx": 1085,
+    "src": "Impossible. It’s moving too fast.",
+    "tr": "Không thể. Nó di chuyển quá nhanh."
+  },
+  {
+    "idx": 1086,
+    "src": "It’s him.",
+    "tr": "Là nó."
+  },
+  {
+    "idx": 1087,
+    "src": "You hurt my family. This ends now!",
+    "tr": "Các người làm hại gia đình tôi. Chuyện này kết thúc tại đây!"
+  },
+  {
+    "idx": 1088,
+    "src": "Now, you know my anger. The pain I’ve felt for 50 years.",
+    "tr": "Giờ ngươi đã hiểu cơn giận của ta. Nỗi đau ta đã gặm nhấm 50 năm."
+  },
+  {
+    "idx": 1089,
+    "src": "And you’ve made the same choice I did.",
+    "tr": "Và giờ ngươi cũng lựa chọn giống như ta."
+  },
+  {
+    "idx": 1090,
+    "src": "-I’m nothing like you! -We’ll see.",
+    "tr": "Ta không giống ngươi! Để rồi xem."
+  },
+  {
+    "idx": 1091,
+    "src": "Show yourself, coward!",
+    "tr": "Ra mặt đi, đồ hèn!"
+  },
+  {
+    "idx": 1092,
+    "src": "-You were right about one thing. -",
+    "tr": "Ngươi đã đúng về một chuyện."
+  },
+  {
+    "idx": 1093,
+    "src": "This ends now.",
+    "tr": "Kết thúc thôi."
+  },
+  {
+    "idx": 1094,
+    "src": "What’s happening? Where are they?",
+    "tr": "Chuyện gì đang xảy ra? Chúng đâu rồi?"
+  },
+  {
+    "idx": 1095,
+    "src": "-Up there. -Where?",
+    "tr": "- Trên kia. - Ở đâu?"
+  },
+  {
+    "idx": 1096,
+    "src": "-Higher. -Hmm?",
+    "tr": "Cao hơn nữa."
+  },
+  {
+    "idx": 1097,
+    "src": "- -Left yourself open.",
+    "tr": "Ông hớ hênh rồi."
+  },
+  {
+    "idx": 1098,
+    "src": "-Ivo! What are you doing? -Thwarting your evil plan!",
+    "tr": "Ivo! Cháu làm gì đấy? Phá kế hoạch ác độc của ông!"
+  },
+  {
+    "idx": 1099,
+    "src": "-Not the mustache! -Agreed.",
+    "tr": "- Đừng đụng ria mép! - Đồng ý."
+  },
+  {
+    "idx": 1100,
+    "src": "Let go on three. One, two, three!",
+    "tr": "Đếm đến ba thả ra nha. Một, hai, ba!"
+  },
+  {
+    "idx": 1101,
+    "src": "Oh, a nano-fist.",
+    "tr": "Nắm đấm nano."
+  },
+  {
+    "idx": 1102,
+    "src": "I haven’t seen that since I hate-watched Green Lantern in 2011.",
+    "tr": "Cháu không thấy thứ đó từ khi vừa xem vừa chê Green Lantern hồi năm 2011."
+  },
+  {
+    "idx": 1103,
+    "src": "I was saving it for Comic-Con.",
+    "tr": "Ta để dành để đi Comic-Con,"
+  },
+  {
+    "idx": 1104,
+    "src": "But now there won’t be a Comic-Con!",
+    "tr": "nhưng giờ sẽ không còn Comic-Con nữa!"
+  },
+  {
+    "idx": 1105,
+    "src": "Why are you alone? Where are your friends?",
+    "tr": "Sao ngươi có một mình? Bạn bè ngươi đâu rồi?"
+  },
+  {
+    "idx": 1106,
+    "src": "They tried to stop you, didn’t they? But you came anyway.",
+    "tr": "Bọn chúng luôn cố ngăn ngươi, đúng không? Nhưng ngươi cứ đến."
+  },
+  {
+    "idx": 1107,
+    "src": "Your anger was too much.",
+    "tr": "Cơn giận của ngươi quá lớn."
+  },
+  {
+    "idx": 1108,
+    "src": "What kind of hero abandons his friends to pursue revenge?",
+    "tr": "Anh hùng nào lại bỏ rơi bạn bè để đi trả thù chứ?"
+  },
+  {
+    "idx": 1109,
+    "src": "Abandons his family!",
+    "tr": "Bỏ rơi cả gia đình!"
+  },
+  {
+    "idx": 1110,
+    "src": "Don’t you dare talk about my family.",
+    "tr": "Ngươi còn dám nói về gia đình ta."
+  },
+  {
+    "idx": 1111,
+    "src": "And here I thought you cared for them.",
+    "tr": "Ta cứ tưởng ngươi lo cho họ lắm."
+  },
+  {
+    "idx": 1112,
+    "src": "Especially the one… What’s his name?",
+    "tr": "Đặc biệt là gã… Tên gì ấy nhỉ?"
+  },
+  {
+    "idx": 1113,
+    "src": "Tom?",
+    "tr": "Tom à?"
+  },
+  {
+    "idx": 1114,
+    "src": "Go ahead. Finish it!",
+    "tr": "Làm đi. Kết liễu đi!"
+  },
+  {
+    "idx": 1115,
+    "src": "What are you waiting for? Do it!",
+    "tr": "Ngươi còn đợi chờ gì? Làm đi!"
+  },
+  {
+    "idx": 1116,
+    "src": "- -I’m right here!",
+    "tr": "Ta ở ngay đây!"
+  },
+  {
+    "idx": 1117,
+    "src": "You didn’t let your pain change who you are…",
+    "tr": "Con không để nỗi đau thay đổi con người mình"
+  },
+  {
+    "idx": 1118,
+    "src": "in here.",
+    "tr": "ở đây."
+  },
+  {
+    "idx": 1119,
+    "src": "This is not who I am.",
+    "tr": "Đây không phải là mình."
+  },
+  {
+    "idx": 1120,
+    "src": "What are you doing? You won. Take your revenge.",
+    "tr": "Ngươi làm gì vậy? Ngươi thắng rồi. Trả thù đi."
+  },
+  {
+    "idx": 1121,
+    "src": "There are no winners with revenge.",
+    "tr": "Trả thù thì không có kẻ thắng."
+  },
+  {
+    "idx": 1122,
+    "src": "Wow. Look at all those stars.",
+    "tr": "Chà. Nhìn những ngôi sao kìa."
+  },
+  {
+    "idx": 1123,
+    "src": "They’re like diamonds.",
+    "tr": "Như những viên kim cương vậy."
+  },
+  {
+    "idx": 1124,
+    "src": "The last time I sat beneath stars like this…",
+    "tr": "Lần trước ta ngồi bên dưới những vì sao như thế này"
+  },
+  {
+    "idx": 1125,
+    "src": "I was with her.",
+    "tr": "là với bạn ấy."
+  },
+  {
+    "idx": 1126,
+    "src": "I’ve felt this pain for so long.",
+    "tr": "Ta đã chịu nỗi đau này quá lâu."
+  },
+  {
+    "idx": 1127,
+    "src": "It’s all I know.",
+    "tr": "Ta chỉ biết mỗi điều đó."
+  },
+  {
+    "idx": 1128,
+    "src": "When I lost Longclaw, I felt the same way.",
+    "tr": "Khi mẹ Longclaw mất, tôi cũng thấy như thế."
+  },
+  {
+    "idx": 1129,
+    "src": "Did your pain eventually go away?",
+    "tr": "Cuối cùng nỗi đau của cậu có tan biến không?"
+  },
+  {
+    "idx": 1130,
+    "src": "No. But in time, I learned there’s something",
+    "tr": "Không. Nhưng tôi học được là có thứ còn mạnh mẽ hơn nỗi đau."
+  },
+  {
+    "idx": 1131,
+    "src": "even more powerful than pain.",
+    "tr": "Nhưng tôi học được là có thứ còn mạnh mẽ hơn nỗi đau."
+  },
+  {
+    "idx": 1132,
+    "src": "The love we felt for each other.",
+    "tr": "Là tình yêu chúng ta dành cho nhau."
+  },
+  {
+    "idx": 1133,
+    "src": "That’s what you need to hold on to, Shadow.",
+    "tr": "Đó là thứ cậu cần giữ chặt lấy, Shadow ạ."
+  },
+  {
+    "idx": 1134,
+    "src": "Maria might be gone, but your love will always remain.",
+    "tr": "Maria có thể đã mất, nhưng tình yêu của cậu sẽ còn mãi."
+  },
+  {
+    "idx": 1135,
+    "src": "\"The light shines even though the star is gone.\"",
+    "tr": "\"Ánh sáng vẫn tỏa sáng dù ngôi sao đã tắt.\""
+  },
+  {
+    "idx": 1136,
+    "src": "This whole mess is my fault.",
+    "tr": "Tất cả sự hỗn loạn này là lỗi của tôi."
+  },
+  {
+    "idx": 1137,
+    "src": "I’ve been so blinded by rage, I thought I had no choice.",
+    "tr": "Cơn giận đã che mờ mắt tôi, tôi tưởng… mình không có lựa chọn nào khác."
+  },
+  {
+    "idx": 1138,
+    "src": "You always have a choice.",
+    "tr": "Cậu luôn có sự lựa chọn."
+  },
+  {
+    "idx": 1139,
+    "src": "But making the right one is never easy.",
+    "tr": "Nhưng lựa chọn đúng đắn không bao giờ dễ dàng."
+  },
+  {
+    "idx": 1140,
+    "src": "- -One more thing I learned",
+    "tr": "Một điều nữa tôi học được là khi làm hỏng chuyện gì đó,"
+  },
+  {
+    "idx": 1141,
+    "src": "is that when you really screw something up,",
+    "tr": "Một điều nữa tôi học được là khi làm hỏng chuyện gì đó,"
+  },
+  {
+    "idx": 1142,
+    "src": "you can’t fix it on your own.",
+    "tr": "cậu không thể sửa chữa một mình."
+  },
+  {
+    "idx": 1143,
+    "src": "Gotta go fast.",
+    "tr": "Phải chạy nhanh lên."
+  },
+  {
+    "idx": 1144,
+    "src": "Don’t tell me you’ve got a catchphrase.",
+    "tr": "Đừng nói đó là câu cửa miệng của cậu nha."
+  },
+  {
+    "idx": 1145,
+    "src": "That’s right, new hedgehog. And everyone loves it.",
+    "tr": "Đúng là như thế đấy, nhím mới ạ. Và mọi người đều thích câu đó."
+  },
+  {
+    "idx": 1146,
+    "src": "Live and learn! If you beg or if you borrow",
+    "tr": "Sống và học hỏi! Nếu bạn cầu xin hoặc nếu bạn mượn"
+  },
+  {
+    "idx": 1147,
+    "src": "Live and learn! You may never find your way",
+    "tr": "Sống và học hỏi! Bạn có thể không bao giờ tìm thấy con đường của mình"
+  },
+  {
+    "idx": 1148,
+    "src": "- Woah-oh-oh-oh yeah -",
+    "tr": "- Woah-oh-oh-ồ vâng -"
+  },
+  {
+    "idx": 1149,
+    "src": "-I… will… not… try… -",
+    "tr": "Tôi… sẽ… không… cố…"
+  },
+  {
+    "idx": 1150,
+    "src": "…to stop… my… elders… from… destroying… the… world!",
+    "tr": "ngăn… ông… cha… tôi… hủy diệt… thế… giới!"
+  },
+  {
+    "idx": 1151,
+    "src": "Playtime is over.",
+    "tr": "Hết giờ chơi rồi."
+  },
+  {
+    "idx": 1152,
+    "src": "There’s no going back now.",
+    "tr": "Không còn đường quay lại nữa."
+  },
+  {
+    "idx": 1153,
+    "src": "Set up defense.",
+    "tr": "Dựng hàng rào phòng thủ."
+  },
+  {
+    "idx": 1154,
+    "src": "-Damn you, autocorrect! -",
+    "tr": "Bực mình, dám tự động sửa!"
+  },
+  {
+    "idx": 1155,
+    "src": "-Mantis! -",
+    "tr": "Bọ ngựa!"
+  },
+  {
+    "idx": 1156,
+    "src": "Oh!",
+    "tr": "Ồ!"
+  },
+  {
+    "idx": 1157,
+    "src": "- -Whee!",
+    "tr": "- -Ồ!"
+  },
+  {
+    "idx": 1158,
+    "src": "I’m right here, arach-nerd.",
+    "tr": "Ở ngay đây nè, ông nội nhền nhện."
+  },
+  {
+    "idx": 1159,
+    "src": "That’s what I call mantis-scaping.",
+    "tr": "Đây chính là cú cắt bọ ngựa."
+  },
+  {
+    "idx": 1160,
+    "src": "That’s elder abuse!",
+    "tr": "Đây là ngược đãi người già!"
+  },
+  {
+    "idx": 1161,
+    "src": "Alert! Alert! Alert!",
+    "tr": "Báo động!"
+  },
+  {
+    "idx": 1162,
+    "src": "Shadow, I see you’ve chosen betrayal.",
+    "tr": "Shadow, thì ra ngươi chọn phản bội."
+  },
+  {
+    "idx": 1163,
+    "src": "And you were once so useful to me.",
+    "tr": "Ngươi từng hữu dụng với ta."
+  },
+  {
+    "idx": 1164,
+    "src": "-Ready to recycle some tin cans? -Just try to keep up.",
+    "tr": "Cậu sẵn sàng tái chế lon thiếc chưa? Cố bắt kịp đi."
+  },
+  {
+    "idx": 1165,
+    "src": "Please, Grampsy, don’t do this!",
+    "tr": "Làm ơn, Ông nội ơi, đừng làm vậy!"
+  },
+  {
+    "idx": 1166,
+    "src": "Sorry, kiddo. Bring Your Grandkid to Work Day is over.",
+    "tr": "Xin lỗi, bé con. Thời gian gia đình đầm ấm bên nhau đã kết thúc."
+  },
+  {
+    "idx": 1167,
+    "src": "Any last words?",
+    "tr": "Có trăng trối gì không?"
+  },
+  {
+    "idx": 1168,
+    "src": "Just one thing…",
+    "tr": "Chỉ một điều"
+  },
+  {
+    "idx": 1169,
+    "src": "that I never thought I’d say.",
+    "tr": "cháu chưa từng nghĩ mình sẽ nói."
+  },
+  {
+    "idx": 1170,
+    "src": "What is it?",
+    "tr": "Là gì vậy?"
+  },
+  {
+    "idx": 1171,
+    "src": "\"I love you\"?",
+    "tr": "\"Cháu yêu ông\"?"
+  },
+  {
+    "idx": 1172,
+    "src": "No. It was something even better.",
+    "tr": "Không. Còn tuyệt vời hơn thế."
+  },
+  {
+    "idx": 1173,
+    "src": "But I’m not gonna say it if that’s the way you’re gonna be.",
+    "tr": "Nhưng cháu sẽ không nói nếu ông cứ như thế này."
+  },
+  {
+    "idx": 1174,
+    "src": "Okay. Bye.",
+    "tr": "Được thôi. Tạm biệt."
+  },
+  {
+    "idx": 1175,
+    "src": "Grandchildren. All the fun and none of the responsibility.",
+    "tr": "Cháu chắt. Có thì vui mà lại không phải chịu trách nhiệm gì."
+  },
+  {
+    "idx": 1176,
+    "src": "Who said life was pointless?",
+    "tr": "Ai nói cuộc sống vô nghĩa?"
+  },
+  {
+    "idx": 1177,
+    "src": "-Huh? -Oh, right.",
+    "tr": "Đúng rồi. Chính ông nói."
+  },
+  {
+    "idx": 1178,
+    "src": "You did.",
+    "tr": "Đúng rồi. Chính ông nói."
+  },
+  {
+    "idx": 1179,
+    "src": "- - Victory!",
+    "tr": "Chiến thắng!"
+  },
+  {
+    "idx": 1180,
+    "src": "Say what you want about my granddad,",
+    "tr": "Các người muốn nói gì về ông cũng được,"
+  },
+  {
+    "idx": 1181,
+    "src": "he made one hell of a bug zapper.",
+    "tr": "ông đã tạo ra máy diệt côn trùng tuyệt vời."
+  },
+  {
+    "idx": 1182,
+    "src": "- -We've got to stop that laser!",
+    "tr": "Chúng ta phải ngăn tia laser đó!"
+  },
+  {
+    "idx": 1183,
+    "src": "I knew there was something I was forgetting.",
+    "tr": "Ta biết mình đã quên gì đó mà."
+  },
+  {
+    "idx": 1184,
+    "src": "We’re out of time. The cannon is about to fire!",
+    "tr": "Chúng ta hết giờ rồi. Đại bác đang chuẩn bị khai hỏa!"
+  },
+  {
+    "idx": 1185,
+    "src": "Where are you?",
+    "tr": "Cậu đâu rồi?"
+  },
+  {
+    "idx": 1186,
+    "src": "Oh, you know, just making friends.",
+    "tr": "Tôi chỉ đang giao lưu với bạn mới thôi."
+  },
+  {
+    "idx": 1187,
+    "src": "They’re all yours.",
+    "tr": "Của cậu cả đấy."
+  },
+  {
+    "idx": 1188,
+    "src": "Follow me!",
+    "tr": "Theo tôi!"
+  },
+  {
+    "idx": 1189,
+    "src": "Now, this might hurt a little!",
+    "tr": "Giờ chịu đau một chút nhé!"
+  },
+  {
+    "idx": 1190,
+    "src": "So, this was your plan?",
+    "tr": "Vậy đây chính là kế hoạch của cậu?"
+  },
+  {
+    "idx": 1191,
+    "src": "Yeah. Would someone mind shutting down the giant death ray?",
+    "tr": "Phải. Có ai rảnh tắt cái tia sáng chết chóc khổng lồ kia không?"
+  },
+  {
+    "idx": 1192,
+    "src": "We can’t stop the cannon from firing.",
+    "tr": "Chúng ta không thể ngăn đại bác khai hỏa…"
+  },
+  {
+    "idx": 1193,
+    "src": "But we can steer it away from the Earth.",
+    "tr": "Nhưng ta có thể xoay nó tránh xa khỏi Trái Đất."
+  },
+  {
+    "idx": 1194,
+    "src": "-Coming around to starboard. -Aye-aye, Doc.",
+    "tr": "- Đang vòng sang mạn phải. - Rõ, tiến sĩ."
+  },
+  {
+    "idx": 1195,
+    "src": "Here we go.",
+    "tr": "Đổi hướng nào."
+  },
+  {
+    "idx": 1196,
+    "src": "- - It’s a little tight.",
+    "tr": "Hơi khó xoay."
+  },
+  {
+    "idx": 1197,
+    "src": "Definitely not power steering.",
+    "tr": "Chắc chắn không có trợ lực lái."
+  },
+  {
+    "idx": 1198,
+    "src": "- Keep turning! -",
+    "tr": "Tiếp tục… xoay đi."
+  },
+  {
+    "idx": 1199,
+    "src": "Jump in anytime here, guys!",
+    "tr": "Ta cần tiếp viện ngay!"
+  },
+  {
+    "idx": 1200,
+    "src": "Can’t… hold… much… longer.",
+    "tr": "Không thể… cầm cự… lâu… hơn nữa!"
+  },
+  {
+    "idx": 1201,
+    "src": "-Yes! -",
+    "tr": "Thế chứ!"
+  },
+  {
+    "idx": 1202,
+    "src": "I did it! I did it!",
+    "tr": "Ta làm được rồi!"
+  },
+  {
+    "idx": 1203,
+    "src": "Oh!",
+    "tr": "Ồ!"
+  },
+  {
+    "idx": 1204,
+    "src": "Look what you did!",
+    "tr": "Xem các ngươi đã làm gì!"
+  },
+  {
+    "idx": 1205,
+    "src": "-Hey, look down there! -Sonic!",
+    "tr": "- Này, nhìn mà xem! - Sonic!"
+  },
+  {
+    "idx": 1206,
+    "src": "Oh, Knuckles, please tell me you have a…",
+    "tr": "Knuckles, làm ơn nói là cậu vẫn còn…"
+  },
+  {
+    "idx": 1207,
+    "src": "-Last one. -Let’s make it count.",
+    "tr": "Cái cuối cùng. Hãy tận dụng."
+  },
+  {
+    "idx": 1208,
+    "src": "Ready for a little base of ball?",
+    "tr": "Sẵn sàng chơi bóng ném chày chưa?"
+  },
+  {
+    "idx": 1209,
+    "src": "Deep breath. One, two, three!",
+    "tr": "Hít sâu vào. Một… hai… ba!"
+  },
+  {
+    "idx": 1210,
+    "src": "Really!",
+    "tr": "Thật sự!"
+  },
+  {
+    "idx": 1211,
+    "src": "What’s happening?",
+    "tr": "- Thật sự luôn! - Có chuyện gì vậy?"
+  },
+  {
+    "idx": 1212,
+    "src": "The reactor core is overloading.",
+    "tr": "Lõi phản ứng bị quá tải."
+  },
+  {
+    "idx": 1213,
+    "src": "It’s only a matter of time before it blows.",
+    "tr": "Sớm muộn gì nó cũng nổ thôi."
+  },
+  {
+    "idx": 1214,
+    "src": "So, what does that mean for Earth?",
+    "tr": "Vậy Trái Đất sẽ như thế nào?"
+  },
+  {
+    "idx": 1215,
+    "src": "A radioactive atmosphere.",
+    "tr": "Một bầu khí quyển đầy phóng xạ."
+  },
+  {
+    "idx": 1216,
+    "src": "Rain that kills the crops and melts your flesh.",
+    "tr": "Mưa giết chết mùa màng và làm tan chảy da thịt."
+  },
+  {
+    "idx": 1217,
+    "src": "-Other than that… -We’re not done here!",
+    "tr": "Ngoài chuyện đó ra… Chúng ta vẫn chưa xong việc!"
+  },
+  {
+    "idx": 1218,
+    "src": "You try to stabilize the reactor. Buy me some time.",
+    "tr": "Ông cố ổn định lò phản ứng đi. Câu giờ giúp tôi."
+  },
+  {
+    "idx": 1219,
+    "src": "I’ll push the station away from Earth before it explodes.",
+    "tr": "Tôi sẽ đẩy trạm xa khỏi Trái Đất trước khi nó nổ tung."
+  },
+  {
+    "idx": 1220,
+    "src": "This is our last chance to do the right thing.",
+    "tr": "Đây là cơ hội cuối cùng… để chúng ta làm điều đúng đắn."
+  },
+  {
+    "idx": 1221,
+    "src": "Go with God…",
+    "tr": "Chúa phù hộ ngươi,"
+  },
+  {
+    "idx": 1222,
+    "src": "stinking Hedgehog.",
+    "tr": "nhím thúi."
+  },
+  {
+    "idx": 1223,
+    "src": "Core integrity failing.",
+    "tr": "Lõi phản ứng bị lỗi."
+  },
+  {
+    "idx": 1224,
+    "src": "I’ve got you, Sonic!",
+    "tr": "Có tôi đây, Sonic!"
+  },
+  {
+    "idx": 1225,
+    "src": "Initializing reactor core stabilizers.",
+    "tr": "Khởi động quy trình ổn định lõi phản ứng."
+  },
+  {
+    "idx": 1226,
+    "src": "This is Doctor Ivo Robotnik, dedicating my final livestream",
+    "tr": "Đây là tiến sĩ Ivo Robotnik, dành lần phát trực tiếp cuối cùng này"
+  },
+  {
+    "idx": 1227,
+    "src": "to one very special henchman…",
+    "tr": "cho một đàn em rất đặc biệt."
+  },
+  {
+    "idx": 1228,
+    "src": "Agent Stone.",
+    "tr": "Đặc vụ Stone."
+  },
+  {
+    "idx": 1229,
+    "src": "-No, no. Doctor, wait! -",
+    "tr": "Không, không. Tiến sĩ, khoan đã!"
+  },
+  {
+    "idx": 1230,
+    "src": "If I can’t rule the world…",
+    "tr": "Nếu ta không thể thống trị thế giới"
+  },
+  {
+    "idx": 1231,
+    "src": "I might as well save it",
+    "tr": "thì ta có thể cứu lấy nó"
+  },
+  {
+    "idx": 1232,
+    "src": "for the one and only person who ever cared about me.",
+    "tr": "cho người duy nhất từng quan tâm đến ta."
+  },
+  {
+    "idx": 1233,
+    "src": "Don’t do this, Doctor, please!",
+    "tr": "Đừng làm vậy, tiến sĩ, làm ơn!"
+  },
+  {
+    "idx": 1234,
+    "src": "Stone, you were more than a sycophant to me.",
+    "tr": "Stone, cậu không chỉ là kẻ xu nịnh ta."
+  },
+  {
+    "idx": 1235,
+    "src": "You were…",
+    "tr": "Cậu là…"
+  },
+  {
+    "idx": 1236,
+    "src": "a syco-friend.",
+    "tr": "một người bạn xu nịnh."
+  },
+  {
+    "idx": 1237,
+    "src": "I’ll miss your lattes with steamed Austrian goat milk.",
+    "tr": "Ta sẽ nhớ những ly latte với sữa dê Áo hâm nóng của cậu."
+  },
+  {
+    "idx": 1238,
+    "src": "I love the way you make ’em!",
+    "tr": "Ta rất thích cách pha của cậu!"
+  },
+  {
+    "idx": 1239,
+    "src": "So, I guess there’s only one thing left to say.",
+    "tr": "Nên ta đoán chỉ còn một điều cần nói."
+  },
+  {
+    "idx": 1240,
+    "src": "It’s been a real drag. Thanks for nothing.",
+    "tr": "Mệt mỏi tinh thần quá rồi. Cảm ơn không vì cái gì cả."
+  },
+  {
+    "idx": 1241,
+    "src": "Sonic, look.",
+    "tr": "Sonic, nhìn kìa."
+  },
+  {
+    "idx": 1242,
+    "src": "Shadow and Robotnik.",
+    "tr": "Shadow và Robotnik."
+  },
+  {
+    "idx": 1243,
+    "src": "They sacrificed themselves to save everyone.",
+    "tr": "Họ hy sinh để cứu tất cả mọi người."
+  },
+  {
+    "idx": 1244,
+    "src": "You always have a choice.",
+    "tr": "Cậu luôn có sự lựa chọn."
+  },
+  {
+    "idx": 1245,
+    "src": "Guys, I’m really sorry for running off like that.",
+    "tr": "Các cậu, tôi xin lỗi vì đã chạy đi như thế."
+  },
+  {
+    "idx": 1246,
+    "src": "I shouldn’t have left you behind.",
+    "tr": "Lẽ ra tôi không nên bỏ các cậu lại."
+  },
+  {
+    "idx": 1247,
+    "src": "The truth is…",
+    "tr": "Sự thật là"
+  },
+  {
+    "idx": 1248,
+    "src": "you’re the best teammates a hedgehog could ever ask for.",
+    "tr": "các cậu là những đồng đội tuyệt nhất nhím tôi từng có."
+  },
+  {
+    "idx": 1249,
+    "src": "And the best friends. Can you ever forgive me?",
+    "tr": "Và những người bạn tuyệt nhất. Các cậu có thể tha thứ cho tôi không?"
+  },
+  {
+    "idx": 1250,
+    "src": "Team Sonic?",
+    "tr": "Đội Sonic?"
+  },
+  {
+    "idx": 1251,
+    "src": "How about just \"Team?\"",
+    "tr": "Là \"đội\" thôi có được không?"
+  },
+  {
+    "idx": 1252,
+    "src": "Goodbye, Doctor.",
+    "tr": "Tạm biệt, tiến sĩ."
+  },
+  {
+    "idx": 1253,
+    "src": "-Big finish. - Mm!",
+    "tr": "Kết thúc hoành tráng."
+  },
+  {
+    "idx": 1254,
+    "src": "Now, that’s what I call teamwork.",
+    "tr": "Đây chính là làm việc như một đội."
+  },
+  {
+    "idx": 1255,
+    "src": "Okay! It’s ready!",
+    "tr": "Được rồi! Sẵn sàng!"
+  },
+  {
+    "idx": 1256,
+    "src": "-Hmm? -Knuckles, how could you?",
+    "tr": "Knuckles, sao cậu có thể?"
+  },
+  {
+    "idx": 1257,
+    "src": "Gotta be faster than that!",
+    "tr": "Phải nhanh hơn mới được!"
+  },
+  {
+    "idx": 1258,
+    "src": "Give me a break. Still moving a little slow over here.",
+    "tr": "Cho xin đi. Bố vẫn còn đang hồi phục đấy."
+  },
+  {
+    "idx": 1259,
+    "src": "-Donut Lord! -Yay!",
+    "tr": "- Chúa tể Donut! - Hoan hô!"
+  },
+  {
+    "idx": 1260,
+    "src": "-Okay, Knuckles, that’s-- -I am having the love.",
+    "tr": "- Được rồi, Knuckles… - Con đang có tình thương."
+  },
+  {
+    "idx": 1261,
+    "src": "I want the love!",
+    "tr": "Con muốn tình thương!"
+  },
+  {
+    "idx": 1262,
+    "src": "- Aw. -Get in here, Ozzy.",
+    "tr": "Qua đây nào, Ozzy."
+  },
+  {
+    "idx": 1263,
+    "src": "It’s great to be back together.",
+    "tr": "Thật tuyệt khi được về bên nhau."
+  },
+  {
+    "idx": 1264,
+    "src": "We’re stronger than ever.",
+    "tr": "Chúng ta mạnh mẽ hơn bao giờ hết."
+  },
+  {
+    "idx": 1265,
+    "src": "And nothing is gonna stand in our way.",
+    "tr": "Và không gì có thể cản đường chúng ta."
+  },
+  {
+    "idx": 1266,
+    "src": "Except that one piece of unfinished business.",
+    "tr": "Trừ một việc còn chưa hoàn thành."
+  },
+  {
+    "idx": 1267,
+    "src": "And way out in front, to the surprise of absolutely no one,",
+    "tr": "Và ở đằng trước, không ngoài dự đoán của mọi người, chính là Đám Mây Xanh!"
+  },
+  {
+    "idx": 1268,
+    "src": "it’s the Blue Blur! Often imitated, never duplicated, the one, the only--",
+    "tr": "Thường bị bắt chước, chưa từng bị lặp lại, độc nhất vô nhị…"
+  },
+  {
+    "idx": 1269,
+    "src": "Let’s do this!",
+    "tr": "Làm thôi!"
+  },
+  {
+    "idx": 1270,
+    "src": "Yeah!",
+    "tr": "Được!"
+  },
+  {
+    "idx": 1271,
+    "src": "- -All right, boys, try and keep up.",
+    "tr": "Được rồi, các cậu, cố mà bắt kịp đi."
+  },
+  {
+    "idx": 1272,
+    "src": "Days like these don't get much better Top down, good fam, good weather",
+    "tr": "Những ngày như thế này chẳng thể khá hơn được nữa Từ trên xuống, gia đình tốt, thời tiết đẹp"
+  },
+  {
+    "idx": 1273,
+    "src": "Days like these, we don't miss never Yeah, yeah",
+    "tr": "Những ngày như thế này, chúng ta không bao giờ bỏ lỡ Yeah, yeah"
+  },
+  {
+    "idx": 1274,
+    "src": "Last night things got a little bit crazy Pulled up doing 'bout 180",
+    "tr": "Đêm qua mọi thứ trở nên hơi điên rồ Kéo lên làm khoảng 180"
+  },
+  {
+    "idx": 1275,
+    "src": "Life goes fast, so there ain't no maybes Yeah, yeah",
+    "tr": "Cuộc sống trôi qua rất nhanh nên chẳng có gì có thể cả Yeah, yeah"
+  },
+  {
+    "idx": 1276,
+    "src": "Just give me that sunset Give me that ride",
+    "tr": "Hãy cho tôi ánh hoàng hôn đó Hãy cho tôi chuyến đi đó"
+  },
+  {
+    "idx": 1277,
+    "src": "Give me them stars out, four-wheel drive Taking that backroad, yeah, no lie",
+    "tr": "Hãy cho tôi những ngôi sao, xe bốn bánh Đi con đường ngược đó, vâng, không nói dối"
+  },
+  {
+    "idx": 1278,
+    "src": "Man, that sure feels nice Give me them real ones, ones I know",
+    "tr": "Ôi trời, điều đó thật tuyệt vời Hãy cho tôi những người thật sự, những người tôi biết"
+  },
+  {
+    "idx": 1279,
+    "src": "Do a little two-step, do-si-do Turn it up loud, bring in that crowd",
+    "tr": "Thực hiện hai bước một chút, do-si-do Vặn to lên, thu hút đám đông đó"
+  },
+  {
+    "idx": 1280,
+    "src": "Take it up high, then drop it low",
+    "tr": "Đưa lên cao rồi thả xuống thấp"
+  },
+  {
+    "idx": 1281,
+    "src": "We do this everywhere we go I think you know",
+    "tr": "Chúng ta làm điều này ở mọi nơi chúng ta đến, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1282,
+    "src": "This ain't no one-horse rodeo I think you know",
+    "tr": "Đây không phải là trò cưỡi ngựa một ngựa, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1283,
+    "src": "When we pull up, green lights our show I think you know",
+    "tr": "Khi chúng ta dừng lại, đèn xanh bật lên buổi trình diễn của chúng ta, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1284,
+    "src": "That we gon' run it, run it, run it 'Til we running out of road, oh, yeah",
+    "tr": "Rằng chúng ta sẽ chạy, chạy, chạy cho đến khi hết đường, ồ, vâng"
+  },
+  {
+    "idx": 1285,
+    "src": "Oh, yeah",
+    "tr": "Ồ, vâng"
+  },
+  {
+    "idx": 1286,
+    "src": "Run it, run it, run it 'Til we running out of road, oh, yeah",
+    "tr": "Chạy đi, chạy đi, chạy đi 'Cho đến khi chúng ta hết đường, ồ, vâng"
+  },
+  {
+    "idx": 1287,
+    "src": "We do this everywhere we go I think you know",
+    "tr": "Chúng ta làm điều này ở mọi nơi chúng ta đến, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1288,
+    "src": "This ain't no one-horse rodeo I think you know",
+    "tr": "Đây không phải là trò cưỡi ngựa một ngựa, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1289,
+    "src": "When we pull up, green lights our show I think you know",
+    "tr": "Khi chúng ta dừng lại, đèn xanh bật lên buổi trình diễn của chúng ta, tôi nghĩ bạn biết"
+  },
+  {
+    "idx": 1290,
+    "src": "That we gon' run it, run it, run it 'Til we running out of road, oh, yeah",
+    "tr": "Rằng chúng ta sẽ chạy, chạy, chạy cho đến khi hết đường, ồ, vâng"
+  },
+  {
+    "idx": 1291,
+    "src": "Oh, yeah",
+    "tr": "Ồ, vâng"
+  },
+  {
+    "idx": 1292,
+    "src": "Run it, run it, run it 'Til we running out of road, oh, yeah",
+    "tr": "Chạy đi, chạy đi, chạy đi 'Cho đến khi chúng ta hết đường, ồ, vâng"
+  },
+  {
+    "idx": 1293,
+    "src": "Sonic the Hedgehog is Family Champion once again!",
+    "tr": "Một lần nữa nhím Sonic là Nhà vô địch Gia đình!"
+  },
+  {
+    "idx": 1294,
+    "src": "Tails? Knuckles?",
+    "tr": "Tails? Knuckles?"
+  },
+  {
+    "idx": 1295,
+    "src": "Okay. Yeah, I overshot the finish line.",
+    "tr": "Hình như hơi lố khỏi vạch đích rồi."
+  },
+  {
+    "idx": 1296,
+    "src": "Okay, so, how do I get back?",
+    "tr": "Giờ làm sao quay lại đây?"
+  },
+  {
+    "idx": 1297,
+    "src": "Pro tip. If you’re gonna take a shot",
+    "tr": "Bí kíp. Nếu ngươi định đối đầu sinh vật nhanh nhất vũ trụ…"
+  },
+  {
+    "idx": 1298,
+    "src": "at the fastest creature in the universe…",
+    "tr": "Nếu ngươi định đối đầu sinh vật nhanh nhất vũ trụ…"
+  },
+  {
+    "idx": 1299,
+    "src": "…you’d better not miss.",
+    "tr": "thì không nên đánh hụt."
+  },
+  {
+    "idx": 1300,
+    "src": "Um… I’m flattered by the cosplay, but you got a few details wrong.",
+    "tr": "Hóa trang cũng giống bản gốc đó, nhưng một vài chi tiết bị sai rồi."
+  },
+  {
+    "idx": 1301,
+    "src": "I can’t blame you, though. It’s hard to copy perfection.",
+    "tr": "Ta không trách đâu. Khó mà có thể sao chép sự hoàn hảo."
+  },
+  {
+    "idx": 1302,
+    "src": "That’s a neat trick.",
+    "tr": "Mánh hay đó."
+  },
+  {
+    "idx": 1303,
+    "src": "What? Who are you?",
+    "tr": "Gì chứ? Ngươi là ai?"
+  }
+]
