@@ -1,0 +1,7332 @@
+[
+  {
+    "idx": 21,
+    "src": "We have a place, a compound.",
+    "tr": "Chúng ta có một nơi ở, một khu nhà khép kín."
+  },
+  {
+    "idx": 22,
+    "src": "We have a community.",
+    "tr": "Ở đây có cộng đồng."
+  },
+  {
+    "idx": 23,
+    "src": "It's safe here.",
+    "tr": "Nơi này an toàn."
+  },
+  {
+    "idx": 24,
+    "src": "How many of you are there?",
+    "tr": "Anh có bao nhiêu người?"
+  },
+  {
+    "idx": 25,
+    "src": "Are any of them children?",
+    "tr": "Có trẻ con không?"
+  },
+  {
+    "idx": 26,
+    "src": "Because the fastest way to get here is by the river,",
+    "tr": "Vì đường sông là cách nhanh nhất để đến đây,"
+  },
+  {
+    "idx": 27,
+    "src": "and I don't think you could make it with kids.",
+    "tr": "và tôi nghĩ anh sẽ không đến được nếu đi cùng trẻ con."
+  },
+  {
+    "idx": 28,
+    "src": "Listen to me. I'm only gonna say this once.",
+    "tr": "Nghe mẹ đây. Mẹ nói một lần thôi."
+  },
+  {
+    "idx": 29,
+    "src": "We are going on the trip now. It's going to be rough.",
+    "tr": "Chúng ta sẽ có một chuyến đi. Nó sẽ rất gian nan."
+  },
+  {
+    "idx": 30,
+    "src": "It's gonna feel like it's going on for a long time,",
+    "tr": "Chuyến đi này cảm giác sẽ rất dài,"
+  },
+  {
+    "idx": 31,
+    "src": "so it's gonna be hard to stay alert.",
+    "tr": "nên sẽ rất khó để cảnh giác."
+  },
+  {
+    "idx": 32,
+    "src": "It's gonna be even harder to be quiet, but you have to do both.",
+    "tr": "Để im lặng thì còn khó hơn nữa, nhưng các con phải làm cả hai."
+  },
+  {
+    "idx": 33,
+    "src": "You have to do every single thing I say or we will not make it.",
+    "tr": "Phải nghe theo mẹ không thì ta sẽ không đến được."
+  },
+  {
+    "idx": 34,
+    "src": "Understand?",
+    "tr": "Các con hiểu chưa?"
+  },
+  {
+    "idx": 35,
+    "src": "Under no circumstance are you allowed to take off your blindfold.",
+    "tr": "Dù thế nào cũng không được phép tháo bịt mắt."
+  },
+  {
+    "idx": 36,
+    "src": "If I find that you have, I will hurt you.",
+    "tr": "Nếu các con tháo, mẹ sẽ đánh các con."
+  },
+  {
+    "idx": 37,
+    "src": "Do you understand?",
+    "tr": "Các con rõ chưa?"
+  },
+  {
+    "idx": 38,
+    "src": "It's cold. We have blankets.",
+    "tr": "Trời rất lạnh, chúng ta có chăn."
+  },
+  {
+    "idx": 39,
+    "src": "Boy, you have your dog. Girl, you have your kitty.",
+    "tr": "Trai, con có chó bông rồi. Gái, con có mèo bông."
+  },
+  {
+    "idx": 40,
+    "src": "This is just a place. There's nothing more that we need from it.",
+    "tr": "Đây chỉ là nơi ở. Chúng ta không cần gì hơn ở nó."
+  },
+  {
+    "idx": 41,
+    "src": "Do you understand?",
+    "tr": "Các con hiểu chưa?"
+  },
+  {
+    "idx": 42,
+    "src": "And no talking on the river.",
+    "tr": "Và không nói chuyện khi ở trên sông."
+  },
+  {
+    "idx": 43,
+    "src": "You must listen as closely as you can.",
+    "tr": "Các con phải chú tâm lắng nghe."
+  },
+  {
+    "idx": 44,
+    "src": "If you hear something in the woods, you tell me.",
+    "tr": "Nếu nghe thấy gì trong rừng thì bảo mẹ."
+  },
+  {
+    "idx": 45,
+    "src": "If you hear something in the water, you tell me.",
+    "tr": "Nếu nghe thấy gì dưới nước thì bảo mẹ."
+  },
+  {
+    "idx": 46,
+    "src": "But you never, ever take off your blindfold.",
+    "tr": "Nhưng không bao giờ được tháo bịt mắt."
+  },
+  {
+    "idx": 47,
+    "src": "If you look, you will die.",
+    "tr": "Nếu nhìn, các con sẽ chết."
+  },
+  {
+    "idx": 48,
+    "src": "Do you understand?",
+    "tr": "Các con hiểu chưa?"
+  },
+  {
+    "idx": 49,
+    "src": "It's okay. It's okay. It's okay.",
+    "tr": "Không sao đâu. Ổn thôi."
+  },
+  {
+    "idx": 50,
+    "src": "- Kitty. - It's okay. It's okay.",
+    "tr": "- Mèo con. - Không sao đâu. Không sao đâu."
+  },
+  {
+    "idx": 51,
+    "src": "Let's go.",
+    "tr": "Đi thôi."
+  },
+  {
+    "idx": 52,
+    "src": "Okay. Okay.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 53,
+    "src": "One, two, three, four, five, six, seven, eight.",
+    "tr": "Một, hai, ba, bốn, năm, sáu, bảy, tám."
+  },
+  {
+    "idx": 54,
+    "src": "-Ah. -",
+    "tr": "-À. -"
+  },
+  {
+    "idx": 55,
+    "src": "Twenty-eight, 29, 30. Okay, this way. It's flat.",
+    "tr": "Hai mươi tám, 29, 30. Lối này. Không sao đâu."
+  },
+  {
+    "idx": 56,
+    "src": "Thirty-one, 32, 33.",
+    "tr": "Ba mươi mốt, 32, 33."
+  },
+  {
+    "idx": 57,
+    "src": "Where is it? Where is it?",
+    "tr": "Nó đâu rồi?"
+  },
+  {
+    "idx": 58,
+    "src": "Whoa",
+    "tr": "ôi"
+  },
+  {
+    "idx": 59,
+    "src": "I take as much",
+    "tr": "Năm năm trước"
+  },
+  {
+    "idx": 60,
+    "src": "As I can get",
+    "tr": "Như tôi có thể nhận được"
+  },
+  {
+    "idx": 61,
+    "src": "I don't take",
+    "tr": "tôi không lấy"
+  },
+  {
+    "idx": 62,
+    "src": "Any regret",
+    "tr": "Có tiếc nuối gì không"
+  },
+  {
+    "idx": 63,
+    "src": "I think I'm com--",
+    "tr": "Tôi nghĩ tôi đang--"
+  },
+  {
+    "idx": 64,
+    "src": "-Uh... asshole, I was listening to that. -Yeah, so were the people down the street.",
+    "tr": "- Đồ khốn, chị đang nghe mà. - Cả người dưới phố nữa."
+  },
+  {
+    "idx": 65,
+    "src": "The store was packed. This thing seems serious.",
+    "tr": "Cửa hàng chật kín người. Chuyện này có vẻ nghiêm trọng."
+  },
+  {
+    "idx": 66,
+    "src": "Wow, you literally have no food.",
+    "tr": "Chị không có đồ ăn gì luôn."
+  },
+  {
+    "idx": 67,
+    "src": "-What-- What thing? -Are you serious?",
+    "tr": "- Chuyện gì? - Chị hỏi thật đó chứ?"
+  },
+  {
+    "idx": 68,
+    "src": "-I'm serious. -Turn on the news, dumb-dumb.",
+    "tr": "- Ừ. - Bật thời sự đi, ngẩn ngơ."
+  },
+  {
+    "idx": 69,
+    "src": "Dumb-dumb.",
+    "tr": "Ngẩn ngơ."
+  },
+  {
+    "idx": 70,
+    "src": "-What channel, dumb-dumb? -Any one of them.",
+    "tr": "- Kênh nào hả, ngẩn ngơ? - Kênh bất kỳ."
+  },
+  {
+    "idx": 71,
+    "src": "Airports and train stations have shut down.",
+    "tr": "...sân bay và nhà ga đã đóng cửa."
+  },
+  {
+    "idx": 72,
+    "src": "Streets are crowded with people escaping cities by car and on foot",
+    "tr": "Phố xá đông nghịt người đi xe và chạy để thoát khỏi thành phố"
+  },
+  {
+    "idx": 73,
+    "src": "as witnesses report unexplained mass suicides.",
+    "tr": "khi các nhân chứng kể lại về vụ tự tử hàng loạt bí ẩn."
+  },
+  {
+    "idx": 74,
+    "src": "First recorded in Romania,",
+    "tr": "Ghi nhận được lần đầu tiên ở Romania,"
+  },
+  {
+    "idx": 75,
+    "src": "there's now an alarming spread of incidents into Europe and Siberia.",
+    "tr": "các vụ việc đã lan tới châu Âu và Siberia một cách đáng báo động."
+  },
+  {
+    "idx": 76,
+    "src": "Estimated death toll is in the tens of thousands.",
+    "tr": "Số người chết ước tính đã lên đến hàng chục ngàn."
+  },
+  {
+    "idx": 77,
+    "src": "...don't yet know what is causing the mass suicides in Europe and Russia.",
+    "tr": "...chưa biết nguyên do của vụ tự tử hàng loạt ở châu Âu và Nga."
+  },
+  {
+    "idx": 78,
+    "src": "The eyewitness reports tell of people exhibiting psychotic behavior.",
+    "tr": "Nhân chứng cho biết nhiều người có hành vi tâm thần."
+  },
+  {
+    "idx": 79,
+    "src": "Our sources are telling us",
+    "tr": "Có nguồn tin cho hay"
+  },
+  {
+    "idx": 80,
+    "src": "this does not appear to be pathological or viral.",
+    "tr": "đây không phải là bệnh lý hay virus."
+  },
+  {
+    "idx": 81,
+    "src": "US authorities are advising the public to remain calm.",
+    "tr": "Chính quyền Mỹ khuyên người dân giữ bình tĩnh."
+  },
+  {
+    "idx": 82,
+    "src": "There have been no officially confirmed inst--",
+    "tr": "Chưa có xác nhận chính thức..."
+  },
+  {
+    "idx": 83,
+    "src": "Well, it's in Russia, so...",
+    "tr": "Nó đang ở Nga, nên..."
+  },
+  {
+    "idx": 84,
+    "src": "Well, try telling that to the soccer moms fighting over bottled water.",
+    "tr": "Đi mà nói với mấy bà mẹ đang tranh nhau chai nước ấy."
+  },
+  {
+    "idx": 85,
+    "src": "Speaking of which, I just got off the phone with Mom.",
+    "tr": "Nói mới nhớ, em vừa nói chuyện điện thoại với mẹ."
+  },
+  {
+    "idx": 86,
+    "src": "How come I have to update her about you all the time?",
+    "tr": "Sao em luôn phải cập nhật cho mẹ về chị thế?"
+  },
+  {
+    "idx": 87,
+    "src": "-Why do you have to talk about me? -I'm not telling her about my life.",
+    "tr": "- Sao phải nói về chị? - Vì em không nói về đời mình."
+  },
+  {
+    "idx": 88,
+    "src": "At three o'clock, I'm gonna go check out an Arabian stud in Sausalito.",
+    "tr": "Lúc ba giờ, em sẽ đi xem một con ngựa giống Ả Rập ở Sausalito."
+  },
+  {
+    "idx": 89,
+    "src": "See, now that is a sentence you don't hear every day.",
+    "tr": "Câu đó hiếm khi nghe được đấy."
+  },
+  {
+    "idx": 90,
+    "src": "-You wanna come? -I can't. I've got my OB with Dr. Lapham.",
+    "tr": "- Đi cùng không? - Chị có hẹn khám thai với bác sĩ Lapham."
+  },
+  {
+    "idx": 91,
+    "src": "-Lapham, when? -Oh, my God.",
+    "tr": "- Lapham, khi nào? - Chúa ơi."
+  },
+  {
+    "idx": 92,
+    "src": "Why does your voice get high when it gets excited?",
+    "tr": "Sao phải cao giọng khi vui thế?"
+  },
+  {
+    "idx": 93,
+    "src": "-How about I drive you? -No, I'm fine.",
+    "tr": "- Em đưa chị đi nhé? - Thôi."
+  },
+  {
+    "idx": 94,
+    "src": "I can go in. We can maybe see the baby.",
+    "tr": "Em có thể vào. Ta có thể ngắm em bé."
+  },
+  {
+    "idx": 95,
+    "src": "Or I can cancel the appointment and we can go and see a horse.",
+    "tr": "Hoặc chị hủy cuộc hẹn và ta đi xem ngựa."
+  },
+  {
+    "idx": 96,
+    "src": "No. Fuck the horse.",
+    "tr": "Không. Kệ con ngựa đi."
+  },
+  {
+    "idx": 97,
+    "src": "Wow. Such venom.",
+    "tr": "Chà. Lời nói chua cay ghê."
+  },
+  {
+    "idx": 98,
+    "src": "What do you think?",
+    "tr": "Em thấy sao?"
+  },
+  {
+    "idx": 99,
+    "src": "I think I see a whole bunch of people sitting together,",
+    "tr": "Em nghĩ em thấy một nhóm người ngồi với nhau,"
+  },
+  {
+    "idx": 100,
+    "src": "but they all feel incredibly lonely.",
+    "tr": "nhưng họ đều thấy rất cô đơn."
+  },
+  {
+    "idx": 101,
+    "src": "The loneliness is just incidental.",
+    "tr": "Cô đơn chỉ là ý phụ."
+  },
+  {
+    "idx": 102,
+    "src": "It's really about people's inability to connect.",
+    "tr": "Ý chính là về việc con người không thể kết nối."
+  },
+  {
+    "idx": 103,
+    "src": "Inability to connect to what?",
+    "tr": "Không thể kết nối với gì?"
+  },
+  {
+    "idx": 104,
+    "src": "-Can you move? -Malorie.",
+    "tr": "- Xích ra nhé? - Malorie."
+  },
+  {
+    "idx": 105,
+    "src": "-I need you to move. -We've been through this.",
+    "tr": "- Xích ra. - Ta nói chuyện này rồi."
+  },
+  {
+    "idx": 106,
+    "src": "-Mm-hmm. -That's not how it's gonna be for you.",
+    "tr": "Cuộc đời chị sẽ không như thế."
+  },
+  {
+    "idx": 107,
+    "src": "It's different with a baby. It's an immediate love affair.",
+    "tr": "Có con là khác ngay, yêu thương sẽ đến tức thì."
+  },
+  {
+    "idx": 108,
+    "src": "-It's not gonna be that way for me. -Yes, it will.",
+    "tr": "- Với chị thì không. - Có đấy."
+  },
+  {
+    "idx": 109,
+    "src": "-No, ma'am. -You should be afraid of being alone,",
+    "tr": "- Không. - Chị nên sợ cảm giác cô đơn,"
+  },
+  {
+    "idx": 110,
+    "src": "not of this.",
+    "tr": "chứ không phải chuyện này."
+  },
+  {
+    "idx": 111,
+    "src": "And what we need to do is get you...",
+    "tr": "Chị cần đi ra thế giới thực với những người khác,"
+  },
+  {
+    "idx": 112,
+    "src": "...out into the real world with other people,",
+    "tr": "Chị cần đi ra thế giới thực với những người khác,"
+  },
+  {
+    "idx": 113,
+    "src": "not stuck in this house all day. You never leave.",
+    "tr": "thay vì ở nhà suốt. Chị chả ra ngoài gì cả."
+  },
+  {
+    "idx": 114,
+    "src": "Why should I leave? I have you to get me groceries.",
+    "tr": "Sao phải ra? Có em mua đồ cho chị rồi mà."
+  },
+  {
+    "idx": 115,
+    "src": "-You have to move. -No, not moving.",
+    "tr": "- Chị phải ra. - Không."
+  },
+  {
+    "idx": 116,
+    "src": "-Yes, you do. -Not moving.",
+    "tr": "- Có đấy. - Không."
+  },
+  {
+    "idx": 117,
+    "src": "-Why? -Not moving. I love my house!",
+    "tr": "- Vì sao? - Chị yêu căn nhà này!"
+  },
+  {
+    "idx": 118,
+    "src": "I know it took you a long time to find a studio you loved,",
+    "tr": "Em biết chị mất rất lâu để tìm phòng vẽ mình thích"
+  },
+  {
+    "idx": 119,
+    "src": "and ever since Ryan left, you've gotten a lot more work done.",
+    "tr": "và từ khi Ryan bỏ đi, chị vẽ được nhiều hơn."
+  },
+  {
+    "idx": 120,
+    "src": "But, so fine, so no more roommates.",
+    "tr": "Nhưng... Vậy không cần bạn cùng phòng nữa."
+  },
+  {
+    "idx": 121,
+    "src": "Ryan was not a roommate.",
+    "tr": "Ryan không như thế."
+  },
+  {
+    "idx": 122,
+    "src": "Uh, it turns out he kind of was.",
+    "tr": "Thật ra là như thế đấy."
+  },
+  {
+    "idx": 123,
+    "src": "Anyway, can't raise a kid here. Where would you even put her?",
+    "tr": "Dù sao cũng không thể nuôi con bé ở đây. Chị sẽ để nó ở đâu?"
+  },
+  {
+    "idx": 124,
+    "src": "How do you know it's a she?",
+    "tr": "Sao em biết nó là gái?"
+  },
+  {
+    "idx": 125,
+    "src": "Wishful thinking, I guess.",
+    "tr": "Chắc chỉ là mong ước thôi."
+  },
+  {
+    "idx": 126,
+    "src": "Sorry, it's work. I'll be there in a second.",
+    "tr": "Xin lỗi, là công việc. Em tới ngay."
+  },
+  {
+    "idx": 127,
+    "src": "Hi.",
+    "tr": "Xin chào."
+  },
+  {
+    "idx": 128,
+    "src": "Yeah, they just had to push the surgery back an hour.",
+    "tr": "Vâng, họ chỉ cần lùi cuộc phẫu thuật lại một giờ."
+  },
+  {
+    "idx": 129,
+    "src": "Yes?",
+    "tr": "Đúng?"
+  },
+  {
+    "idx": 130,
+    "src": "Yeah.",
+    "tr": "Vâng."
+  },
+  {
+    "idx": 131,
+    "src": "I'll call right back.",
+    "tr": "Em sẽ gọi lại."
+  },
+  {
+    "idx": 132,
+    "src": "What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 133,
+    "src": "You still don't wanna know the gender?",
+    "tr": "Cô vẫn không muốn biết giới tính à?"
+  },
+  {
+    "idx": 134,
+    "src": "And ruin the surprise, Dr. Lapham? No.",
+    "tr": "Và làm hỏng bất ngờ ư, bác sĩ Lapham? Không."
+  },
+  {
+    "idx": 135,
+    "src": "How have you been feeling? Have you been sleeping any better?",
+    "tr": "Dạo này cô cảm thấy sao? Ngủ ngon hơn không?"
+  },
+  {
+    "idx": 136,
+    "src": "Rough.",
+    "tr": "Khó lắm."
+  },
+  {
+    "idx": 137,
+    "src": "I never slept well before I had this condition.",
+    "tr": "Tôi chưa bao giờ ngủ ngon trong trạng thái này."
+  },
+  {
+    "idx": 138,
+    "src": "It's called pregnancy. It's okay to say it out loud.",
+    "tr": "Đây gọi là mang thai. Cô có thể nói ra."
+  },
+  {
+    "idx": 139,
+    "src": "Oh, don't you know, Doctor, if you don't acknowledge a thing,",
+    "tr": "Bác sĩ không biết là nếu lờ đi một thứ gì đó"
+  },
+  {
+    "idx": 140,
+    "src": "it simply goes away?",
+    "tr": "nó sẽ biến mất ư?"
+  },
+  {
+    "idx": 141,
+    "src": "Oh, really? All this time, I had no idea.",
+    "tr": "Thế ư? Bao lâu nay tôi không biết đấy."
+  },
+  {
+    "idx": 142,
+    "src": "- When a horse gets pregnant... -God, the horse.",
+    "tr": "- Khi ngựa mang thai... - Trời."
+  },
+  {
+    "idx": 143,
+    "src": "You know about horses? When a horse gets pregnant, it knows right away.",
+    "tr": "Biết về ngựa chứ? Khi ngựa có thai, nó sẽ biết ngay."
+  },
+  {
+    "idx": 144,
+    "src": "Does it?",
+    "tr": "Thế ư?"
+  },
+  {
+    "idx": 145,
+    "src": "It changes the way it eats. It changes its gait.",
+    "tr": "Nó thay đổi cách ăn, đi đứng."
+  },
+  {
+    "idx": 146,
+    "src": "It bites all the other horses who come too close.",
+    "tr": "Nó cắn những con ngựa nào đến quá gần."
+  },
+  {
+    "idx": 147,
+    "src": "It's too bad we're not horses.",
+    "tr": "- Tiếc là ta không phải ngựa. - Phải."
+  },
+  {
+    "idx": 148,
+    "src": "It is too bad. Great to be a horse. Then we would have, like, a mother",
+    "tr": "Làm ngựa rất tuyệt, bởi ta có một bà mẹ"
+  },
+  {
+    "idx": 149,
+    "src": "who would have actually raised us",
+    "tr": "thực sự nuôi nấng ta"
+  },
+  {
+    "idx": 150,
+    "src": "and a father off on some faraway stud farm.",
+    "tr": "và một ông bố sống ở trại ngựa xa xôi nào đó."
+  },
+  {
+    "idx": 151,
+    "src": "Hold on. Our father was off on a faraway stud farm.",
+    "tr": "Khoan. Cha chúng ta từng sống ở trại ngựa xa xôi."
+  },
+  {
+    "idx": 152,
+    "src": "-That is correct. - That is correct.",
+    "tr": "- Chính xác. - Chính xác."
+  },
+  {
+    "idx": 153,
+    "src": "Poor us.",
+    "tr": "Tội nghiệp hai ta."
+  },
+  {
+    "idx": 154,
+    "src": "We should go feel sorry for ourselves with lunch and a bottle of wine.",
+    "tr": "Ta nên thương xót mình bằng bữa trưa và chai rượu."
+  },
+  {
+    "idx": 155,
+    "src": "Oh, finally, now you're making some sense.",
+    "tr": "Cuối cùng em cũng nói dễ hiểu."
+  },
+  {
+    "idx": 156,
+    "src": "-Good. -Really, in front of me?",
+    "tr": "- Tốt. - Thật ư, ngay trước mặt tôi?"
+  },
+  {
+    "idx": 157,
+    "src": "We didn't mean it...",
+    "tr": "Bọn tôi không..."
+  },
+  {
+    "idx": 158,
+    "src": "No, like a tiny glass of rosé is not gonna hurt the little bean.",
+    "tr": "Một ly rượu tí ti sẽ không làm hại đậu nhỏ đâu."
+  },
+  {
+    "idx": 159,
+    "src": "I'm pretty sure I heard the word \"bottle.\"",
+    "tr": "Chắc chắn tôi nghe thấy từ \"chai\"."
+  },
+  {
+    "idx": 160,
+    "src": "You might want to think of a name besides \"little bean\"",
+    "tr": "Cô nên nghĩ tới cái tên khác ngoài \"đậu nhỏ\""
+  },
+  {
+    "idx": 161,
+    "src": "seeing as your child is now the size of a small melon.",
+    "tr": "vì con cô lớn bằng trái dưa non rồi."
+  },
+  {
+    "idx": 162,
+    "src": "Small melon!",
+    "tr": "Dưa non!"
+  },
+  {
+    "idx": 163,
+    "src": "I know it's hard to love someone you haven't met yet.",
+    "tr": "Tôi biết rất khó để yêu một người mình chưa gặp."
+  },
+  {
+    "idx": 164,
+    "src": "Oh, that's beautiful.",
+    "tr": "Nghe hay đấy."
+  },
+  {
+    "idx": 165,
+    "src": "Thought about stitching that on, like, a little lavender sachet?",
+    "tr": "Cô tính thêu câu đó lên túi thơm hoa oải hương nhỏ không?"
+  },
+  {
+    "idx": 166,
+    "src": "-Could sell them in the gift shop. -In the gift shop.",
+    "tr": "- Có thể bán chúng ở cửa hàng lưu niệm. - Phải."
+  },
+  {
+    "idx": 167,
+    "src": "You're having a baby, Malorie.",
+    "tr": "Con đang mang bầu, Malorie."
+  },
+  {
+    "idx": 168,
+    "src": "Pretty soon you and I, Jessica, and some hard-ass labor and delivery nurse",
+    "tr": "Chẳng bao lâu nữa tôi, cô, Jessica, và vài y tá đỡ đẻ khó tính"
+  },
+  {
+    "idx": 169,
+    "src": "will be on the third floor making the same wise cracks.",
+    "tr": "sẽ ở trên tầng ba bông đùa như thế."
+  },
+  {
+    "idx": 170,
+    "src": "Only this time, you won't be going home by yourself.",
+    "tr": "Chỉ có điều, cô sẽ không về nhà một mình."
+  },
+  {
+    "idx": 171,
+    "src": "I know. I know.",
+    "tr": "Tôi biết."
+  },
+  {
+    "idx": 172,
+    "src": "But if that's not what you want,",
+    "tr": "Nhưng nếu cô không muốn đứa bé,"
+  },
+  {
+    "idx": 173,
+    "src": "there are plenty of couples who are desperate to adopt a child.",
+    "tr": "thì có nhiều cặp đôi khao khát nhận con nuôi."
+  },
+  {
+    "idx": 174,
+    "src": "There are no judgments here. You can make whatever choice you want.",
+    "tr": "Tôi không chỉ trích cô. Cô được tự do lựa chọn."
+  },
+  {
+    "idx": 175,
+    "src": "But what you can't do is ignore it and hope it just goes away.",
+    "tr": "Nhưng cô không thể phớt lờ và mong nó biến mất."
+  },
+  {
+    "idx": 176,
+    "src": "You okay in there?",
+    "tr": "Chị ổn chứ?"
+  },
+  {
+    "idx": 177,
+    "src": "I'm great.",
+    "tr": "Chị ổn."
+  },
+  {
+    "idx": 178,
+    "src": "Are you puking?",
+    "tr": "Chị nôn à?"
+  },
+  {
+    "idx": 179,
+    "src": "Just go to the car.",
+    "tr": "Ra xe đi."
+  },
+  {
+    "idx": 180,
+    "src": "Is it chunky?",
+    "tr": "Nôn thành cục à?"
+  },
+  {
+    "idx": 181,
+    "src": "No, it was actually the really smooth kind that just shoots out real clean.",
+    "tr": "Không, thực sự nó rất mềm và dễ nôn."
+  },
+  {
+    "idx": 182,
+    "src": "I'll meet you at the car, okay?",
+    "tr": "Hẹn gặp ở xe, được chứ?"
+  },
+  {
+    "idx": 183,
+    "src": "- In the corridor. - Let's get it clear.",
+    "tr": "- Ở hành lang. - Cùng dọn thôi."
+  },
+  {
+    "idx": 184,
+    "src": "Hey! Hey! Hey, security!",
+    "tr": "Này! Này, bảo vệ!"
+  },
+  {
+    "idx": 185,
+    "src": "Watch out. Help. I need help!",
+    "tr": "Cẩn thận. Tôi cần giúp!"
+  },
+  {
+    "idx": 186,
+    "src": "No, get back!",
+    "tr": "Không, lùi lại đi!"
+  },
+  {
+    "idx": 187,
+    "src": "-Calm down. Please calm down. -Code gray. Level one.",
+    "tr": "- Bình tĩnh đi. - Mã xám! Cấp độ một."
+  },
+  {
+    "idx": 188,
+    "src": "Calm down. Security!",
+    "tr": "Bình tĩnh đi. Bảo vệ!"
+  },
+  {
+    "idx": 189,
+    "src": "- You feel better? -It's happening now.",
+    "tr": "- Chị khá hơn chưa? - Nó đang xảy ra."
+  },
+  {
+    "idx": 190,
+    "src": "You get any on you?",
+    "tr": "Nôn ra người à?"
+  },
+  {
+    "idx": 191,
+    "src": "The thing in Russia that's making everybody crazy, it's here now.",
+    "tr": "Thứ ở Nga khiến người ta phát điên đã lan tới đây."
+  },
+  {
+    "idx": 192,
+    "src": "-What? -Can you just, please--",
+    "tr": "- Cái gì? - Em làm ơn..."
+  },
+  {
+    "idx": 193,
+    "src": "- Hold on. - Inside the hospital.",
+    "tr": "Chờ đã!"
+  },
+  {
+    "idx": 194,
+    "src": "Go, go, go, go!",
+    "tr": "- Trong bệnh viện. - Chúa ơi. Đi đi!"
+  },
+  {
+    "idx": 195,
+    "src": "Go, go, go, go, go!",
+    "tr": "Đi mau!"
+  },
+  {
+    "idx": 196,
+    "src": "We're going straight to Santa Rosa.",
+    "tr": "Ta tới thẳng Santa Rosa."
+  },
+  {
+    "idx": 197,
+    "src": "You can stay at my place until whatever the fuck this is isn't.",
+    "tr": "Chị cứ ở nhà em tới khi thứ này không còn."
+  },
+  {
+    "idx": 198,
+    "src": "-I don't have any clothes. -You can wear something of mine.",
+    "tr": "- Chị không có quần áo. - Mặc của em."
+  },
+  {
+    "idx": 199,
+    "src": "I'm not much of a chaps-and-boots gal.",
+    "tr": "Chị không thích phong cách cao bồi."
+  },
+  {
+    "idx": 200,
+    "src": "You're worried about what to wear right now?",
+    "tr": "Giờ này chị lo về quần áo ư?"
+  },
+  {
+    "idx": 201,
+    "src": "Well, I find it comforting to focus on the wrong things.",
+    "tr": "Chú tâm vào chuyện khác giúp chị bình tĩnh."
+  },
+  {
+    "idx": 202,
+    "src": "- Shit. - What?",
+    "tr": "- Chết tiệt. - Sao?"
+  },
+  {
+    "idx": 203,
+    "src": "There's a car stopped in the middle of the fucking road.",
+    "tr": "Có chiếc xe dừng ngay giữa đường."
+  },
+  {
+    "idx": 204,
+    "src": "Stop. Just go round.",
+    "tr": "- Dừng. Vòng qua. - Cứ để em."
+  },
+  {
+    "idx": 205,
+    "src": "Move. Let me go.",
+    "tr": "- Dừng. Vòng qua. - Cứ để em."
+  },
+  {
+    "idx": 206,
+    "src": "If this thing gets any worse, you'll wanna be off the roads",
+    "tr": "Vụ này mà tệ hơn, chị sẽ muốn tránh xa đường xá"
+  },
+  {
+    "idx": 207,
+    "src": "-and on a damn horse, trust me. -",
+    "tr": "và cưỡi lên ngựa, tin em đi."
+  },
+  {
+    "idx": 208,
+    "src": "- Oh, my God! -Shit. Shit, shit, shit!",
+    "tr": "- Ôi trời! - Chết tiệt."
+  },
+  {
+    "idx": 209,
+    "src": "People have to stop being so stupid.",
+    "tr": "Họ phải ngừng hành động ngu ngốc."
+  },
+  {
+    "idx": 210,
+    "src": "Oh, my God, Jess. Just go. Go.",
+    "tr": "Chúa ơi, Jess. Đi mau."
+  },
+  {
+    "idx": 211,
+    "src": "I'm not running the light with a pregnant lady in the car.",
+    "tr": "Em không vượt đèn khi bà bầu ở trên xe."
+  },
+  {
+    "idx": 212,
+    "src": "Just drive the car!",
+    "tr": "Lái xe đi!"
+  },
+  {
+    "idx": 213,
+    "src": "You gotta let me just drive. You're freaking me out.",
+    "tr": "Cứ để em lái. Chị làm em sợ đấy."
+  },
+  {
+    "idx": 214,
+    "src": "- You know what? -Just let me do it.",
+    "tr": "- Em biết không? - Để em lái."
+  },
+  {
+    "idx": 215,
+    "src": "-This isn't me. -My phone is in the back seat.",
+    "tr": "- Không phải của chị. - Điện thoại của em ở ghế sau."
+  },
+  {
+    "idx": 216,
+    "src": "-It's the foreman wondering where I am. -Right, just hold your horses.",
+    "tr": "- Chắc quản đốc không biết em ở đâu. - Chờ chút."
+  },
+  {
+    "idx": 217,
+    "src": "- Yeah, ha ha. -What did you do with it?",
+    "tr": "Em để nó ở đâu thế?"
+  },
+  {
+    "idx": 218,
+    "src": "-Oh, my God. What the fuck is that? -",
+    "tr": "Chúa ơi. Cái quái gì thế kia?"
+  },
+  {
+    "idx": 219,
+    "src": "- -What the fuck is what?",
+    "tr": "Cái quái gì cơ?"
+  },
+  {
+    "idx": 220,
+    "src": "What the fuck is what?",
+    "tr": "Cái quái gì cơ?"
+  },
+  {
+    "idx": 221,
+    "src": "What the fuck is what? What are you looking at?",
+    "tr": "Cái quái gì cơ? Em nhìn gì thế?"
+  },
+  {
+    "idx": 222,
+    "src": "What did you see? Talk to me. What the fuck is what?",
+    "tr": "Em đã thấy gì? Nói đi. Cái quái gì?"
+  },
+  {
+    "idx": 223,
+    "src": "What are you doing? Oh, my God, Jess. Jess, don't do that.",
+    "tr": "Em làm gì vậy? Trời. Jess, đừng làm thế."
+  },
+  {
+    "idx": 224,
+    "src": "Just what are you-- What is wrong with you? No. Stop it! Stop it!",
+    "tr": "Em làm gì...Em sao thế? Không. Dừng lại!"
+  },
+  {
+    "idx": 225,
+    "src": "No, no, no!",
+    "tr": "Không!"
+  },
+  {
+    "idx": 226,
+    "src": "Stop it! Stop it!",
+    "tr": "Làm ơn, dừng lại!"
+  },
+  {
+    "idx": 227,
+    "src": "Jess, what the fuck is wrong with you? Jess, please. Stop it, Jess.",
+    "tr": "Jess, em bị sao vậy? Jess, làm ơn. Dừng đi, Jess."
+  },
+  {
+    "idx": 228,
+    "src": "God damn it! Stop it! Please stop it!",
+    "tr": "Chết tiệt! Làm ơn dừng lại đi!"
+  },
+  {
+    "idx": 229,
+    "src": "-Lydia, what are you doing? -She's pregnant.",
+    "tr": "- Em làm gì vậy? - Cô ấy có thai."
+  },
+  {
+    "idx": 230,
+    "src": "Lydia, not now. Let's go in.",
+    "tr": "Lydia, giờ không phải lúc. Vào thôi."
+  },
+  {
+    "idx": 231,
+    "src": "She's pregnant.",
+    "tr": "Cô ấy có thai."
+  },
+  {
+    "idx": 232,
+    "src": "You can't help!",
+    "tr": "Em không giúp được đâu!"
+  },
+  {
+    "idx": 233,
+    "src": "Hurry, come inside!",
+    "tr": "Mau lên, vào trong đi!"
+  },
+  {
+    "idx": 234,
+    "src": "Okay.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 235,
+    "src": "Sweetheart, get up. Right now.",
+    "tr": "Này cô, đứng dậy đi. Mau lên."
+  },
+  {
+    "idx": 236,
+    "src": "Mom.",
+    "tr": "Mẹ?"
+  },
+  {
+    "idx": 237,
+    "src": "Please don't go.",
+    "tr": "Xin mẹ đừng đi."
+  },
+  {
+    "idx": 238,
+    "src": "Please don't go.",
+    "tr": "Xin đừng đi."
+  },
+  {
+    "idx": 239,
+    "src": "Hey. Hey. Hey.",
+    "tr": "Chào. Chào. Chào."
+  },
+  {
+    "idx": 240,
+    "src": "Keep your eyes down.",
+    "tr": "Nhìn xuống đất."
+  },
+  {
+    "idx": 241,
+    "src": "Open the door. This woman is pregnant.",
+    "tr": "Mở cửa. Người phụ nữ này đang có bầu."
+  },
+  {
+    "idx": 242,
+    "src": "-Open the door! -No.",
+    "tr": "- Mở cửa ra! - Không."
+  },
+  {
+    "idx": 243,
+    "src": "- Hey! Open the door. Police. - Don't open it.",
+    "tr": "Này! Mở cửa ra. Cảnh sát đây. Đừng mở."
+  },
+  {
+    "idx": 244,
+    "src": "- Police! Open the fucking door! -I'm sorry. It's my house.",
+    "tr": "- Cảnh sát đây! Mở cửa! - Xin lỗi. Đây là nhà tôi."
+  },
+  {
+    "idx": 245,
+    "src": "Get in. Hurry!",
+    "tr": "Vào đi. Nhanh lên!"
+  },
+  {
+    "idx": 246,
+    "src": "Come on. You good?",
+    "tr": "Đi nào. Cô ổn chứ?"
+  },
+  {
+    "idx": 247,
+    "src": "Are you okay?",
+    "tr": "Cô ổn chứ?"
+  },
+  {
+    "idx": 248,
+    "src": "She went to help you.",
+    "tr": "Bà ấy ra giúp cô."
+  },
+  {
+    "idx": 249,
+    "src": "Now she's gone.",
+    "tr": "Giờ bà ấy mất rồi."
+  },
+  {
+    "idx": 250,
+    "src": "Come on. Now everybody's obviously just a little freaked out.",
+    "tr": "Rồi. Rõ ràng mọi người chỉ hơi hoảng sợ."
+  },
+  {
+    "idx": 251,
+    "src": "-I'm so sorry. I'm so sorry. - Come in. Come inside the house.",
+    "tr": "- Tôi xin lỗi. - Vào đi. Vào trong đi. Tôi rất xin lỗi."
+  },
+  {
+    "idx": 252,
+    "src": "Come on. Come on.",
+    "tr": "Đi nào."
+  },
+  {
+    "idx": 253,
+    "src": "Is everybody all right?",
+    "tr": "- Ổn cả chứ? Ai bị thương không? - Ai bắt được sóng không?"
+  },
+  {
+    "idx": 254,
+    "src": "Is anyone getting service in here? You don't have any Wi-Fi?",
+    "tr": "- Anh không bắt được Wi-Fi à? - Ừ."
+  },
+  {
+    "idx": 255,
+    "src": "I have not gotten any.",
+    "tr": "- Anh không bắt được Wi-Fi à? - Ừ."
+  },
+  {
+    "idx": 256,
+    "src": "Come on.",
+    "tr": "Thôi nào."
+  },
+  {
+    "idx": 257,
+    "src": "-It's not working. - I gotta get a hold of my kids.",
+    "tr": "- Không được. - Tôi phải gọi cho các con."
+  },
+  {
+    "idx": 258,
+    "src": "-No, nothing. -",
+    "tr": "Không có gì cả."
+  },
+  {
+    "idx": 259,
+    "src": "- Honey? - Nothing. I have nothing.",
+    "tr": "- Em yêu? - Không bắt được gì."
+  },
+  {
+    "idx": 260,
+    "src": "- They're at home? -Excuse me.",
+    "tr": "- Chúng ở nhà ư? - Xin lỗi."
+  },
+  {
+    "idx": 261,
+    "src": "Mom? Mom, call me. Call me right now.",
+    "tr": "Mẹ, gọi cho con nhé. Gọi ngay nhé."
+  },
+  {
+    "idx": 262,
+    "src": "Something... Hello? Hello?",
+    "tr": "Có chuyện... A lô?"
+  },
+  {
+    "idx": 263,
+    "src": "That thing fucks with your nervous system. I've seen it in my clients for weeks.",
+    "tr": "Nó tấn công hệ thần kinh. Tôi đã thấy điều đó ở khách của mình mấy tuần nay."
+  },
+  {
+    "idx": 264,
+    "src": "Hey, did I mention I'm a fucking cop?",
+    "tr": "Tôi nói tôi là cảnh sát chưa?"
+  },
+  {
+    "idx": 265,
+    "src": "You're in the Academy. Doesn't make you a cop.",
+    "tr": "Cô chưa là cảnh sát vì vẫn học."
+  },
+  {
+    "idx": 266,
+    "src": "Whatever it is, I'm sure they'll send someone soon.",
+    "tr": "Dù là gì đi nữa, tôi chắc họ sẽ sớm cử người đến."
+  },
+  {
+    "idx": 267,
+    "src": "No, the only thing that will happen soon is we're all gonna die soon.",
+    "tr": "Không, điều duy nhất sớm xảy ra là chúng ta sẽ chết."
+  },
+  {
+    "idx": 268,
+    "src": "This has a classic bio-warfare signature.",
+    "tr": "Chuyện này có dấu hiệu đúng kiểu vũ khí sinh học."
+  },
+  {
+    "idx": 269,
+    "src": "North Korea or Iran.",
+    "tr": "Bắc Triều Tiên hay Iran."
+  },
+  {
+    "idx": 270,
+    "src": "Douglas, that's it. They don't know what it is yet, okay?",
+    "tr": "Douglas, họ chưa biết nó là gì. Được chứ?"
+  },
+  {
+    "idx": 271,
+    "src": "We just all gotta try to stay calm.",
+    "tr": "Chúng ta cần cố gắng bình tĩnh."
+  },
+  {
+    "idx": 272,
+    "src": "-Really? - Yeah.",
+    "tr": "- Thật ư? - Phải."
+  },
+  {
+    "idx": 273,
+    "src": "Please.",
+    "tr": "Làm ơn."
+  },
+  {
+    "idx": 274,
+    "src": "We are so fucking fucked.",
+    "tr": "Chúng ta tiêu đời rồi."
+  },
+  {
+    "idx": 275,
+    "src": "I think I heard one.",
+    "tr": "Hình như tôi đã nghe thấy nó."
+  },
+  {
+    "idx": 276,
+    "src": "We were running up the street, and I swear to God, I-- I felt something.",
+    "tr": "Chúng tôi chạy ngoài phố và thề có Chúa, tôi cảm thấy gì đó."
+  },
+  {
+    "idx": 277,
+    "src": "-I heard something. - Did you see it? What was it?",
+    "tr": "- Tôi nghe thấy gì đó. - Bà thấy nó? Nó là gì?"
+  },
+  {
+    "idx": 278,
+    "src": "-I-- I don't know. It was just there. -",
+    "tr": "Tôi không biết. Nó ở đó thôi."
+  },
+  {
+    "idx": 279,
+    "src": "- The presence? - Yeah.",
+    "tr": "- Nó xuất hiện ở đó? - Ừ."
+  },
+  {
+    "idx": 280,
+    "src": "So fucking fucked.",
+    "tr": "Chết chắc rồi."
+  },
+  {
+    "idx": 281,
+    "src": "Gotta be an image out there. They must have released some video.",
+    "tr": "Phải có một hình ảnh. Hẳn họ đã phát một đoạn phim."
+  },
+  {
+    "idx": 282,
+    "src": "-I haven't seen anything. - My crew saw one.",
+    "tr": "- Tôi chẳng thấy gì. - Đội của tôi đã thấy."
+  },
+  {
+    "idx": 283,
+    "src": "-What? -What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 284,
+    "src": "One minute, we were digging a foundation...",
+    "tr": "Chúng tôi đang đào móng"
+  },
+  {
+    "idx": 285,
+    "src": "and then my contractor just lies down in front of the bulldozer.",
+    "tr": "thì chủ thầu nằm ra trước xe ủi."
+  },
+  {
+    "idx": 286,
+    "src": "And then my operator tips the rig into the ditch and snaps his own neck.",
+    "tr": "Rồi người lái xe tải lao xuống hào và bẻ cổ mình."
+  },
+  {
+    "idx": 287,
+    "src": "- Oh. - It seems like if you look at it,",
+    "tr": "Có vẻ như nếu ta nhìn nó,"
+  },
+  {
+    "idx": 288,
+    "src": "it makes you crazy or it makes you wanna hurt yourself.",
+    "tr": "nó sẽ khiến ta điên loạn hoặc tự hại bản thân."
+  },
+  {
+    "idx": 289,
+    "src": "No, it makes you kill yourself.",
+    "tr": "Không, nó khiến ta tự sát."
+  },
+  {
+    "idx": 290,
+    "src": "And you just... you just look at it.",
+    "tr": "Và ta cứ thế... - Chết tiệt. - ...nhìn nó."
+  },
+  {
+    "idx": 291,
+    "src": "- And you commit suicide. - How can that be?",
+    "tr": "- Và ta tự tử. - Sao lại thế được?"
+  },
+  {
+    "idx": 292,
+    "src": "Close the windows. Get the windows! Close all the windows.",
+    "tr": "Đóng cửa sổ. Đóng lại! Đóng mọi cửa sổ."
+  },
+  {
+    "idx": 293,
+    "src": "-Everybody, get the windows. -",
+    "tr": "Đóng hết cửa sổ đi."
+  },
+  {
+    "idx": 294,
+    "src": "Oh, thank you, Jesus.",
+    "tr": "Cảm ơn Chúa."
+  },
+  {
+    "idx": 295,
+    "src": "Andy, Bailey, can you hear me?",
+    "tr": "Andy, Bailey, nghe thấy bố chứ?"
+  },
+  {
+    "idx": 296,
+    "src": "- Dad? What's that thing outside? -",
+    "tr": "Bố? Cái thứ ngoài kia là gì vậy?"
+  },
+  {
+    "idx": 297,
+    "src": "-Bailey! Bailey? -Bailey.",
+    "tr": "- Bailey! - Bailey."
+  },
+  {
+    "idx": 298,
+    "src": "- -Bailey! Bailey!",
+    "tr": "Bailey!"
+  },
+  {
+    "idx": 299,
+    "src": "-If you go outside, you'll die. -My children are out there!",
+    "tr": "- Ra là chết. - Các con tôi ở ngoài đó!"
+  },
+  {
+    "idx": 300,
+    "src": "- Move! -You won't make it to your children!",
+    "tr": "- Tránh ra! - Không đến được chỗ chúng đâu!"
+  },
+  {
+    "idx": 301,
+    "src": "- It's back on. Turn it up. - The President has declared",
+    "tr": "Có lại rồi. Mở to lên. Tổng thống đã tuyên bố tình trạng khẩn cấp,"
+  },
+  {
+    "idx": 302,
+    "src": "a state of emergency and has closed all borders.",
+    "tr": "và đóng cửa toàn biên giới."
+  },
+  {
+    "idx": 303,
+    "src": "Do not, do not go outside.",
+    "tr": "Đừng ra ngoài."
+  },
+  {
+    "idx": 304,
+    "src": "-Avoid social media. Use radi-- -",
+    "tr": "Tránh xa mạng xã hội. Hãy dùng..."
+  },
+  {
+    "idx": 305,
+    "src": "What? What in the shit is happening?",
+    "tr": "Chuyện quái gì đang xảy ra vậy?"
+  },
+  {
+    "idx": 306,
+    "src": "-It's an end game, man. - I'm sorry, what?",
+    "tr": "- Đây là một hồi kết. - Xin lỗi, gì cơ?"
+  },
+  {
+    "idx": 307,
+    "src": "The end game. Humanity has been judged, and we've been found wanting.",
+    "tr": "Hồi kết. Nhân loại bị phán xét, và ta đã tỏ ra hèn kém."
+  },
+  {
+    "idx": 308,
+    "src": "- Judged? By who? - They go by different names.",
+    "tr": "- Phán xét? Bởi ai? - Chúng có nhiều tên gọi."
+  },
+  {
+    "idx": 309,
+    "src": "You got world religion and mythology that's full of mentions of demons",
+    "tr": "Trong tôn giáo và thần thoại trên thế giới có nhắc nhiều đến quỷ dữ"
+  },
+  {
+    "idx": 310,
+    "src": "or spirit creatures. People who've seen these creatures",
+    "tr": "hay tạo vật thần linh. Những ai từng thấy chúng"
+  },
+  {
+    "idx": 311,
+    "src": "almost always describe their encounter as this...",
+    "tr": "hầu như luôn mô tả chúng"
+  },
+  {
+    "idx": 312,
+    "src": "as with an entity that takes on a form of your worst fears or...",
+    "tr": "như một thực thể có dạng nỗi sợ khủng khiếp nhất..."
+  },
+  {
+    "idx": 313,
+    "src": "your deepest sadness or your greatest loss.",
+    "tr": "nỗi đau buồn nhất hay mất mất lớn nhất."
+  },
+  {
+    "idx": 314,
+    "src": "Sounds like bullshit to me. Religious talk.",
+    "tr": "Tôn giáo nghe thật nhảm."
+  },
+  {
+    "idx": 315,
+    "src": "It's not bullshit, okay? It's real talk. It's facts.",
+    "tr": "Không nhảm, được chứ? Nó có thật, nó là sự thật."
+  },
+  {
+    "idx": 316,
+    "src": "They come in all different forms.",
+    "tr": "Chúng có nhiều hình dạng."
+  },
+  {
+    "idx": 317,
+    "src": "You got the Aka Manah, the Varios Daevas from ancient Zoroastrian legend.",
+    "tr": "Nào là Aka Manah, Varios Daevas từ truyền thuyết của tín đồ Hỏa giáo cổ."
+  },
+  {
+    "idx": 318,
+    "src": "You've got the Surgat from ancient Christian occult beliefs",
+    "tr": "Surgat từ tín ngưỡng huyền bí của Kitô giáo cổ xưa"
+  },
+  {
+    "idx": 319,
+    "src": "that made pregnant women encounter their unborn children as other creatures",
+    "tr": "khiến phụ nữ mang thai gặp đứa con chưa sinh dưới hình dạng"
+  },
+  {
+    "idx": 320,
+    "src": "such as lobsters or spiders.",
+    "tr": "tôm hùm hay nhện."
+  },
+  {
+    "idx": 321,
+    "src": "You've got the Huli-jing from China. You've got the Puca from Celtic mythology.",
+    "tr": "Nào là Cáo chín đuôi từ Trung Quốc. Puca trong thần thoại Celtic."
+  },
+  {
+    "idx": 322,
+    "src": "All different names, but the same thing.",
+    "tr": "Nhiều tên gọi khác nhau, nhưng đều là một."
+  },
+  {
+    "idx": 323,
+    "src": "And what's that?",
+    "tr": "Và đó là gì?"
+  },
+  {
+    "idx": 324,
+    "src": "The end of us.",
+    "tr": "Cái kết của loài người."
+  },
+  {
+    "idx": 325,
+    "src": "Charlie, did you learn all of that working at the supermarket?",
+    "tr": "Charlie, anh biết được điều đó khi làm ở siêu thị ư?"
+  },
+  {
+    "idx": 326,
+    "src": "-No, I've been studying it for years. -In college?",
+    "tr": "- Tôi tìm hiểu nó nhiều năm rồi. - Ở đại học à?"
+  },
+  {
+    "idx": 327,
+    "src": "Not college per se, but...",
+    "tr": "Không phải ở đại học, mà là…"
+  },
+  {
+    "idx": 328,
+    "src": "I mean the Internet. That's where you get all your information from.",
+    "tr": "Ý là trên Internet. Ta kiếm được mọi thông tin ở đó mà."
+  },
+  {
+    "idx": 329,
+    "src": "-I'm working on a novel, guys. -Fuck's sake.",
+    "tr": "- Tôi đang viết tiểu thuyết. - Trời đất."
+  },
+  {
+    "idx": 330,
+    "src": "So we can't do anything but wait here until we go crazy like him?",
+    "tr": "Vậy ta sẽ đợi ở đây đến khi khùng như hắn?"
+  },
+  {
+    "idx": 331,
+    "src": "The army is bound to get this under control.",
+    "tr": "Quân đội chắc chắn sẽ kiểm soát được tình hình."
+  },
+  {
+    "idx": 332,
+    "src": "We just have to wait.",
+    "tr": "Chúng ta chỉ phải đợi thôi."
+  },
+  {
+    "idx": 333,
+    "src": "Hey. Hey. Why don't we sit back down?",
+    "tr": "Này. Sao ta không ngồi xuống nhỉ?"
+  },
+  {
+    "idx": 334,
+    "src": "No, no, no. I'm fine. I'm-- I'm just trying to make a call.",
+    "tr": "Không, tôi ổn. Tôi đang cố gọi điện thoại."
+  },
+  {
+    "idx": 335,
+    "src": "-Understood. - I'm okay.",
+    "tr": "- Hiểu rồi. - Tôi ổn."
+  },
+  {
+    "idx": 336,
+    "src": "Understood. Understood. Um...",
+    "tr": "Hiểu rồi."
+  },
+  {
+    "idx": 337,
+    "src": "-The phones aren't working right now. -Okay. Okay.",
+    "tr": "- Lúc này không gọi được đâu. - Được rồi."
+  },
+  {
+    "idx": 338,
+    "src": "Listen, are you in any pain?",
+    "tr": "Nghe này, cô có bị đau ở đâu không?"
+  },
+  {
+    "idx": 339,
+    "src": "What? No. No.",
+    "tr": "Gì cơ? Không."
+  },
+  {
+    "idx": 340,
+    "src": "-I feel like you may have a concussion. -I am fine. I'm fine.",
+    "tr": "- Hình như cô bị choáng. - Tôi ổn."
+  },
+  {
+    "idx": 341,
+    "src": "-Okay. Okay. -I am fine.",
+    "tr": "- Rồi. - Tôi ổn."
+  },
+  {
+    "idx": 342,
+    "src": "Okay.",
+    "tr": "Được."
+  },
+  {
+    "idx": 343,
+    "src": "We were just driving.",
+    "tr": "Bọn tôi đang trên xe."
+  },
+  {
+    "idx": 344,
+    "src": "And then she saw something.",
+    "tr": "Rồi em ấy thấy gì đó."
+  },
+  {
+    "idx": 345,
+    "src": "I didn't see what it was, but then she got this look on her face.",
+    "tr": "Tôi không thấy nó, nhưng rồi nét mặt em ấy khác lạ."
+  },
+  {
+    "idx": 346,
+    "src": "It's like she got--",
+    "tr": "Cứ như em ấy..."
+  },
+  {
+    "idx": 347,
+    "src": "She got so sad, and Jess does not get sad.",
+    "tr": "Em ấy rất buồn, nhưng Jess không bao giờ buồn."
+  },
+  {
+    "idx": 348,
+    "src": "No.",
+    "tr": "Không."
+  },
+  {
+    "idx": 349,
+    "src": "She stepped out of the car and ran into the street...",
+    "tr": "Em ấy bước ra khỏi xe, chạy ra đường..."
+  },
+  {
+    "idx": 350,
+    "src": "and she's not suicidal.",
+    "tr": "và em ấy không tự sát."
+  },
+  {
+    "idx": 351,
+    "src": "She would never do that.",
+    "tr": "Em ấy không đời nào làm vậy."
+  },
+  {
+    "idx": 352,
+    "src": "But it was...",
+    "tr": "Nhưng đã có..."
+  },
+  {
+    "idx": 353,
+    "src": "And then that woman-- that woman, she saw me,",
+    "tr": "Sau đó người phụ nữ ấy thấy tôi,"
+  },
+  {
+    "idx": 354,
+    "src": "and then she started talking to her mom and I...",
+    "tr": "rồi bà ấy bắt đầu nói chuyện với mẹ mình và tôi..."
+  },
+  {
+    "idx": 355,
+    "src": "That woman was my wife.",
+    "tr": "Người phụ nữ ấy là vợ tôi."
+  },
+  {
+    "idx": 356,
+    "src": "-Her name was Lydia. - Okay.",
+    "tr": "- Tên bà ấy là Lydia. - Vâng."
+  },
+  {
+    "idx": 357,
+    "src": "And she wasn't talking to her mother. Her mother's been dead ten years.",
+    "tr": "Và bà ấy không nói chuyện với mẹ. Mẹ bà ấy mất mười năm rồi."
+  },
+  {
+    "idx": 358,
+    "src": "Hello?",
+    "tr": "A lô."
+  },
+  {
+    "idx": 359,
+    "src": "Hello, can anybody hear me? Hello?",
+    "tr": "Có ai nghe thấy không? A lô."
+  },
+  {
+    "idx": 360,
+    "src": "Hello? Can anybody hear me? Hello.",
+    "tr": "Có ai nghe thấy không? A lô."
+  },
+  {
+    "idx": 361,
+    "src": "Is anybody out there? Hello, my name is Malorie.",
+    "tr": "Có ai không? Chào, tên tôi là Malorie."
+  },
+  {
+    "idx": 362,
+    "src": "I'm on the river. Is anybody out there?",
+    "tr": "Tôi đang ở trên sông. Có ai không?"
+  },
+  {
+    "idx": 363,
+    "src": "Hello? Hello? Is anybody out there?",
+    "tr": "A lô? Có ai ở đó không?"
+  },
+  {
+    "idx": 364,
+    "src": "Can anybody hear me? Hello?",
+    "tr": "Có ai nghe thấy tôi không? A lô."
+  },
+  {
+    "idx": 365,
+    "src": "Malorie. Malorie.",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 366,
+    "src": "-Malorie. -",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 367,
+    "src": "It's been three days since these, um, events unfolded.",
+    "tr": "Đã ba ngày kể từ khi những sự việc này diễn ra."
+  },
+  {
+    "idx": 368,
+    "src": "Station's lines are down.",
+    "tr": "Đường dây điện thoại đã hỏng."
+  },
+  {
+    "idx": 369,
+    "src": "I can't get in touch with anyone.",
+    "tr": "Tôi không thể liên lạc với ai."
+  },
+  {
+    "idx": 370,
+    "src": "We haven't heard anything from any authorities...",
+    "tr": "Chúng tôi chưa biết tin gì từ chính quyền"
+  },
+  {
+    "idx": 371,
+    "src": "but if you are listening,",
+    "tr": "nhưng nếu bạn đang nghe,"
+  },
+  {
+    "idx": 372,
+    "src": "from what I can gather, as long as you stay indoors,",
+    "tr": "thì theo tôi biết, miễn là bạn ở trong nhà,"
+  },
+  {
+    "idx": 373,
+    "src": "as long as you don't look at those things...",
+    "tr": "miễn là bạn không nhìn vào những thứ đó, bạn sẽ ổn."
+  },
+  {
+    "idx": 374,
+    "src": "you should be fine.",
+    "tr": "miễn là bạn không nhìn vào những thứ đó, bạn sẽ ổn."
+  },
+  {
+    "idx": 375,
+    "src": "Do not go outside.",
+    "tr": "Đừng đi ra ngoài."
+  },
+  {
+    "idx": 376,
+    "src": "The moment I receive any more news, I will be sure to update you.",
+    "tr": "Ngay khi biết thêm tin tức, tôi chắc chắn sẽ báo cho bạn."
+  },
+  {
+    "idx": 377,
+    "src": "My husband works in trusts and estates. What kind of law do you practice?",
+    "tr": "Chồng tôi làm trong tín thác và bất động sản. Anh hành nghề luật gì?"
+  },
+  {
+    "idx": 378,
+    "src": "-Bankruptcy. -When he's not suing his neighbors.",
+    "tr": "- Luật phá sản. - Khi anh ta không kiện hàng xóm."
+  },
+  {
+    "idx": 379,
+    "src": "Hey, how long's our food gonna last?",
+    "tr": "Này, bao lâu nữa thì hết đồ ăn?"
+  },
+  {
+    "idx": 380,
+    "src": "Not much longer.",
+    "tr": "Không lâu nữa."
+  },
+  {
+    "idx": 381,
+    "src": "Because some of us don't understand the concept of rationing.",
+    "tr": "Vì một số người không hiểu khái niệm chia khẩu phần."
+  },
+  {
+    "idx": 382,
+    "src": "Douglas, your house is behind this one.",
+    "tr": "Douglas, nhà ông ở ngay sau."
+  },
+  {
+    "idx": 383,
+    "src": "When we finish this, let's go for a food run.",
+    "tr": "Ăn xong, ta hãy qua lấy đồ ăn."
+  },
+  {
+    "idx": 384,
+    "src": "We'd never make it back. What you don't understand is--",
+    "tr": "Không về được đây đâu. Anh không hiểu..."
+  },
+  {
+    "idx": 385,
+    "src": "- Hey, Tom... -We can't let anyone in.",
+    "tr": "- Này Tom... - Không thể cho ai vào."
+  },
+  {
+    "idx": 386,
+    "src": "Okay, just calm down.",
+    "tr": "Được rồi, bình tĩnh đi."
+  },
+  {
+    "idx": 387,
+    "src": "- Hello? - Yes, hello.",
+    "tr": "- Xin chào. - Vâng, xin chào."
+  },
+  {
+    "idx": 388,
+    "src": "-You're making a big mistake. -Douglas.",
+    "tr": "- Anh đang sai lầm đấy. - Douglas."
+  },
+  {
+    "idx": 389,
+    "src": "- Yes, hello. - Hello?",
+    "tr": "- Vâng, xin chào. - Xin chào?"
+  },
+  {
+    "idx": 390,
+    "src": "My name is Olympia. I need help. Please.",
+    "tr": "Tên tôi là Olympia. Tôi cần giúp. Làm ơn."
+  },
+  {
+    "idx": 391,
+    "src": "-Don't open the goddamn-- -I'm gonna open the door.",
+    "tr": "- Đừng có mở... - Tôi sẽ mở cửa."
+  },
+  {
+    "idx": 392,
+    "src": "Fuck!",
+    "tr": "Mẹ kiếp!"
+  },
+  {
+    "idx": 393,
+    "src": "Okay, one second.",
+    "tr": "Được rồi, chờ chút."
+  },
+  {
+    "idx": 394,
+    "src": "Hey! Hey, hey, hey, hey.",
+    "tr": "Này!"
+  },
+  {
+    "idx": 395,
+    "src": "Move.",
+    "tr": "Tránh ra."
+  },
+  {
+    "idx": 396,
+    "src": "Go ahead.",
+    "tr": "Mở đi."
+  },
+  {
+    "idx": 397,
+    "src": "Go ahead.",
+    "tr": "Mở cửa đi."
+  },
+  {
+    "idx": 398,
+    "src": "Go get a-- Go get a blanket. Go get a blanket.",
+    "tr": "Đi lấy chăn đi."
+  },
+  {
+    "idx": 399,
+    "src": "There should be two lamps on either side of the door.",
+    "tr": "Có hai cái đèn ở hai bên cửa."
+  },
+  {
+    "idx": 400,
+    "src": "I'm gonna hand you a blanket and I want you to drape it across the both of them.",
+    "tr": "Tôi sẽ đưa cô cái chăn và hãy treo nó lên hai cái đèn."
+  },
+  {
+    "idx": 401,
+    "src": "- Okay. -Okay?",
+    "tr": "- Ừ. - Được chứ?"
+  },
+  {
+    "idx": 402,
+    "src": "I need you to block the view for me.",
+    "tr": "Che tầm nhìn giúp tôi."
+  },
+  {
+    "idx": 403,
+    "src": "-Cover your eyes. - So stupid.",
+    "tr": "- Che mắt lại. - Thật ngu ngốc."
+  },
+  {
+    "idx": 404,
+    "src": "Malorie, cover your eyes.",
+    "tr": "Malorie, che mắt lại."
+  },
+  {
+    "idx": 405,
+    "src": "Here. Here. Okay.",
+    "tr": "Đây. Được rồi."
+  },
+  {
+    "idx": 406,
+    "src": "Okay.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 407,
+    "src": "Let me know when you have it.",
+    "tr": "Làm xong thì báo tôi."
+  },
+  {
+    "idx": 408,
+    "src": "Tom, is this safe?",
+    "tr": "Tom, an toàn không?"
+  },
+  {
+    "idx": 409,
+    "src": "-Shut up. - Hold on, please!",
+    "tr": "- Im đi. - Chờ đã!"
+  },
+  {
+    "idx": 410,
+    "src": "- Okay, it's all covered. - Okay.",
+    "tr": "- Rồi, tôi che xong rồi. - Được."
+  },
+  {
+    "idx": 411,
+    "src": "-I got you. Come on. -",
+    "tr": "Có tôi đây. Mau lên."
+  },
+  {
+    "idx": 412,
+    "src": "Hold on. Hold on.",
+    "tr": "Từ từ nào."
+  },
+  {
+    "idx": 413,
+    "src": "- We're good. -",
+    "tr": "Ổn rồi."
+  },
+  {
+    "idx": 414,
+    "src": "-Malorie. - Yeah.",
+    "tr": "- Malorie. - Ừ."
+  },
+  {
+    "idx": 415,
+    "src": "-The gun, please. -Yeah.",
+    "tr": "- Làm ơn bỏ súng xuống. - Ừ."
+  },
+  {
+    "idx": 416,
+    "src": "Yeah, before you kill someone with it since you have no idea how it works.",
+    "tr": "Trước khi cô giết ai đó vì cô không biết cách dùng."
+  },
+  {
+    "idx": 417,
+    "src": "- - It's okay.",
+    "tr": "Không sao đâu."
+  },
+  {
+    "idx": 418,
+    "src": "How...",
+    "tr": "Làm thế nào..."
+  },
+  {
+    "idx": 419,
+    "src": "There are so many of you.",
+    "tr": "Ở đây nhiều người quá."
+  },
+  {
+    "idx": 420,
+    "src": "So are you, um...",
+    "tr": "Vậy cô đang..."
+  },
+  {
+    "idx": 421,
+    "src": "Are-- Are you pregnant?",
+    "tr": "Cô đang mang thai à?"
+  },
+  {
+    "idx": 422,
+    "src": "Yeah. October 1st.",
+    "tr": "Vâng. Từ mùng một tháng Mười."
+  },
+  {
+    "idx": 423,
+    "src": "What about you?",
+    "tr": "Thế còn cô?"
+  },
+  {
+    "idx": 424,
+    "src": "Uh, end of, uh, September.",
+    "tr": "Cuối tháng Chín."
+  },
+  {
+    "idx": 425,
+    "src": "Wait. Hold on. Is shit still going crazy out there or what?",
+    "tr": "Khoan. Chờ chút. Ngoài kia vẫn náo loạn à?"
+  },
+  {
+    "idx": 426,
+    "src": "Are you on your own?",
+    "tr": "Cô đi một mình à?"
+  },
+  {
+    "idx": 427,
+    "src": "Yeah, I am.",
+    "tr": "Vâng."
+  },
+  {
+    "idx": 428,
+    "src": "My husband was deployed last month 'cause he's in the Air Force.",
+    "tr": "Tháng trước chồng tôi bị điều đi vì anh ấy làm trong Không Quân."
+  },
+  {
+    "idx": 429,
+    "src": "I tried to make stuff last as long as I could, um...",
+    "tr": "Tôi đã cố chịu đựng lâu nhất có thể,"
+  },
+  {
+    "idx": 430,
+    "src": "but I was so hungry and I was afraid I would starve my baby,",
+    "tr": "nhưng tôi đã rất đói và sợ rằng đứa bé sẽ chết đói"
+  },
+  {
+    "idx": 431,
+    "src": "so I didn't know what to do.",
+    "tr": "nên tôi không biết làm gì."
+  },
+  {
+    "idx": 432,
+    "src": "- Have some water. -Thank you.",
+    "tr": "- Uống nước đi. - Cảm ơn."
+  },
+  {
+    "idx": 433,
+    "src": "So you left and started knocking on random doors?",
+    "tr": "Vậy là cô bỏ đi và bắt đầu gõ cửa bừa?"
+  },
+  {
+    "idx": 434,
+    "src": "I only live a block away.",
+    "tr": "Nhà tôi cách đây một dãy."
+  },
+  {
+    "idx": 435,
+    "src": "Great, now we can all starve here in the maternity ward.",
+    "tr": "Tuyệt, giờ chúng ta có thể chết đói ở nhà hộ sinh."
+  },
+  {
+    "idx": 436,
+    "src": "It just means we need to get more supplies.",
+    "tr": "Nghĩa là ta cần thêm nhu yếu phẩm."
+  },
+  {
+    "idx": 437,
+    "src": "Of course, but we can't get anything if we can't see.",
+    "tr": "Nhưng đâu thể kiếm được nếu không nhìn."
+  },
+  {
+    "idx": 438,
+    "src": "Oh, we're so fucking trapped.",
+    "tr": "Chúng ta bị kẹt rồi."
+  },
+  {
+    "idx": 439,
+    "src": "Maybe not.",
+    "tr": "Có thể là không."
+  },
+  {
+    "idx": 440,
+    "src": "Maybe we can see better than we thought.",
+    "tr": "Ta nhìn được tốt hơn mình tưởng."
+  },
+  {
+    "idx": 441,
+    "src": "- What do you mean? - Come here.",
+    "tr": "Ý anh là sao? Lại đây."
+  },
+  {
+    "idx": 442,
+    "src": "We have cameras around the house transmitting a live feed.",
+    "tr": "Quanh nhà có nhiều máy quay truyền trực tiếp."
+  },
+  {
+    "idx": 443,
+    "src": "Come upstairs. Come on.",
+    "tr": "Lên gác đi. Nào."
+  },
+  {
+    "idx": 444,
+    "src": "It's a digitized signal.",
+    "tr": "Nó là tín hiệu số hóa."
+  },
+  {
+    "idx": 445,
+    "src": "It just shows the color temperatures of the objects. It's neutered information.",
+    "tr": "Nó hiện nhiệt độ màu của đối tượng. Thông tin được vô hiệu."
+  },
+  {
+    "idx": 446,
+    "src": "-Colors on a flat screen. -But an image can still have power.",
+    "tr": "- Chỉ có màu trên màn hình. - Hình ảnh có thể tác động."
+  },
+  {
+    "idx": 447,
+    "src": "We have no idea how these things can operate.",
+    "tr": "Bọn tôi không biết chúng hoạt động ra sao."
+  },
+  {
+    "idx": 448,
+    "src": "These images are not direct.",
+    "tr": "Đây không phải hình ảnh trực tiếp."
+  },
+  {
+    "idx": 449,
+    "src": "We can't look at whatever it is with the naked eye,",
+    "tr": "Ta không thể nhìn nó bằng mắt thường,"
+  },
+  {
+    "idx": 450,
+    "src": "but maybe we can with a translator.",
+    "tr": "nhưng với máy truyền tín hiệu thì có thể."
+  },
+  {
+    "idx": 451,
+    "src": "Pixels and heat.",
+    "tr": "Điểm ảnh và nhiệt."
+  },
+  {
+    "idx": 452,
+    "src": "Maybe it won't even show up.",
+    "tr": "Có khi nó không đến."
+  },
+  {
+    "idx": 453,
+    "src": "Well, we're not gonna find out until one of us takes a look.",
+    "tr": "Ta sẽ không biết được đến khi có một người thử."
+  },
+  {
+    "idx": 454,
+    "src": "I think it's a huge mistake.",
+    "tr": "Tôi nghĩ đó là sai lầm lớn."
+  },
+  {
+    "idx": 455,
+    "src": "You would, Douglas. You think everything is a huge mistake.",
+    "tr": "Ừ, Douglas. Ông nghĩ mọi thứ đều là sai lầm lớn."
+  },
+  {
+    "idx": 456,
+    "src": "Sooner or later we're gonna have to do something.",
+    "tr": "Rồi ta cũng sẽ phải hành động."
+  },
+  {
+    "idx": 457,
+    "src": "We don't know how long we're gonna have electricity.",
+    "tr": "Ta đâu biết bao lâu nữa sẽ mất điện."
+  },
+  {
+    "idx": 458,
+    "src": "You gotta trust me on this. I really think this is gonna work.",
+    "tr": "Ông tin tôi đi. Cách này sẽ hiệu quả."
+  },
+  {
+    "idx": 459,
+    "src": "Okay. Okay.",
+    "tr": "Được."
+  },
+  {
+    "idx": 460,
+    "src": "Maybe if it does, we could use the technology for supply runs or---",
+    "tr": "Nếu được, ta có thể dùng công nghệ này để tìm đồ ăn hoặc..."
+  },
+  {
+    "idx": 461,
+    "src": "Exactly.",
+    "tr": "Chính xác."
+  },
+  {
+    "idx": 462,
+    "src": "Just not too tight.",
+    "tr": "Đừng chặt quá nhé."
+  },
+  {
+    "idx": 463,
+    "src": "I hope you know what you're doing.",
+    "tr": "Mong là anh biết mình làm gì."
+  },
+  {
+    "idx": 464,
+    "src": "Listen... you and your husband, you're good people.",
+    "tr": "Nghe này... anh và chồng anh là những người tốt."
+  },
+  {
+    "idx": 465,
+    "src": "You know, it wasn't... It wasn't that.",
+    "tr": "Không phải như... chuyện kia."
+  },
+  {
+    "idx": 466,
+    "src": "Thank you, Douglas.",
+    "tr": "Cảm ơn, Douglas."
+  },
+  {
+    "idx": 467,
+    "src": "You don't have to do this.",
+    "tr": "Anh không cần làm thế."
+  },
+  {
+    "idx": 468,
+    "src": "I know. Don't worry.",
+    "tr": "Tôi biết. Đừng lo."
+  },
+  {
+    "idx": 469,
+    "src": "-Tom, I need the remote. -Yeah.",
+    "tr": "- Tom, tôi cần cái điều khiển. - Ừ."
+  },
+  {
+    "idx": 470,
+    "src": "There you go, bud.",
+    "tr": "Của anh đây."
+  },
+  {
+    "idx": 471,
+    "src": "So why are you suing him?",
+    "tr": "Sao ông kiện anh ấy?"
+  },
+  {
+    "idx": 472,
+    "src": "'Cause they want to tear down this part of their house",
+    "tr": "Vì họ muốn phá đi phần này của nhà"
+  },
+  {
+    "idx": 473,
+    "src": "and build some glass monstrosity.",
+    "tr": "và lắp cái gương dị hợm nào đó."
+  },
+  {
+    "idx": 474,
+    "src": "His husband's an architect.",
+    "tr": "Chồng anh ta là kiến trúc sư."
+  },
+  {
+    "idx": 475,
+    "src": "It's his property. Why do you care what he builds?",
+    "tr": "Đây là nhà anh ấy mà. Ông quan tâm làm gì?"
+  },
+  {
+    "idx": 476,
+    "src": "Because I have to look at it.",
+    "tr": "Vì tôi phải nhìn vào nó."
+  },
+  {
+    "idx": 477,
+    "src": "Not a chance.",
+    "tr": "Đừng có mơ."
+  },
+  {
+    "idx": 478,
+    "src": "Well, the world's ending, baby, so you never know.",
+    "tr": "Thế giới đang tàn mà, biết đâu được."
+  },
+  {
+    "idx": 479,
+    "src": "- -Hmm.",
+    "tr": "- -Ừm."
+  },
+  {
+    "idx": 480,
+    "src": "Where are you, motherfucker?",
+    "tr": "Mày đâu rồi, đồ khốn?"
+  },
+  {
+    "idx": 481,
+    "src": "Come on, Greg.",
+    "tr": "Cố lên, Greg."
+  },
+  {
+    "idx": 482,
+    "src": "Focus.",
+    "tr": "Tập trung nào."
+  },
+  {
+    "idx": 483,
+    "src": "It's, uh... It's about the end of the world.",
+    "tr": "Nội dung là về tận thế."
+  },
+  {
+    "idx": 484,
+    "src": "My novel.",
+    "tr": "Tiểu thuyết của tôi."
+  },
+  {
+    "idx": 485,
+    "src": "But it's not one of those kids' stories where they all got crossbows",
+    "tr": "Đây không phải truyện cho trẻ con khi tất cả đều dùng nỏ"
+  },
+  {
+    "idx": 486,
+    "src": "and they're killing each other to survive or running around some giant maze.",
+    "tr": "và giết nhau để sống hay chạy khắp mê cung khổng lồ."
+  },
+  {
+    "idx": 487,
+    "src": "- Mm-hmm. -No, this story is, um...",
+    "tr": "Không đâu, câu chuyện này... Nó sẽ chân thực."
+  },
+  {
+    "idx": 488,
+    "src": "This story's gonna be real.",
+    "tr": "Không đâu, câu chuyện này... Nó sẽ chân thực."
+  },
+  {
+    "idx": 489,
+    "src": "Did you ever think it was gonna be anything like this?",
+    "tr": "Anh đã bao giờ nghĩ nó sẽ như thế này không?"
+  },
+  {
+    "idx": 490,
+    "src": "Greg! Greg, can we come in?",
+    "tr": "- Greg! - Bọn tôi vào nhé?"
+  },
+  {
+    "idx": 491,
+    "src": "-What's going on? -Greg!",
+    "tr": "- Sao thế? - Greg!"
+  },
+  {
+    "idx": 492,
+    "src": "Greg, can we come in?",
+    "tr": "Bọn tôi vào nhé?"
+  },
+  {
+    "idx": 493,
+    "src": "Look away!",
+    "tr": "Nhìn chỗ khác đi!"
+  },
+  {
+    "idx": 494,
+    "src": "Cover your eyes! Cover your eyes. Find the monitor.",
+    "tr": "Che mắt lại. - Tìm màn hình đi. - Greg."
+  },
+  {
+    "idx": 495,
+    "src": "- Greg. - Greg.",
+    "tr": "Greg."
+  },
+  {
+    "idx": 496,
+    "src": "-Come on, Greg. - Greg?",
+    "tr": "Greg."
+  },
+  {
+    "idx": 497,
+    "src": "-Shit. - I've got it here.",
+    "tr": "Đây rồi."
+  },
+  {
+    "idx": 498,
+    "src": "Okay! Okay! Okay! You can open your eyes. You can see.",
+    "tr": "Được rồi! Mở mắt ra đi. Nhìn được rồi."
+  },
+  {
+    "idx": 499,
+    "src": "I fucking told him that it was a mistake.",
+    "tr": "Tôi đã bảo anh ta đây là sai lầm mà."
+  },
+  {
+    "idx": 500,
+    "src": "Come on. We got to move. We got to move.",
+    "tr": "Thôi nào. Chúng ta phải đi thôi."
+  },
+  {
+    "idx": 501,
+    "src": "- I'm sorry. I'm so sorry. -Come on. We gotta go.",
+    "tr": "- Tôi rất xin lỗi. - Nào. Phải đi thôi."
+  },
+  {
+    "idx": 502,
+    "src": "We're never getting out of here.",
+    "tr": "Ta sẽ không thoát ra được."
+  },
+  {
+    "idx": 503,
+    "src": "No one's coming for us.",
+    "tr": "Sẽ không ai đến cứu chúng ta."
+  },
+  {
+    "idx": 504,
+    "src": "No one's coming for--",
+    "tr": "Sẽ không ai đến cứu chúng ta."
+  },
+  {
+    "idx": 505,
+    "src": "- -We need to go.",
+    "tr": "Ta phải đi thôi."
+  },
+  {
+    "idx": 506,
+    "src": "Hi.",
+    "tr": "Chào cô."
+  },
+  {
+    "idx": 507,
+    "src": "Hi.",
+    "tr": "Chào cô."
+  },
+  {
+    "idx": 508,
+    "src": "Yeah.",
+    "tr": "Vâng."
+  },
+  {
+    "idx": 509,
+    "src": "I thought it might be good for us to be close considering...",
+    "tr": "Tôi nghĩ sẽ tốt cho chúng ta nếu ở gần nhau vì..."
+  },
+  {
+    "idx": 510,
+    "src": "Sure.",
+    "tr": "Chắc chắn rồi."
+  },
+  {
+    "idx": 511,
+    "src": "You know, this way, we won't be lonely.",
+    "tr": "Như thế này, ta sẽ không thấy cô đơn."
+  },
+  {
+    "idx": 512,
+    "src": "I read this blog post once about how pregnant women",
+    "tr": "Tôi có đọc một bài đăng trên blog về việc bà bầu"
+  },
+  {
+    "idx": 513,
+    "src": "should always sleep next to someone",
+    "tr": "phải luôn ngủ cạnh ai đó"
+  },
+  {
+    "idx": 514,
+    "src": "because the baby can sense when the mother is lonely.",
+    "tr": "vì em bé biết được khi nào người mẹ cô đơn."
+  },
+  {
+    "idx": 515,
+    "src": "Perfect.",
+    "tr": "Tuyệt."
+  },
+  {
+    "idx": 516,
+    "src": "So, um... have you thought about names yet?",
+    "tr": "Vậy cô tính đặt tên chưa?"
+  },
+  {
+    "idx": 517,
+    "src": "No, not yet.",
+    "tr": "Chưa."
+  },
+  {
+    "idx": 518,
+    "src": "How about you?",
+    "tr": "Còn cô?"
+  },
+  {
+    "idx": 519,
+    "src": "Well, if it's a girl we wanted to name her, like, Ariel or Jasmine.",
+    "tr": "Nếu là con gái, chúng tôi muốn đặt tên là Ariel hoặc Jasmine."
+  },
+  {
+    "idx": 520,
+    "src": "I mean, I would love to name her Cinderella and just call her Ella.",
+    "tr": "Tôi muốn đặt tên con bé là Cinderella và gọi nó là Ella."
+  },
+  {
+    "idx": 521,
+    "src": "And what did your husband like?",
+    "tr": "Thế chồng cô thích tên gì?"
+  },
+  {
+    "idx": 522,
+    "src": "He loves everything I love.",
+    "tr": "Anh ấy thích mọi thứ tôi thích."
+  },
+  {
+    "idx": 523,
+    "src": "What about you? Does your husband have a favorite?",
+    "tr": "Còn cô? Chồng cô thích cái tên nào không?"
+  },
+  {
+    "idx": 524,
+    "src": "Oh, it's just me.",
+    "tr": "Chỉ có tôi thôi."
+  },
+  {
+    "idx": 525,
+    "src": "-Oh, I'm-- I'm sorry. -No, it's fine. It's fine.",
+    "tr": "- Tôi xin lỗi. - Không sao đâu."
+  },
+  {
+    "idx": 526,
+    "src": "Well, what about your family? They must be excited--",
+    "tr": "Còn gia đình cô? Hẳn họ rất vui..."
+  },
+  {
+    "idx": 527,
+    "src": "Do you know what? Could you just excuse me for one second?",
+    "tr": "Cô biết không? Cho tôi xin phép một lát nhé?"
+  },
+  {
+    "idx": 528,
+    "src": "I'll be right back.",
+    "tr": "Tôi sẽ quay lại."
+  },
+  {
+    "idx": 529,
+    "src": "Sorry.",
+    "tr": "Lấy làm tiếc."
+  },
+  {
+    "idx": 530,
+    "src": "That's something you can't unsee.",
+    "tr": "Đó là cảnh cô không thể không thấy."
+  },
+  {
+    "idx": 531,
+    "src": "Ah, no. No, you cannot.",
+    "tr": "Phải, không thể không thấy."
+  },
+  {
+    "idx": 532,
+    "src": "Yeah.",
+    "tr": "Vâng."
+  },
+  {
+    "idx": 533,
+    "src": "- -Sorry.",
+    "tr": "- -Lấy làm tiếc."
+  },
+  {
+    "idx": 534,
+    "src": "Shh.",
+    "tr": "Xin lỗi."
+  },
+  {
+    "idx": 535,
+    "src": "-Shh, shh. -Hmm.",
+    "tr": "-Suỵt, suỵt. - Ừm."
+  },
+  {
+    "idx": 536,
+    "src": "Are you okay?",
+    "tr": "Anh ổn chứ?"
+  },
+  {
+    "idx": 537,
+    "src": "Yeah.",
+    "tr": "Ừ."
+  },
+  {
+    "idx": 538,
+    "src": "I'll wait to do my laundry in the morning.",
+    "tr": "Đợi đến sáng mai giặt đồ vậy."
+  },
+  {
+    "idx": 539,
+    "src": "-That's probably a good idea. -Yeah, I think so.",
+    "tr": "- Đó có thể là ý hay. - Tôi cũng thấy vậy."
+  },
+  {
+    "idx": 540,
+    "src": "Good night.",
+    "tr": "Chúc ngủ ngon."
+  },
+  {
+    "idx": 541,
+    "src": "Hello!",
+    "tr": "Xin chào!"
+  },
+  {
+    "idx": 542,
+    "src": "You guys need some help?",
+    "tr": "Các cô cần giúp không?"
+  },
+  {
+    "idx": 543,
+    "src": "-It's okay to take your blindfolds off. -Do not take your blindfolds off. Do not!",
+    "tr": "- Tháo bịt mắt ra được rồi đấy. - Không tháo. Đừng!"
+  },
+  {
+    "idx": 544,
+    "src": "I got some food. Those kids look hungry.",
+    "tr": "Tôi có đồ ăn. Bọn trẻ trông có vẻ đói."
+  },
+  {
+    "idx": 545,
+    "src": "Get down! Get down! Get down! Down. Down. Down.",
+    "tr": "Ngồi xuống đây! Mau."
+  },
+  {
+    "idx": 546,
+    "src": "Hey, little buddies.",
+    "tr": "Này, những người bạn nhỏ."
+  },
+  {
+    "idx": 547,
+    "src": "Have you ever seen a baby deer?",
+    "tr": "Đã bao giờ thấy nai con chưa?"
+  },
+  {
+    "idx": 548,
+    "src": "I'll tell you a secret.",
+    "tr": "Chú sẽ kể một bí mật."
+  },
+  {
+    "idx": 549,
+    "src": "I found one in the woods.",
+    "tr": "Chú tìm thấy một con trong rừng."
+  },
+  {
+    "idx": 550,
+    "src": "Okay. I know you're scared. Well, listen, there's no need.",
+    "tr": "Được. Tôi biết là cô sợ. Không cần phải vậy đâu."
+  },
+  {
+    "idx": 551,
+    "src": "I'm not here to hurt you. I can pull you to shore.",
+    "tr": "Tôi không hại cô. Tôi có thể kéo cô vào bờ."
+  },
+  {
+    "idx": 552,
+    "src": "-Take your goddamn blindfold off! -",
+    "tr": "Tháo bịt mắt ra!"
+  },
+  {
+    "idx": 553,
+    "src": "Ah!",
+    "tr": "À!"
+  },
+  {
+    "idx": 554,
+    "src": "I've seen one. I've seen the truth.",
+    "tr": "Tôi đã thấy nó. Tôi đã thấy sự thật."
+  },
+  {
+    "idx": 555,
+    "src": "Take your blindfold off.",
+    "tr": "Cởi bịt mặt ra đi."
+  },
+  {
+    "idx": 556,
+    "src": "It's beautiful. It's beautiful. Take your blindfold off.",
+    "tr": "Nó đẹp lắm. Cởi bịt mắt ra đi."
+  },
+  {
+    "idx": 557,
+    "src": "Take your blindfold off!",
+    "tr": "Tháo bịt mắt ra đi!"
+  },
+  {
+    "idx": 558,
+    "src": "It shall cleanse the world!",
+    "tr": "Nó sẽ thanh tẩy thế giới!"
+  },
+  {
+    "idx": 559,
+    "src": "Everyone must look.",
+    "tr": "Mọi người phải nhìn."
+  },
+  {
+    "idx": 560,
+    "src": "Everyone must look.",
+    "tr": "Tất cả phải nhìn."
+  },
+  {
+    "idx": 561,
+    "src": "Got some bad news.",
+    "tr": "Tin xấu đây."
+  },
+  {
+    "idx": 562,
+    "src": "All right. We're running out of food and there's no help coming.",
+    "tr": "Ta sắp hết thức ăn và không có ai tới giúp."
+  },
+  {
+    "idx": 563,
+    "src": "We've got to get outside.",
+    "tr": "Chúng ta phải ra ngoài."
+  },
+  {
+    "idx": 564,
+    "src": "Look, I might know where we can get more.",
+    "tr": "Tôi biết một chỗ kiếm được đồ ăn."
+  },
+  {
+    "idx": 565,
+    "src": "-Where, Charlie? -The Fields market.",
+    "tr": "- Ở đâu, Charlie? - Siêu thị Fields."
+  },
+  {
+    "idx": 566,
+    "src": "I locked the place up when everything started going crazy.",
+    "tr": "Tôi đã khóa chỗ đó khi chuyện này xảy ra."
+  },
+  {
+    "idx": 567,
+    "src": "-You're just telling us this? -At least we know now. Thank you.",
+    "tr": "- Giờ mới nói ư? - Ít ra giờ ta đã biết. Cảm ơn."
+  },
+  {
+    "idx": 568,
+    "src": "Okay, so we'll need a group of us to go.",
+    "tr": "Rồi, vậy chúng ta cần một nhóm tới đó."
+  },
+  {
+    "idx": 569,
+    "src": "Whoa. We'll be dead before we get there.",
+    "tr": "Ta sẽ chết trước khi tới nơi."
+  },
+  {
+    "idx": 570,
+    "src": "-Are you kidding me? -I'll go.",
+    "tr": "- Anh đùa à? - Tôi sẽ đi."
+  },
+  {
+    "idx": 571,
+    "src": "-Well, if he's going, I'm going. -You're pregnant!",
+    "tr": "- Tôi sẽ đi với ông ấy. - Cô đang bầu bí!"
+  },
+  {
+    "idx": 572,
+    "src": "Well, if all you guys are going, then I can come too.",
+    "tr": "Nếu mọi người đi, tôi cũng theo cùng."
+  },
+  {
+    "idx": 573,
+    "src": "Why don't I go on the first run and then you can go on the second run?",
+    "tr": "Tôi đi chuyến đầu rồi cô đi chuyến sau nhé?"
+  },
+  {
+    "idx": 574,
+    "src": "-I'll come. - What?",
+    "tr": "- Tôi sẽ đi. - Cái gì?"
+  },
+  {
+    "idx": 575,
+    "src": "-It's a death wish. -I have the training. It'll be fine.",
+    "tr": "- Sẽ chết đấy. - Tôi được huấn luyện, sẽ ổn mà."
+  },
+  {
+    "idx": 576,
+    "src": "I don't like this. I don't think anyone should go.",
+    "tr": "Tôi không thích điều này. Không ai nên đi."
+  },
+  {
+    "idx": 577,
+    "src": "- There are four of us. - Five. Charlie's going.",
+    "tr": "- Đã có bốn người. - Năm. Charlie sẽ đi."
+  },
+  {
+    "idx": 578,
+    "src": "Charlie's going? Charlie ain't going nowhere.",
+    "tr": "Charlie đi ư? Charlie sẽ ở yên đây."
+  },
+  {
+    "idx": 579,
+    "src": "-You know the security system. -No chance I'm going.",
+    "tr": "- Anh biết về hệ thống an ninh. - Không đi."
+  },
+  {
+    "idx": 580,
+    "src": "I gave you the information. That's all you needed.",
+    "tr": "Các anh đã có thông tin mình cần."
+  },
+  {
+    "idx": 581,
+    "src": "You don't need me to tell you where to go. It is a supermarket.",
+    "tr": "Đâu cần tôi chỉ đường, nó là siêu thị mà."
+  },
+  {
+    "idx": 582,
+    "src": "They got signs. You've been shopping before.",
+    "tr": "Nó có biển tên. Các anh từng mua sắm rồi."
+  },
+  {
+    "idx": 583,
+    "src": "You wanna get cereal, the sign will say cereals.",
+    "tr": "Muốn ngũ cốc, sẽ có biển ghi ngũ cốc."
+  },
+  {
+    "idx": 584,
+    "src": "If you can't read, I get it, but you can read.",
+    "tr": "Trừ phi các anh không biết đọc."
+  },
+  {
+    "idx": 585,
+    "src": "-No. You don't need me to go with you-- -Charlie. It'll be research for the book.",
+    "tr": "- Các anh không cần tôi đi... - Sẽ có thêm thông tin cho cuốn truyện."
+  },
+  {
+    "idx": 586,
+    "src": "Okay? Be awesome.",
+    "tr": "Được chứ? Sẽ tuyệt đấy."
+  },
+  {
+    "idx": 587,
+    "src": "All right, so the idea is if we can black out all the windows,",
+    "tr": "Nếu chúng ta che tất cả cửa sổ,"
+  },
+  {
+    "idx": 588,
+    "src": "it's efficient and it's safe.",
+    "tr": "thì sẽ hiệu quả và an toàn."
+  },
+  {
+    "idx": 589,
+    "src": "Is anybody else hearing this?",
+    "tr": "Có ai nghe thấy không?"
+  },
+  {
+    "idx": 590,
+    "src": "How is driving blind safer?",
+    "tr": "Lái không thấy đường mà an toàn?"
+  },
+  {
+    "idx": 591,
+    "src": "We're not.",
+    "tr": "Có thấy chứ."
+  },
+  {
+    "idx": 592,
+    "src": "We've got the GPS.",
+    "tr": "Có GPS mà."
+  },
+  {
+    "idx": 593,
+    "src": "- - Calculating route.",
+    "tr": "Đang tính toán lộ trình."
+  },
+  {
+    "idx": 594,
+    "src": "- - Continue straight.",
+    "tr": "Tiếp tục đi thẳng."
+  },
+  {
+    "idx": 595,
+    "src": "In half a mile, turn right onto Bay Street.",
+    "tr": "Khoảng 800 mét nữa, rẽ phải vào phố Bay."
+  },
+  {
+    "idx": 596,
+    "src": "-What is that? -It's a curb.",
+    "tr": "- Cái gì thế? - Lề đường thôi."
+  },
+  {
+    "idx": 597,
+    "src": "It's just a curb.",
+    "tr": "Là lề đường thôi."
+  },
+  {
+    "idx": 598,
+    "src": "It's a proximity sensor.",
+    "tr": "Đó là cảm biến tiệm cận."
+  },
+  {
+    "idx": 599,
+    "src": "Just a speed bump. It's just a speed bump.",
+    "tr": "Chỉ là gờ giảm tốc thôi."
+  },
+  {
+    "idx": 600,
+    "src": "Turn right here.",
+    "tr": "Rẽ phải."
+  },
+  {
+    "idx": 601,
+    "src": "-Are we off the road? -No, there's something.",
+    "tr": "- Lệch đường à? - Không, có gì đó."
+  },
+  {
+    "idx": 602,
+    "src": "-I think it must be just a truck. -Just go around.",
+    "tr": "- Chắc là một chiếc xe tải. - Đi vòng qua."
+  },
+  {
+    "idx": 603,
+    "src": "-Keep going around it. -Yeah, yeah, yeah.",
+    "tr": "- Cứ vòng qua đi. - Ừ."
+  },
+  {
+    "idx": 604,
+    "src": "What was that?",
+    "tr": "Cái gì thế?"
+  },
+  {
+    "idx": 605,
+    "src": "Is somebody else driving out there?",
+    "tr": "Có người lái xe ở ngoài à?"
+  },
+  {
+    "idx": 606,
+    "src": "- Charlie, breathe. -Shit! Fuck this shit.",
+    "tr": "- Dẹp đi. - Charlie, hít thở đi."
+  },
+  {
+    "idx": 607,
+    "src": "-Get the fuck out! -Charlie! Calm down.",
+    "tr": "- Xuống xe! - Charlie! Bình tĩnh."
+  },
+  {
+    "idx": 608,
+    "src": "Guys, stop touching him.",
+    "tr": "Đừng động vào anh ấy nữa."
+  },
+  {
+    "idx": 609,
+    "src": "-Look at me. You have to be quiet. -Shut him up.",
+    "tr": "- Nhìn tôi đi. Anh phải im lặng. - Làm anh ta im đi."
+  },
+  {
+    "idx": 610,
+    "src": "Ah. Ah!",
+    "tr": "À. À!"
+  },
+  {
+    "idx": 611,
+    "src": "Fuck! We're not gonna make it.",
+    "tr": "Mẹ kiếp! Chúng ta sẽ chết."
+  },
+  {
+    "idx": 612,
+    "src": "- -Calm down. Calm down.",
+    "tr": "Bình tĩnh."
+  },
+  {
+    "idx": 613,
+    "src": "- Oh, shit! -Everybody, hold on.",
+    "tr": "- Chết tiệt! - Bám chắc nhé."
+  },
+  {
+    "idx": 614,
+    "src": "Hold on to something. Gonna move!",
+    "tr": "Bám vào thứ gì đó đi. Đi tiếp đây!"
+  },
+  {
+    "idx": 615,
+    "src": "- -Ah!",
+    "tr": "- -À!"
+  },
+  {
+    "idx": 616,
+    "src": "Hold on!",
+    "tr": "Bám chắc!"
+  },
+  {
+    "idx": 617,
+    "src": "That's not a fucking speed bump!",
+    "tr": "Đó không phải gờ giảm tốc!"
+  },
+  {
+    "idx": 618,
+    "src": "-Fuck, it's stuck. -Hold on.",
+    "tr": "- Kẹt rồi. - Bám chắc vào."
+  },
+  {
+    "idx": 619,
+    "src": "- Turn left here. -Slow down! Slow down!",
+    "tr": "Rẽ trái. Đi chậm lại!"
+  },
+  {
+    "idx": 620,
+    "src": "You have arrived.",
+    "tr": "Bạn đã đến nơi."
+  },
+  {
+    "idx": 621,
+    "src": "What the fuck?",
+    "tr": "Cái quái gì thế?"
+  },
+  {
+    "idx": 622,
+    "src": "And after all this, we're supposed to get out now?",
+    "tr": "Sau vụ vừa nãy, chúng ta phải xuống xe ư?"
+  },
+  {
+    "idx": 623,
+    "src": "Lucky us.",
+    "tr": "Ta thật may mắn."
+  },
+  {
+    "idx": 624,
+    "src": "- On three. One... - I'm ready now.",
+    "tr": "- Đếm đến ba. Một... - Được rồi."
+  },
+  {
+    "idx": 625,
+    "src": "...two, three.",
+    "tr": "...hai, ba."
+  },
+  {
+    "idx": 626,
+    "src": "What was that? What did I just hit?",
+    "tr": "Cái gì thế? Cửa đập vào cái gì vậy?"
+  },
+  {
+    "idx": 627,
+    "src": "That's just a pillar.",
+    "tr": "Chỉ là cột trụ thôi."
+  },
+  {
+    "idx": 628,
+    "src": "Okay. Where's the--",
+    "tr": "Được rồi. Cánh..."
+  },
+  {
+    "idx": 629,
+    "src": "The door should be just a couple of paces up, man.",
+    "tr": "Cánh cửa chỉ cách vài bước thôi."
+  },
+  {
+    "idx": 630,
+    "src": "- I'm lost. - Towards your left.",
+    "tr": "- Tôi lạc rồi. - Qua trái."
+  },
+  {
+    "idx": 631,
+    "src": "Left. Left. I'm lost.",
+    "tr": "Bên trái. Tôi lạc rồi."
+  },
+  {
+    "idx": 632,
+    "src": "- Come on, you guys. -I'm lost.",
+    "tr": "- Đi nào. - Tôi lạc rồi."
+  },
+  {
+    "idx": 633,
+    "src": "-Oh, here. Here. - Okay. Okay.",
+    "tr": "- Ở đây. - Được rồi."
+  },
+  {
+    "idx": 634,
+    "src": "-You're in? -No.",
+    "tr": "- Vào chưa? - Chưa."
+  },
+  {
+    "idx": 635,
+    "src": "Okay. Wait. Almost got it.",
+    "tr": "Từ từ. Gần được rồi."
+  },
+  {
+    "idx": 636,
+    "src": "Okay, I got it.",
+    "tr": "Mở được rồi."
+  },
+  {
+    "idx": 637,
+    "src": "Go on.",
+    "tr": "Vào đi."
+  },
+  {
+    "idx": 638,
+    "src": "All right. We're in.",
+    "tr": "Được rồi. Vào rồi."
+  },
+  {
+    "idx": 639,
+    "src": "-Hello! -Shh! Shh!",
+    "tr": "Có ai không?"
+  },
+  {
+    "idx": 640,
+    "src": "I'll check the windows.",
+    "tr": "Tôi đi kiểm tra cửa sổ."
+  },
+  {
+    "idx": 641,
+    "src": "Here we go. Here we go.",
+    "tr": "Kiểm tra nào."
+  },
+  {
+    "idx": 642,
+    "src": "All right, I think we're clear. You can take 'em off.",
+    "tr": "An toàn rồi. Tháo bịt mắt ra đi."
+  },
+  {
+    "idx": 643,
+    "src": "Oh, my God.",
+    "tr": "Chúa ơi."
+  },
+  {
+    "idx": 644,
+    "src": "-Jack-fucking-pot. -Yeah.",
+    "tr": "- Trúng số rồi. - Phải."
+  },
+  {
+    "idx": 645,
+    "src": "-Where are the canned goods? -Aisle two.",
+    "tr": "- Đồ hộp ở đâu? - Gian hai."
+  },
+  {
+    "idx": 646,
+    "src": "-Toilet paper? -Five.",
+    "tr": "- Giấy vệ sinh? - Gian năm."
+  },
+  {
+    "idx": 647,
+    "src": "-Fuck that. Where's the booze? -It's in seven.",
+    "tr": "- Kệ đi. Rượu ở đâu? - Gian bảy."
+  },
+  {
+    "idx": 648,
+    "src": "Let's not forget. We have limited space. Stick to non-perishables, the necessities.",
+    "tr": "Hãy nhớ. Khoảng trống có hạn. Lấy những đồ để được lâu và cần thiết."
+  },
+  {
+    "idx": 649,
+    "src": "-Where are the electronics? -Go to six.",
+    "tr": "- Đồ điện ở đâu? - Gian sáu."
+  },
+  {
+    "idx": 650,
+    "src": "Six. All right. Cool. Thank you.",
+    "tr": "Gian sáu. Cảm ơn. Tuyệt."
+  },
+  {
+    "idx": 651,
+    "src": "I'm not cleaning this shit up.",
+    "tr": "Tôi không dọn chỗ này đâu."
+  },
+  {
+    "idx": 652,
+    "src": "Sweet.",
+    "tr": "Hay lắm."
+  },
+  {
+    "idx": 653,
+    "src": "Boy, I'm glad I tagged along.",
+    "tr": "Tôi mừng là mình đã đi theo."
+  },
+  {
+    "idx": 654,
+    "src": "This is truly the happiest place on Earth.",
+    "tr": "Đây thực sự là chốn hạnh phúc nhất Trái đất."
+  },
+  {
+    "idx": 655,
+    "src": "I know. You're not kidding!",
+    "tr": "Tôi biết. Đúng là thế."
+  },
+  {
+    "idx": 656,
+    "src": "It's, uh... my baby shower gift to you.",
+    "tr": "Tôi có món quà tặng cho em bé của cô."
+  },
+  {
+    "idx": 657,
+    "src": "Why, thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 658,
+    "src": "Yeah.",
+    "tr": "Ừ."
+  },
+  {
+    "idx": 659,
+    "src": "So, my sister is expecting her fourth, so...",
+    "tr": "Chị gái tôi sắp sinh đứa thứ tư, nên..."
+  },
+  {
+    "idx": 660,
+    "src": "Oh, my God. She's a saint.",
+    "tr": "Chúa ơi. Chị ấy đúng là thánh."
+  },
+  {
+    "idx": 661,
+    "src": "Yeah, she is.",
+    "tr": "Đúng vậy."
+  },
+  {
+    "idx": 662,
+    "src": "And I'm always touching her belly.",
+    "tr": "Và tôi luôn sờ bụng chị ấy."
+  },
+  {
+    "idx": 663,
+    "src": "It's calming.",
+    "tr": "Rất yên bình."
+  },
+  {
+    "idx": 664,
+    "src": "Yeah, it's nature's dirty little trick.",
+    "tr": "Ừ, đó là trò lừa của tạo hóa."
+  },
+  {
+    "idx": 665,
+    "src": "Is your sister in Sacramento?",
+    "tr": "Chị ấy ở Sacramento à?"
+  },
+  {
+    "idx": 666,
+    "src": "-Yeah. -Yeah?",
+    "tr": "- Ừ. - Thế à?"
+  },
+  {
+    "idx": 667,
+    "src": "Yeah.",
+    "tr": "Vâng."
+  },
+  {
+    "idx": 668,
+    "src": "What about you? Where did you-- Where did you grow up?",
+    "tr": "Còn cô? Cô lớn lên ở đâu?"
+  },
+  {
+    "idx": 669,
+    "src": "Oh, just outside of Stockton.",
+    "tr": "Ngay ngoại ô Stockton."
+  },
+  {
+    "idx": 670,
+    "src": "-Stockton. -Yeah.",
+    "tr": "- Stockton. - Ừ."
+  },
+  {
+    "idx": 671,
+    "src": "-We raised horses. -On a real ranch?",
+    "tr": "- Chúng tôi nuôi ngựa. - Ở trang trại à?"
+  },
+  {
+    "idx": 672,
+    "src": "-Well, my daddy was a real cowboy. -That's--That's how you learned your...",
+    "tr": "- Bố tôi là cao bồi thật sự. - Bởi thế mà cô học được..."
+  },
+  {
+    "idx": 673,
+    "src": "-What? -...little shotgun trick.",
+    "tr": "- Gì? - ...chiêu chĩa súng."
+  },
+  {
+    "idx": 674,
+    "src": "Yeah. I had an interesting childhood.",
+    "tr": "Phải. Tôi đã có một tuổi thơ thú vị."
+  },
+  {
+    "idx": 675,
+    "src": "Hmm.",
+    "tr": "Ừm."
+  },
+  {
+    "idx": 676,
+    "src": "Ah, but Stockton wasn't all that far from Sacramento.",
+    "tr": "Nhưng Stockton không xa Sacramento cho lắm."
+  },
+  {
+    "idx": 677,
+    "src": "No. Just down 99.",
+    "tr": "Phải. Chỉ ở cuối đường 99 thôi."
+  },
+  {
+    "idx": 678,
+    "src": "-Just down Highway 99. -Worlds apart, right?",
+    "tr": "- Chỉ cuối xa lộ 99. - Cách xa nhau nhỉ?"
+  },
+  {
+    "idx": 679,
+    "src": "Still we could've met some other way.",
+    "tr": "Nhưng ta có thể gặp nhau bằng cách khác."
+  },
+  {
+    "idx": 680,
+    "src": "Sure.",
+    "tr": "Phải rồi."
+  },
+  {
+    "idx": 681,
+    "src": "Could have been your babysitter.",
+    "tr": "Tôi có thể là bảo mẫu của anh."
+  },
+  {
+    "idx": 682,
+    "src": "My hot babysitter.",
+    "tr": "Cô bảo mẫu nóng bỏng."
+  },
+  {
+    "idx": 683,
+    "src": "You're... You're only saying that 'cause we're all gonna die.",
+    "tr": "Anh chỉ nói thế vì chúng ta đều sẽ chết."
+  },
+  {
+    "idx": 684,
+    "src": "Possibly.",
+    "tr": "Có thể."
+  },
+  {
+    "idx": 685,
+    "src": "How did you guys get so lucky?",
+    "tr": "Sao chúng mày may mắn thế?"
+  },
+  {
+    "idx": 686,
+    "src": "Huh?",
+    "tr": "Hả?"
+  },
+  {
+    "idx": 687,
+    "src": "Hi.",
+    "tr": "Xin chào."
+  },
+  {
+    "idx": 688,
+    "src": "Hi, there.",
+    "tr": "Chào mày."
+  },
+  {
+    "idx": 689,
+    "src": "So sleepy.",
+    "tr": "Thật bình yên."
+  },
+  {
+    "idx": 690,
+    "src": "Attention, all shoppers, come to aisle seven, please.",
+    "tr": "Chú ý đây, tất cả khách hàng, vui lòng đến gian số bảy."
+  },
+  {
+    "idx": 691,
+    "src": "I have a big, big, big, big, big announcement to make.",
+    "tr": "Tôi có thông báo vô cùng quan trọng."
+  },
+  {
+    "idx": 692,
+    "src": "-Ladies and gentlemen, please... -Yes, Douglas.",
+    "tr": "- Thưa quý vị, vui lòng... - Vâng, Douglas."
+  },
+  {
+    "idx": 693,
+    "src": "I would like to take this opportunity to make a toast to all of us...",
+    "tr": "Tôi muốn nhân cơ hội này để uống mừng chúng ta,"
+  },
+  {
+    "idx": 694,
+    "src": "because all of us, collectively, are making the end of the world...",
+    "tr": "vì tất cả chúng ta, cùng nhau, đang làm cho tận thế..."
+  },
+  {
+    "idx": 695,
+    "src": "great again! Yeah!",
+    "tr": "tuyệt vời trở lại!"
+  },
+  {
+    "idx": 696,
+    "src": "Birdies.",
+    "tr": "Chim cơ đấy."
+  },
+  {
+    "idx": 697,
+    "src": "I mean, don't you doofuses get it?",
+    "tr": "Mấy kẻ ngốc các người không hiểu sao?"
+  },
+  {
+    "idx": 698,
+    "src": "Uh, we could just stay here.",
+    "tr": "Chúng ta có thể ở đây."
+  },
+  {
+    "idx": 699,
+    "src": "We have a year's supply of food and drink right here.",
+    "tr": "Ở đây có đồ ăn thức uống đủ cho cả năm."
+  },
+  {
+    "idx": 700,
+    "src": "We don't ever have to pay and we shouldn't ever leave.",
+    "tr": "Chúng ta không phải trả tiền và không cần rời khỏi đây."
+  },
+  {
+    "idx": 701,
+    "src": "And what are they gonna do at Greg's? Starve?",
+    "tr": "Họ sẽ làm gì ở nhà Greg? Chết đói à?"
+  },
+  {
+    "idx": 702,
+    "src": "Better them than us.",
+    "tr": "Thà họ chết còn hơn."
+  },
+  {
+    "idx": 703,
+    "src": "We have everything we need to live here. Everything.",
+    "tr": "Chúng ta có mọi thứ mình cần để sống ở đây. Mọi thứ."
+  },
+  {
+    "idx": 704,
+    "src": "There is no statistical, logical, or legal argument for trying to get back there.",
+    "tr": "Không có lý lẽ thống kê, hợp lý hay pháp lý nào cho việc quay lại đó."
+  },
+  {
+    "idx": 705,
+    "src": "Here's an argument: we're not assholes.",
+    "tr": "Lý lẽ là đây, ta không phải đám hèn mạt."
+  },
+  {
+    "idx": 706,
+    "src": "And we're not staying.",
+    "tr": "Ta sẽ không ở lại."
+  },
+  {
+    "idx": 707,
+    "src": "What is it?",
+    "tr": "Gì vậy?"
+  },
+  {
+    "idx": 708,
+    "src": "- Somebody let me out of here. -Charlie, what's behind there?",
+    "tr": "Charlie, có gì sau cửa thế?"
+  },
+  {
+    "idx": 709,
+    "src": "It's a loading dock.",
+    "tr": "Khu bốc xếp hàng."
+  },
+  {
+    "idx": 710,
+    "src": "Hello?",
+    "tr": "Xin chào."
+  },
+  {
+    "idx": 711,
+    "src": "Please let me in.",
+    "tr": "Làm ơn cho tôi vào đi."
+  },
+  {
+    "idx": 712,
+    "src": "Speak up, I can't hear you.",
+    "tr": "Nói to lên, tôi không nghe rõ."
+  },
+  {
+    "idx": 713,
+    "src": "Please let me in.",
+    "tr": "Xin hãy cho tôi vào."
+  },
+  {
+    "idx": 714,
+    "src": "Cover your eyes.",
+    "tr": "Che mắt lại."
+  },
+  {
+    "idx": 715,
+    "src": "- What? -I'm gonna open the door.",
+    "tr": "- Gì cơ? - Tôi sẽ mở."
+  },
+  {
+    "idx": 716,
+    "src": "- No. -There's a person out there.",
+    "tr": "- Không. - Có một người sau cửa."
+  },
+  {
+    "idx": 717,
+    "src": "I have to open the door.",
+    "tr": "Tôi phải mở cửa."
+  },
+  {
+    "idx": 718,
+    "src": "Okay.",
+    "tr": "Rồi."
+  },
+  {
+    "idx": 719,
+    "src": "Okay. Uh...",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 720,
+    "src": "Okay.",
+    "tr": "Rồi."
+  },
+  {
+    "idx": 721,
+    "src": "-Hello? -Hello.",
+    "tr": "- Xin chào. - Xin chào."
+  },
+  {
+    "idx": 722,
+    "src": "Please let me in. I'm trapped.",
+    "tr": "Cho tôi vào đi. Tôi bị kẹt."
+  },
+  {
+    "idx": 723,
+    "src": "Wait, wait, wait. Is that... Fish Fingers, is that you?",
+    "tr": "Khoan. Có phải là... Fish Finger, là anh sao?"
+  },
+  {
+    "idx": 724,
+    "src": "-Charlie, yeah, it's me. - Who's Fish Fingers, Charlie?",
+    "tr": "- Charlie, ừ, là tôi. - Fish Finger là ai, Charlie?"
+  },
+  {
+    "idx": 725,
+    "src": "He works here at the supermarket with me. He works in the seafood department.",
+    "tr": "Anh ấy cũng làm ở siêu thị này. Ở khu đồ hải sản."
+  },
+  {
+    "idx": 726,
+    "src": "He's been to prison and he's a bit crazy, but he's always nice to me.",
+    "tr": "Anh ấy từng ngồi tù, có hơi điên nhưng luôn tử tế với tôi."
+  },
+  {
+    "idx": 727,
+    "src": "-How did you get there, man? -I got... I got...",
+    "tr": "- Sao anh lại ở đó? - Tôi đã…"
+  },
+  {
+    "idx": 728,
+    "src": "They tricked me!",
+    "tr": "Họ lừa tôi!"
+  },
+  {
+    "idx": 729,
+    "src": "Who's they?",
+    "tr": "Họ là ai?"
+  },
+  {
+    "idx": 730,
+    "src": "Who you talking about? Are you there alone?",
+    "tr": "Anh nói gì vậy? Anh ở một mình à?"
+  },
+  {
+    "idx": 731,
+    "src": "They tricked me and they left me to rot here.",
+    "tr": "Họ lừa tôi, để tôi mục rữa ở đây."
+  },
+  {
+    "idx": 732,
+    "src": "Who left you to rot? What are you talking about?",
+    "tr": "Là ai làm? Anh nói gì vậy?"
+  },
+  {
+    "idx": 733,
+    "src": "You guys, there's something wrong.",
+    "tr": "Có gì đó không ổn."
+  },
+  {
+    "idx": 734,
+    "src": "There's something wrong!",
+    "tr": "- Có gì đó không ổn. - Cho tôi vào đi. Tôi bị kẹt."
+  },
+  {
+    "idx": 735,
+    "src": "-Please let me in. I'm trapped. -Hey. Hey. Hey.",
+    "tr": "- Có gì đó không ổn. - Cho tôi vào đi. Tôi bị kẹt. Này."
+  },
+  {
+    "idx": 736,
+    "src": "What are you doin', Fish Fingers? What are you doing, man?",
+    "tr": "Anh làm gì thế, Fish Finger?"
+  },
+  {
+    "idx": 737,
+    "src": "Look at it! It wants you to see it! Let me in!",
+    "tr": "Nhìn nó đi. Nó muốn các anh thấy nó. Cho tôi vào!"
+  },
+  {
+    "idx": 738,
+    "src": "He's too strong. I can't hold him.",
+    "tr": "Anh ta khỏe quá. Tôi không giữ được."
+  },
+  {
+    "idx": 739,
+    "src": "Let me in!",
+    "tr": "Cho tôi vào!"
+  },
+  {
+    "idx": 740,
+    "src": "Shit!",
+    "tr": "Chết tiệt!"
+  },
+  {
+    "idx": 741,
+    "src": "Charlie! Charlie! Charlie!",
+    "tr": "Charlie!"
+  },
+  {
+    "idx": 742,
+    "src": "Fuck! Ah!",
+    "tr": "Chết tiệt!"
+  },
+  {
+    "idx": 743,
+    "src": "Charlie, wait!",
+    "tr": "Charlie, đợi đã!"
+  },
+  {
+    "idx": 744,
+    "src": "Look at it, Charlie. It's beautiful.",
+    "tr": "Nhìn nó đi, Charlie. Nó đẹp lắm."
+  },
+  {
+    "idx": 745,
+    "src": "-Charlie? -Charlie!",
+    "tr": "- Charlie? - Charlie!"
+  },
+  {
+    "idx": 746,
+    "src": "-Charlie! - Charlie!",
+    "tr": "- Charlie! - Charlie!"
+  },
+  {
+    "idx": 747,
+    "src": "-Oh, shit. - Oh, fuck.",
+    "tr": "- Chết tiệt. - Cái quái gì thế?"
+  },
+  {
+    "idx": 748,
+    "src": "Fuck!",
+    "tr": "Mẹ kiếp!"
+  },
+  {
+    "idx": 749,
+    "src": "We gotta go.",
+    "tr": "Ta phải đi thôi."
+  },
+  {
+    "idx": 750,
+    "src": "We gotta move. Come on. Let's go.",
+    "tr": "Phải đi thôi. Nào. Mau lên."
+  },
+  {
+    "idx": 751,
+    "src": "Let's get out of here.",
+    "tr": "Ra khỏi đây thôi."
+  },
+  {
+    "idx": 752,
+    "src": "Please. Please let me in.",
+    "tr": "Xin hãy cho tôi vào."
+  },
+  {
+    "idx": 753,
+    "src": "How is that guy alive in there?",
+    "tr": "Làm sao hắn còn sống được ở đó?"
+  },
+  {
+    "idx": 754,
+    "src": "Please let me in.",
+    "tr": "Xin hãy cho tôi vào."
+  },
+  {
+    "idx": 755,
+    "src": "Hi, Felix!",
+    "tr": "Felix!"
+  },
+  {
+    "idx": 756,
+    "src": "Oh, my God. Look at all this stuff.",
+    "tr": "Chúa ơi. Nhìn những thứ này xem."
+  },
+  {
+    "idx": 757,
+    "src": "-Birdies? - Yeah, they, uh...",
+    "tr": "- Chim? - Ừ."
+  },
+  {
+    "idx": 758,
+    "src": "They seem to sense when the creatures are around.",
+    "tr": "Chúng có vẻ cảm nhận được khi sinh vật đó ở gần."
+  },
+  {
+    "idx": 759,
+    "src": "Where's Charlie?",
+    "tr": "Charlie đâu?"
+  },
+  {
+    "idx": 760,
+    "src": "Another novel I won't have to read.",
+    "tr": "Lại thêm một cuốn tiểu thuyết tôi không phải đọc."
+  },
+  {
+    "idx": 761,
+    "src": "He saved us, you fucking asshole.",
+    "tr": "Anh ấy đã cứu chúng ta, đồ thối tha."
+  },
+  {
+    "idx": 762,
+    "src": "I know what you think of me, what everybody thinks of me.",
+    "tr": "Tôi biết cô và mọi người nghĩ gì về tôi."
+  },
+  {
+    "idx": 763,
+    "src": "You know, in the divorce petition...",
+    "tr": "Cô biết đấy, trong đơn ly dị,"
+  },
+  {
+    "idx": 764,
+    "src": "my first wife said that to call me a creep would be an affront to creeps everywhere.",
+    "tr": "bà vợ đầu nói rằng gọi tôi là kẻ biến thái là xúc phạm những kẻ biến thái ở mọi nơi."
+  },
+  {
+    "idx": 765,
+    "src": "My second wife said she no longer feared going to hell,",
+    "tr": "Bà vợ hai thì bảo bà ấy không còn sợ xuống địa ngục,"
+  },
+  {
+    "idx": 766,
+    "src": "'cause it couldn't possibly be worse than being married to me.",
+    "tr": "vì nơi đó không thể khiếp hãi hơn là cưới tôi."
+  },
+  {
+    "idx": 767,
+    "src": "Think I would have loved them.",
+    "tr": "Chắc tôi sẽ mến họ lắm."
+  },
+  {
+    "idx": 768,
+    "src": "Maybe.",
+    "tr": "Có thể."
+  },
+  {
+    "idx": 769,
+    "src": "And then Lydia.",
+    "tr": "Và rồi Lydia."
+  },
+  {
+    "idx": 770,
+    "src": "Third time really was the charm for me.",
+    "tr": "Lần thứ ba thực sự tuyệt diệu với tôi."
+  },
+  {
+    "idx": 771,
+    "src": "She was the kindest person I ever met.",
+    "tr": "Bà ấy là người tốt bụng nhất tôi từng gặp."
+  },
+  {
+    "idx": 772,
+    "src": "But I'm here and she's gone. You know why that is?",
+    "tr": "Thế mà tôi sống, còn bà ấy ra đi. Biết vì sao chứ?"
+  },
+  {
+    "idx": 773,
+    "src": "Because, in the end, there are only two types of people.",
+    "tr": "Vì sau cùng, chỉ có hai kiểu người."
+  },
+  {
+    "idx": 774,
+    "src": "The assholes and the dead.",
+    "tr": "Bọn khốn và người chết."
+  },
+  {
+    "idx": 775,
+    "src": "God, you sound like my father.",
+    "tr": "Trời ạ, ông nói như bố tôi vậy."
+  },
+  {
+    "idx": 776,
+    "src": "Like your father? Why?",
+    "tr": "Như bố cô? Vì sao?"
+  },
+  {
+    "idx": 777,
+    "src": "Was he a towering intellect given to dispensing wisdom to undeserving fools?",
+    "tr": "Ông ấy là người tài trí thích truyền dạy trí thức cho kẻ khờ không xứng đáng?"
+  },
+  {
+    "idx": 778,
+    "src": "Yes, he was fluent in asshole as well.",
+    "tr": "Ừ, ông ấy cũng ăn nói bạc bẽo."
+  },
+  {
+    "idx": 779,
+    "src": "And just like you, he blamed everything he did on some deeper meaning,",
+    "tr": "Và cũng như ông, ông ấy đổ lỗi mọi việc mình làm cho thuyết âm mưu"
+  },
+  {
+    "idx": 780,
+    "src": "convoluted conspiracy theories and...",
+    "tr": "có ý nghĩa sâu xa rối rắm nào đó..."
+  },
+  {
+    "idx": 781,
+    "src": "how it was everybody else's fault when he was clearly in the wrong.",
+    "tr": "và tất cả là lỗi của người khác khi ông ấy sai rành rành."
+  },
+  {
+    "idx": 782,
+    "src": "But, you know, once my sister and I realized it was just an excuse",
+    "tr": "Nhưng khi tôi và em gái nhận ra đó chỉ là cái cớ"
+  },
+  {
+    "idx": 783,
+    "src": "to treat his family like shit, it made life a little easier.",
+    "tr": "để tệ bạc với gia đình, thì cuộc sống trở nên dễ chịu hơn chút."
+  },
+  {
+    "idx": 784,
+    "src": "You know what though? I see one difference between us.",
+    "tr": "Cô biết không? Có một khác biệt giữa hai ta."
+  },
+  {
+    "idx": 785,
+    "src": "Hmm?",
+    "tr": "Ừm?"
+  },
+  {
+    "idx": 786,
+    "src": "I'm never wrong.",
+    "tr": "Tôi luôn đúng."
+  },
+  {
+    "idx": 787,
+    "src": "You are...",
+    "tr": "Bạn là..."
+  },
+  {
+    "idx": 788,
+    "src": "You're two pricks in a pod.",
+    "tr": "Hai người không khác gì nhau."
+  },
+  {
+    "idx": 789,
+    "src": "Do I look like him as well?",
+    "tr": "Trông tôi có giống ông ấy không?"
+  },
+  {
+    "idx": 790,
+    "src": "Mm...",
+    "tr": "Ừm..."
+  },
+  {
+    "idx": 791,
+    "src": "Not really.",
+    "tr": "Không hẳn."
+  },
+  {
+    "idx": 792,
+    "src": "-He wasn't exquisitely handsome? -It's not that, it's just...",
+    "tr": "Ông ấy không cực kỳ đẹp trai à? Không phải, chỉ là…"
+  },
+  {
+    "idx": 793,
+    "src": "the hair... the hair is different.",
+    "tr": "tóc có khác."
+  },
+  {
+    "idx": 794,
+    "src": "-The hair? -Yeah.",
+    "tr": "- Tóc? - Ừ."
+  },
+  {
+    "idx": 795,
+    "src": "He had some.",
+    "tr": "Ông ấy có ít tóc."
+  },
+  {
+    "idx": 796,
+    "src": "Oh.",
+    "tr": "Ồ."
+  },
+  {
+    "idx": 797,
+    "src": "Oh, I can't.",
+    "tr": "Không được."
+  },
+  {
+    "idx": 798,
+    "src": "Oh, come on, the world is ending.",
+    "tr": "Thôi nào, đang tận thế rồi."
+  },
+  {
+    "idx": 799,
+    "src": "I really don't think a quarter-ounce of whiskey's gonna tip the scales, do you?",
+    "tr": "Tôi không nghĩ một ít rượu whiskey sẽ tạo nên khác biệt, nhỉ?"
+  },
+  {
+    "idx": 800,
+    "src": "Well...",
+    "tr": "Vậy thì..."
+  },
+  {
+    "idx": 801,
+    "src": "I hope you're wrong.",
+    "tr": "mong là ông sai."
+  },
+  {
+    "idx": 802,
+    "src": "About the assholes and the dead.",
+    "tr": "Về bọn khốn và người chết."
+  },
+  {
+    "idx": 803,
+    "src": "I hope there is more.",
+    "tr": "Hy vọng còn kiểu người khác."
+  },
+  {
+    "idx": 804,
+    "src": "Here's to hoping there is more.",
+    "tr": "Nâng cốc vì hy vọng đó."
+  },
+  {
+    "idx": 805,
+    "src": "- Close the garage. -I've got it.",
+    "tr": "- Đóng cửa nhà xe. - Để tôi."
+  },
+  {
+    "idx": 806,
+    "src": "- Wait. Wait. Wait. -",
+    "tr": "Khoan."
+  },
+  {
+    "idx": 807,
+    "src": "-Cover your eyes. - Yeah.",
+    "tr": "- Che mắt lại. - Ừ."
+  },
+  {
+    "idx": 808,
+    "src": "Okay, okay, okay. It's closed. It's closed.",
+    "tr": "Nó đóng rồi."
+  },
+  {
+    "idx": 809,
+    "src": "Sons of bitches.",
+    "tr": "Lũ chó chết."
+  },
+  {
+    "idx": 810,
+    "src": "Where's the goddamn car?",
+    "tr": "Chiếc xe chết dẫm đâu rồi?"
+  },
+  {
+    "idx": 811,
+    "src": "You guys. You guys, where are Lucy and Felix?",
+    "tr": "Này, Lucy và Felix đâu rồi?"
+  },
+  {
+    "idx": 812,
+    "src": "Fuck.",
+    "tr": "Chết tiệt."
+  },
+  {
+    "idx": 813,
+    "src": "You stopped rowing.",
+    "tr": "Mẹ dừng chèo rồi."
+  },
+  {
+    "idx": 814,
+    "src": "I'm just taking a break.",
+    "tr": "Mẹ nghỉ chút thôi."
+  },
+  {
+    "idx": 815,
+    "src": "How much longer?",
+    "tr": "Còn bao lâu nữa ạ?"
+  },
+  {
+    "idx": 816,
+    "src": "A few hours.",
+    "tr": "Vài giờ nữa thôi."
+  },
+  {
+    "idx": 817,
+    "src": "Ah!",
+    "tr": "À!"
+  },
+  {
+    "idx": 818,
+    "src": "Malorie!",
+    "tr": "Mẹ Malorie!"
+  },
+  {
+    "idx": 819,
+    "src": "Malorie! Malorie!",
+    "tr": "Mẹ Malorie!"
+  },
+  {
+    "idx": 820,
+    "src": "Help!",
+    "tr": "Cứu con!"
+  },
+  {
+    "idx": 821,
+    "src": "Malorie!",
+    "tr": "Mẹ Malorie!"
+  },
+  {
+    "idx": 822,
+    "src": "-Are you okay? Are you okay? -Yes.",
+    "tr": "Con ổn chứ?"
+  },
+  {
+    "idx": 823,
+    "src": "-I'm cold. -I know. I know you're cold. Hold on.",
+    "tr": "- Con lạnh. - Mẹ biết con lạnh. Chờ chút."
+  },
+  {
+    "idx": 824,
+    "src": "No, no, no, no, no, no. All the food and blankets. God damn it!",
+    "tr": "Không. Tất cả thức ăn và chăn. Trời ạ!"
+  },
+  {
+    "idx": 825,
+    "src": "-I'm sorry. - No, no, it's...",
+    "tr": "- Con xin lỗi. - Không..."
+  },
+  {
+    "idx": 826,
+    "src": "Hold on.",
+    "tr": "Chờ mẹ chút."
+  },
+  {
+    "idx": 827,
+    "src": "Okay. All right.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 828,
+    "src": "-Okay. - I'm so cold.",
+    "tr": "- Rồi. - Con lạnh quá."
+  },
+  {
+    "idx": 829,
+    "src": "We're gonna get you warmed up, okay? We're gonna get you warmed up.",
+    "tr": "Chúng ta sẽ làm ấm cho con, được chứ?"
+  },
+  {
+    "idx": 830,
+    "src": "Put this around you.",
+    "tr": "Quấn cái này quanh người."
+  },
+  {
+    "idx": 831,
+    "src": "Keep your blindfolds on. Stay tight.",
+    "tr": "Đừng tháo khăn. Ngồi vững."
+  },
+  {
+    "idx": 832,
+    "src": "Did you hear that?",
+    "tr": "Nghe thấy không?"
+  },
+  {
+    "idx": 833,
+    "src": "Did you hear that?",
+    "tr": "Nghe thấy không?"
+  },
+  {
+    "idx": 834,
+    "src": "Lay down on the bottom of the boat. Lay down, really flat.",
+    "tr": "Nằm xuống sàn. Nằm sát xuống."
+  },
+  {
+    "idx": 835,
+    "src": "I need you to be quiet. I'm gonna leave the birds with you.",
+    "tr": "Im lặng nhé. Mẹ sẽ để lũ chim ở đây."
+  },
+  {
+    "idx": 836,
+    "src": "I'm gonna cover you up, but do not make a sound and do not leave this boat.",
+    "tr": "Mẹ sẽ che các con lại, nhưng cấm gây ồn hay rời thuyền."
+  },
+  {
+    "idx": 837,
+    "src": "Understand? Do not leave this boat!",
+    "tr": "Rõ chưa? Ở yên đây!"
+  },
+  {
+    "idx": 838,
+    "src": "Shit.",
+    "tr": "Chết tiệt!"
+  },
+  {
+    "idx": 839,
+    "src": "Malorie.",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 840,
+    "src": "Malorie.",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 841,
+    "src": "Malorie.",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 842,
+    "src": "Something is wrong with Malorie.",
+    "tr": "Mẹ Malorie gặp chuyện không ổn rồi."
+  },
+  {
+    "idx": 843,
+    "src": "Malorie.",
+    "tr": ""
+  },
+  {
+    "idx": 844,
+    "src": "Ah! Ah!",
+    "tr": "À! À!"
+  },
+  {
+    "idx": 845,
+    "src": "Malorie?",
+    "tr": "Mẹ Malorie?"
+  },
+  {
+    "idx": 846,
+    "src": "Malorie?",
+    "tr": "Mẹ Malorie?"
+  },
+  {
+    "idx": 847,
+    "src": "- -Malorie?",
+    "tr": "Mẹ Malorie?"
+  },
+  {
+    "idx": 848,
+    "src": "I told you to stay on the boat.",
+    "tr": "Mẹ đã bảo ở yên trên thuyền mà."
+  },
+  {
+    "idx": 849,
+    "src": "You don't think.",
+    "tr": "Con không được nghĩ."
+  },
+  {
+    "idx": 850,
+    "src": "You do exactly what I say or you die, do you understand me?",
+    "tr": "Mà hãy làm đúng lời mẹ hoặc chết, hiểu chưa?"
+  },
+  {
+    "idx": 851,
+    "src": "If something happens to me, do not try and help me.",
+    "tr": "Nếu mẹ gặp chuyện, đừng cố giúp mẹ."
+  },
+  {
+    "idx": 852,
+    "src": "Forget about me and try to save yourself.",
+    "tr": "Hãy bỏ mặc mẹ và tự cứu mình."
+  },
+  {
+    "idx": 853,
+    "src": "Do you understand?",
+    "tr": "Con hiểu chưa?"
+  },
+  {
+    "idx": 854,
+    "src": "Say it! If something happens to me, what do you do?",
+    "tr": "Nói đi! Nếu mẹ gặp chuyện, con sẽ làm gì?"
+  },
+  {
+    "idx": 855,
+    "src": "You save yourself. Say it!",
+    "tr": "Con sẽ tự cứu mình. Nói đi!"
+  },
+  {
+    "idx": 856,
+    "src": "-I save myself. -You save yourself.",
+    "tr": "- Con tự cứu mình. - Đúng thế."
+  },
+  {
+    "idx": 857,
+    "src": "I can't trust you.",
+    "tr": "Mẹ không thể tin tưởng con."
+  },
+  {
+    "idx": 858,
+    "src": "The end of the world makes us do things.",
+    "tr": "Tận thế khiến con người ta làm nhiều điều."
+  },
+  {
+    "idx": 859,
+    "src": "- It's not the end of the world. - Really?",
+    "tr": "Đây không phải tận thế. Thật sao?"
+  },
+  {
+    "idx": 860,
+    "src": "It sure feels like it.",
+    "tr": "Cảm giác rất giống đấy."
+  },
+  {
+    "idx": 861,
+    "src": "At the end of my deployment in Iraq, we were stationed at this village...",
+    "tr": "Cuối đợt triển khai ở Iraq, chúng tôi đóng quân tại một ngôi làng."
+  },
+  {
+    "idx": 862,
+    "src": "ordered to patrol the streets, make sure everybody was safe.",
+    "tr": "Nhiệm vụ là tuần tra đường phố, đảm bảo an toàn cho người dân."
+  },
+  {
+    "idx": 863,
+    "src": "One morning, we saw...",
+    "tr": "Một hôm, bọn tôi thấy..."
+  },
+  {
+    "idx": 864,
+    "src": "this father walking with his four kids.",
+    "tr": "một ông bố đi cùng bốn đứa con."
+  },
+  {
+    "idx": 865,
+    "src": "So I pulled over to make sure everything was okay",
+    "tr": "Tôi đỗ xe lại để đảm bảo mọi thứ đều ổn,"
+  },
+  {
+    "idx": 866,
+    "src": "and to make sure he got wherever he was going safely.",
+    "tr": "đảm bảo ông ấy an toàn đến được nơi mình cần."
+  },
+  {
+    "idx": 867,
+    "src": "Come to find out, he was walking his kids to school.",
+    "tr": "Hóa ra ông ấy đưa con đến trường."
+  },
+  {
+    "idx": 868,
+    "src": "In the middle of all that shit,",
+    "tr": "Ngay trong tình cảnh đó,"
+  },
+  {
+    "idx": 869,
+    "src": "all that chaos, he was walking his kids to school.",
+    "tr": "giữa lúc hỗn loạn, ông ấy vẫn đưa con đi học."
+  },
+  {
+    "idx": 870,
+    "src": "So...",
+    "tr": "Thế là..."
+  },
+  {
+    "idx": 871,
+    "src": "So we just followed him.",
+    "tr": "Thế là bọn tôi đi theo."
+  },
+  {
+    "idx": 872,
+    "src": "Day after day.",
+    "tr": "Ngày qua ngày."
+  },
+  {
+    "idx": 873,
+    "src": "We escorted him.",
+    "tr": "Bọn tôi hộ tống ông ấy."
+  },
+  {
+    "idx": 874,
+    "src": "That just became our routine.",
+    "tr": "Việc đó trở nên đều đặn mỗi ngày."
+  },
+  {
+    "idx": 875,
+    "src": "And then, at the end of our time,",
+    "tr": "Rồi cuối đợt triển khai,"
+  },
+  {
+    "idx": 876,
+    "src": "he gave me this when it was time to come back home.",
+    "tr": "ông ấy tặng tôi cái này khi tôi sắp được về nhà."
+  },
+  {
+    "idx": 877,
+    "src": "Mm.",
+    "tr": "Ừm."
+  },
+  {
+    "idx": 878,
+    "src": "I like to think he's still walking his kids to school.",
+    "tr": "Tôi muốn nghĩ rằng ông ấy vẫn đang đưa con đi học."
+  },
+  {
+    "idx": 879,
+    "src": "Hello, can anybody hear me? Hello?",
+    "tr": "A lô, có ai nghe thấy không? Alô."
+  },
+  {
+    "idx": 880,
+    "src": "This is Malorie. Anybody, can you hear me? Hello?",
+    "tr": "Tôi là Malorie. Có ai nghe thấy tôi không? A lô."
+  },
+  {
+    "idx": 881,
+    "src": "Can anybody hear me? Hello? Hello? Can anybody hear me?",
+    "tr": "Có ai nghe thấy tôi không? A lô. Có ai nghe thấy không?"
+  },
+  {
+    "idx": 882,
+    "src": "Hello? Testing, hello?",
+    "tr": "A lô. Kiểm tra, a lô."
+  },
+  {
+    "idx": 883,
+    "src": "Hello, is anyone out there? Hello?",
+    "tr": "A lô, có ai ở đó không? A lô."
+  },
+  {
+    "idx": 884,
+    "src": "Can you hear me, please?",
+    "tr": "Bạn có thể nghe tôi nói được không?"
+  },
+  {
+    "idx": 885,
+    "src": "-Hello? Testing. - Are you a...",
+    "tr": "- A lô. Kiểm tra. - Ông có đang.."
+  },
+  {
+    "idx": 886,
+    "src": "Do you have a blindfold on?",
+    "tr": "Ông đeo bịt mắt không?"
+  },
+  {
+    "idx": 887,
+    "src": "You do. Is-- Is the blanket behind you still up?",
+    "tr": "Ông có thể... Cái chăn đằng sau ông vẫn treo chứ?"
+  },
+  {
+    "idx": 888,
+    "src": "Ah...",
+    "tr": "À..."
+  },
+  {
+    "idx": 889,
+    "src": "Okay, just come in really, really quickly.",
+    "tr": "Được rồi, vào nhanh nhé."
+  },
+  {
+    "idx": 890,
+    "src": "Thank you. Here's my blindfold. Thank you so much.",
+    "tr": "Cảm ơn. Bịt mắt của tôi đây. Cảm ơn rất nhiều."
+  },
+  {
+    "idx": 891,
+    "src": "It's okay. Just wait. Wait here. Malorie!",
+    "tr": "Ổn rồi. Chờ nhé. Hãy đợi ở đây. Malorie!"
+  },
+  {
+    "idx": 892,
+    "src": "-I gotta pee. -Olympia, what are you doing?",
+    "tr": "- Tôi phải đi tiểu. - Cô làm gì vậy?"
+  },
+  {
+    "idx": 893,
+    "src": "-Malorie! -What are you doing?",
+    "tr": "- Malorie! - Ông làm gì thế?"
+  },
+  {
+    "idx": 894,
+    "src": "-What are you thinking? Get down! - Okay, he's just scared.",
+    "tr": "- Ông nghĩ gì thế? Nằm xuống! - Ông ấy chỉ sợ thôi."
+  },
+  {
+    "idx": 895,
+    "src": "-He's just scared. -Tom. Check the bag.",
+    "tr": "- Ông ấy sợ thôi. - Tom, kiểm tra túi."
+  },
+  {
+    "idx": 896,
+    "src": "-Get over here, Olympia. Get over here. -",
+    "tr": "Lại đây, Olympia."
+  },
+  {
+    "idx": 897,
+    "src": "-Who are you? -Who is this guy?",
+    "tr": "- Ông là ai? - Gã này là ai?"
+  },
+  {
+    "idx": 898,
+    "src": "Tom, I've got him. Check the bag. Check the bag.",
+    "tr": "Tôi khống chế ông ta rồi. Kiểm tra túi đi."
+  },
+  {
+    "idx": 899,
+    "src": "-Who is this? -He's just scared.",
+    "tr": "- Ai đây? - Ông ấy chỉ sợ thôi."
+  },
+  {
+    "idx": 900,
+    "src": "-Who are you? -How did he get in here?",
+    "tr": "- Ông là ai? - Sao hắn vào được?"
+  },
+  {
+    "idx": 901,
+    "src": "-Shut up, Olympia. Who are you? -He was scared, okay? I just let him in.",
+    "tr": "- Im đi, Olympia. Ông là ai? - Ông ấy sợ, được chứ? Tôi cho ông ấy vào."
+  },
+  {
+    "idx": 902,
+    "src": "-You let a stranger in the house! -I'm sorry.",
+    "tr": "- Cô cho người lạ vào nhà! - Tôi xin lỗi."
+  },
+  {
+    "idx": 903,
+    "src": "-He was terrified! -Are you a simpleton?",
+    "tr": "- Ông ấy khiếp sợ! - Đầu cô có đất à?"
+  },
+  {
+    "idx": 904,
+    "src": "Oh, God. Okay. Please.",
+    "tr": "Chúa ơi. Được rồi. Làm ơn."
+  },
+  {
+    "idx": 905,
+    "src": "My name is Gary.",
+    "tr": "Tên tôi là Gary."
+  },
+  {
+    "idx": 906,
+    "src": "I live in the city.",
+    "tr": "Tôi sống ở thành phố."
+  },
+  {
+    "idx": 907,
+    "src": "When these things came, I got the first train out with some colleagues",
+    "tr": "Khi chuyện này xảy ra, tôi lên tàu hỏa cùng vài đồng nghiệp"
+  },
+  {
+    "idx": 908,
+    "src": "because we thought it would be safe.",
+    "tr": "vì nghĩ nó sẽ an toàn."
+  },
+  {
+    "idx": 909,
+    "src": "Please, please just let me stay here. They're after me.",
+    "tr": "Xin hãy cho tôi ở lại. Chúng đang tìm tôi."
+  },
+  {
+    "idx": 910,
+    "src": "Who's after you?",
+    "tr": "Ai đang tìm ông?"
+  },
+  {
+    "idx": 911,
+    "src": "-I don't believe it. He's lying. -Who's after you?",
+    "tr": "- Tôi chả tin. Hắn nói dối. - Ai tìm ông?"
+  },
+  {
+    "idx": 912,
+    "src": "It's obvious he's lying.",
+    "tr": "Rõ ràng là hắn xạo."
+  },
+  {
+    "idx": 913,
+    "src": "-I swear. -Why are you here?",
+    "tr": "- Tôi thề. - Sao ông lại ở đây?"
+  },
+  {
+    "idx": 914,
+    "src": "We went to my colleague Carl's house to lay low.",
+    "tr": "Chúng tôi đến trốn ở nhà Carl, đồng nghiệp của tôi."
+  },
+  {
+    "idx": 915,
+    "src": "Everything was fine until they broke in.",
+    "tr": "Mọi chuyện đều ổn đến khi chúng đột nhập vào nhà."
+  },
+  {
+    "idx": 916,
+    "src": "Creatures don't break into people's homes.",
+    "tr": "Sinh vật này không đột nhập vào nhà."
+  },
+  {
+    "idx": 917,
+    "src": "No, not the creatures, these psychos.",
+    "tr": "Không phải sinh vật, mà là bọn tâm thần."
+  },
+  {
+    "idx": 918,
+    "src": "These psychos from Northwood.",
+    "tr": "Bọn tâm thần ở Northwood."
+  },
+  {
+    "idx": 919,
+    "src": "Northwood? I don't... Where is that?",
+    "tr": "Northwood? Tôi không... Đó là đâu?"
+  },
+  {
+    "idx": 920,
+    "src": "It's a mental institution for the criminally insane.",
+    "tr": "Một bệnh viện tâm thần cho tội phạm điên loạn."
+  },
+  {
+    "idx": 921,
+    "src": "Well, it's nice to know they have hall passes now.",
+    "tr": "Thật tuyệt khi biết giờ chúng đã có vé thông hành."
+  },
+  {
+    "idx": 922,
+    "src": "And then what?",
+    "tr": "Rồi sao?"
+  },
+  {
+    "idx": 923,
+    "src": "They took us outside and they forced our eyes open",
+    "tr": "Chúng đưa bọn tôi ra ngoài và ép mở mắt"
+  },
+  {
+    "idx": 924,
+    "src": "so that we would have to look at the creatures.",
+    "tr": "để bọn tôi phải nhìn vào sinh vật ấy."
+  },
+  {
+    "idx": 925,
+    "src": "What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 926,
+    "src": "-Did you look? -No.",
+    "tr": "- Ông có nhìn không? - Không."
+  },
+  {
+    "idx": 927,
+    "src": "Somehow, my friend Carl managed to tackle one of these people to the ground",
+    "tr": "Bằng cách nào đó, anh bạn Carl của tôi đánh gục được một tên"
+  },
+  {
+    "idx": 928,
+    "src": "and the rest of us made a run for it.",
+    "tr": "và chúng tôi bỏ chạy."
+  },
+  {
+    "idx": 929,
+    "src": "I just kept on running and running and running till I got here.",
+    "tr": "Tôi cứ chạy mãi cho tới khi đến đây."
+  },
+  {
+    "idx": 930,
+    "src": "I've been knocking on all the doors and nobody answered.",
+    "tr": "Tôi đã gõ cửa mọi nhà và không có ai ra mở."
+  },
+  {
+    "idx": 931,
+    "src": "Until you did, so...",
+    "tr": "Cho đến khi cô mở, nên…"
+  },
+  {
+    "idx": 932,
+    "src": "Thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 933,
+    "src": "Birds.",
+    "tr": "Chim."
+  },
+  {
+    "idx": 934,
+    "src": "The scariest thing was, uh... when these people broke in, they...",
+    "tr": "Điều đáng sợ nhất là khi đám người này đột nhập…"
+  },
+  {
+    "idx": 935,
+    "src": "they weren't wearing blindfolds.",
+    "tr": "chúng không đeo khăn bịt mắt."
+  },
+  {
+    "idx": 936,
+    "src": "It's like they didn't need them.",
+    "tr": "Như thể chúng không cần nó."
+  },
+  {
+    "idx": 937,
+    "src": "But they'd been outside. You have to wear blindfolds.",
+    "tr": "Nếu sinh vật kia ở ngoài, thì phải đeo chứ."
+  },
+  {
+    "idx": 938,
+    "src": "Not these people.",
+    "tr": "Chúng thì không."
+  },
+  {
+    "idx": 939,
+    "src": "These crazy guys weren't affected like everyone else.",
+    "tr": "Bọn điên này không bị tác động như bao người khác."
+  },
+  {
+    "idx": 940,
+    "src": "They wanted to see.",
+    "tr": "Chúng muốn thấy nó."
+  },
+  {
+    "idx": 941,
+    "src": "They were happy.",
+    "tr": "Chúng vui vẻ."
+  },
+  {
+    "idx": 942,
+    "src": "They were so glad.",
+    "tr": "Chúng rất mừng rỡ."
+  },
+  {
+    "idx": 943,
+    "src": "And they said everyone needed to see.",
+    "tr": "Và chúng nói mọi người cần thấy nó."
+  },
+  {
+    "idx": 944,
+    "src": "Wait.",
+    "tr": "Khoan."
+  },
+  {
+    "idx": 945,
+    "src": "Get up and get out. It's not an orphanage.",
+    "tr": "Đứng dậy và biến. Đây không phải trại mồ côi."
+  },
+  {
+    "idx": 946,
+    "src": "New guy, you had a great visit. We really loved meeting you. Now fuck off.",
+    "tr": "Người mới, anh đã chuyến thăm thú vị, rất hân hạnh được gặp, giờ thì cút."
+  },
+  {
+    "idx": 947,
+    "src": "And anybody who doesn't agree, you go with him.",
+    "tr": "Ai không đồng tình thì phắn cùng hắn."
+  },
+  {
+    "idx": 948,
+    "src": "-Out now! -Douglas, that is murder.",
+    "tr": "- Ra mau! - Douglas, thế là giết người."
+  },
+  {
+    "idx": 949,
+    "src": "No. This is murder.",
+    "tr": "Không. Đây mới là giết người."
+  },
+  {
+    "idx": 950,
+    "src": "-Please. -Letting strangers into this house.",
+    "tr": "- Làm ơn. - Để người lạ vào nhà là giết người."
+  },
+  {
+    "idx": 951,
+    "src": "Every contact we have had with the outside has brought us death.",
+    "tr": "Mọi tiếp xúc với bên ngoài đều đã đem đến chết chóc cho ta."
+  },
+  {
+    "idx": 952,
+    "src": "Lydia, Greg, Charlie.",
+    "tr": "Nào là Lydia, Greg, Charlie."
+  },
+  {
+    "idx": 953,
+    "src": "If you wanna save people out there,",
+    "tr": "Nếu muốn cứu người ngoài kia,"
+  },
+  {
+    "idx": 954,
+    "src": "then you go right through that door and you go do it.",
+    "tr": "thì đi qua cánh cửa kia mà làm điều đó."
+  },
+  {
+    "idx": 955,
+    "src": "We're not bringing any more strangers in here.",
+    "tr": "Chúng ta sẽ không đưa thêm người lạ vào nhà."
+  },
+  {
+    "idx": 956,
+    "src": "Not while I'm alive.",
+    "tr": "Trong khi tôi còn sống."
+  },
+  {
+    "idx": 957,
+    "src": "I won't tell you again, get up and get--",
+    "tr": "Tôi sẽ không nhắc lại, đứng dậy và đi..."
+  },
+  {
+    "idx": 958,
+    "src": "Thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 959,
+    "src": "You'll sleep in the garage.",
+    "tr": "Ông ngủ trong nhà xe nhé."
+  },
+  {
+    "idx": 960,
+    "src": "The only reason I opened that door",
+    "tr": "Lý do duy nhất tôi mở cửa"
+  },
+  {
+    "idx": 961,
+    "src": "is 'cause I remember what it felt like to be outside of it.",
+    "tr": "là vì tôi nhớ cảm giác khi ở ngoài đó."
+  },
+  {
+    "idx": 962,
+    "src": "If you guys hadn't let me in, I...",
+    "tr": "Nếu các cô không cho tôi vào…"
+  },
+  {
+    "idx": 963,
+    "src": "I feel like such a burden.",
+    "tr": "Tôi thấy mình như gánh nặng vậy."
+  },
+  {
+    "idx": 964,
+    "src": "You are no more a burden than I am, okay?",
+    "tr": "Tôi là gánh nặng hơn cô. Được chứ?"
+  },
+  {
+    "idx": 965,
+    "src": "-That's not true. -It is. It is.",
+    "tr": "- Không đúng. - Đúng đấy."
+  },
+  {
+    "idx": 966,
+    "src": "You're not soft like me.",
+    "tr": "Cô không mềm yếu như tôi."
+  },
+  {
+    "idx": 967,
+    "src": "I'm so spoiled.",
+    "tr": "Tôi được nuông chiều lắm."
+  },
+  {
+    "idx": 968,
+    "src": "My parents have always done everything for me and then my husband,",
+    "tr": "Bố mẹ tôi luôn làm mọi thứ cho tôi, rồi đến chồng tôi,"
+  },
+  {
+    "idx": 969,
+    "src": "and I just... I got soft from all that love.",
+    "tr": "và tôi trở nên yếu đuối từ những tình yêu thương đó."
+  },
+  {
+    "idx": 970,
+    "src": "Well, I was raised by wolves, so consider yourself lucky.",
+    "tr": "Tôi được loài sói nuôi nấng, cô nên thấy mình may mắn."
+  },
+  {
+    "idx": 971,
+    "src": "If something happens to me, I want you to take care of my baby.",
+    "tr": "Nếu tôi có mệnh hệ gì, tôi muốn cô chăm sóc con tôi."
+  },
+  {
+    "idx": 972,
+    "src": "Okay?",
+    "tr": "Được chứ?"
+  },
+  {
+    "idx": 973,
+    "src": "-No. No. -Please.",
+    "tr": "- Không. - Xin cô đấy."
+  },
+  {
+    "idx": 974,
+    "src": "-It's your baby. -Malorie.",
+    "tr": "- Đó là con cô. - Malorie."
+  },
+  {
+    "idx": 975,
+    "src": "No.",
+    "tr": "Không."
+  },
+  {
+    "idx": 976,
+    "src": "-Promise me. -Nothing is gonna happen to you.",
+    "tr": "- Hứa... - Cô sẽ không sao cả."
+  },
+  {
+    "idx": 977,
+    "src": "It's your baby.",
+    "tr": "Đó là con cô."
+  },
+  {
+    "idx": 978,
+    "src": "-Promise me. -Nothing--",
+    "tr": "- Hứa đi. - Không..."
+  },
+  {
+    "idx": 979,
+    "src": "Please promise me.",
+    "tr": "Làm ơn hứa với tôi đi."
+  },
+  {
+    "idx": 980,
+    "src": "Yeah, okay. Yeah, of course.",
+    "tr": "Ừ, được rồi. Được."
+  },
+  {
+    "idx": 981,
+    "src": "What is this?",
+    "tr": "Cái gì đây?"
+  },
+  {
+    "idx": 982,
+    "src": "Well, if I was just gonna tell you,",
+    "tr": "Nếu định cho cô biết,"
+  },
+  {
+    "idx": 983,
+    "src": "I wouldn't have bothered putting it in this fancy-- this fancy bag.",
+    "tr": "tôi đã không mất công bỏ nó vào cái túi xinh xắn này."
+  },
+  {
+    "idx": 984,
+    "src": "I got it on the supply run.",
+    "tr": "Tôi có được khi đi tìm nhu yếu phẩm."
+  },
+  {
+    "idx": 985,
+    "src": "-It's so cute. -Mm-hmm.",
+    "tr": "Dễ thương quá."
+  },
+  {
+    "idx": 986,
+    "src": "-Thank you. -You're welcome.",
+    "tr": "- Cảm ơn. - Có gì đâu."
+  },
+  {
+    "idx": 987,
+    "src": "I know it's not the baby shower you've always dreamt of.",
+    "tr": "Tôi biết nó không phải quà mừng em bé cô luôn mơ ước."
+  },
+  {
+    "idx": 988,
+    "src": "No, it's-- It's perfect.",
+    "tr": "Không, thế này là mỹ mãn rồi."
+  },
+  {
+    "idx": 989,
+    "src": "And you can give it to your little one when she's old enough, okay?",
+    "tr": "Và cô có thể đưa nó cho con mình khi nó đủ lớn. Được chứ?"
+  },
+  {
+    "idx": 990,
+    "src": "Thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 991,
+    "src": "You guys, the river's speeding up. It's time for a meeting.",
+    "tr": "Các con, nước đang chảy nhanh hơn. Đến giờ họp rồi."
+  },
+  {
+    "idx": 992,
+    "src": "I need to talk to you about the rapids.",
+    "tr": "Mẹ cần nói về ghềnh."
+  },
+  {
+    "idx": 993,
+    "src": "The rapids are where the water gets very bumpy.",
+    "tr": "Ghềnh là nơi dòng nước chảy xiết."
+  },
+  {
+    "idx": 994,
+    "src": "It's very loud. It's very dangerous,",
+    "tr": "Nó rất ồn, nguy hiểm"
+  },
+  {
+    "idx": 995,
+    "src": "and it's gonna be the hardest thing we have ever done.",
+    "tr": "và đó là việc khó khăn nhất từ trước đến nay."
+  },
+  {
+    "idx": 996,
+    "src": "And when we reach them, one of you is gonna have a very important job.",
+    "tr": "Và khi đến đó, một trong hai con sẽ có một việc rất quan trọng."
+  },
+  {
+    "idx": 997,
+    "src": "One of you is gonna have to look.",
+    "tr": "Một đứa sẽ phải nhìn."
+  },
+  {
+    "idx": 998,
+    "src": "And the person who looks,",
+    "tr": "Và người nhìn"
+  },
+  {
+    "idx": 999,
+    "src": "they have to tell me which direction to steer into",
+    "tr": "phải cho mẹ biết hướng để rẽ"
+  },
+  {
+    "idx": 1000,
+    "src": "so that I go the right way.",
+    "tr": "vì thế mẹ có thể chèo đúng hướng."
+  },
+  {
+    "idx": 1001,
+    "src": "Because if I look, we won't make it.",
+    "tr": "Vì nếu mẹ nhìn, chúng ta sẽ không qua được."
+  },
+  {
+    "idx": 1002,
+    "src": "What if we see something?",
+    "tr": "Nếu bọn con thấy gì thì sao?"
+  },
+  {
+    "idx": 1003,
+    "src": "-I'll do it. -No, no, no, no.",
+    "tr": "- Để con. - Không."
+  },
+  {
+    "idx": 1004,
+    "src": "I'm-- I'm the one who will say who looks, okay? I say it.",
+    "tr": "Mẹ sẽ là người quyết định. Được chứ? Mẹ quyết định."
+  },
+  {
+    "idx": 1005,
+    "src": "I'll say who goes. I'll say who looks.",
+    "tr": "Mẹ sẽ chọn. Mẹ sẽ chọn người nhìn."
+  },
+  {
+    "idx": 1006,
+    "src": "I say who looks.",
+    "tr": "Mẹ sẽ quyết định."
+  },
+  {
+    "idx": 1007,
+    "src": "To live without you",
+    "tr": "Sống mà không có em"
+  },
+  {
+    "idx": 1008,
+    "src": "Would only be heartbreak for me",
+    "tr": "Sẽ chỉ làm tôi đau lòng"
+  },
+  {
+    "idx": 1009,
+    "src": "I say a little prayer for you",
+    "tr": "Em nói lời cầu nguyện cho anh"
+  },
+  {
+    "idx": 1010,
+    "src": "Testing. Testing. Hello? Hello? Is anyone out there?",
+    "tr": "Kiểm tra. A lô. Có ai ở đó không?"
+  },
+  {
+    "idx": 1011,
+    "src": "Hello? Testing, one, two, three. Hello?",
+    "tr": "A lô. Kiểm tra, một, hai, ba. A lô."
+  },
+  {
+    "idx": 1012,
+    "src": "Testing.",
+    "tr": "Kiểm tra."
+  },
+  {
+    "idx": 1013,
+    "src": "Forever and ever You'll stay in my heart",
+    "tr": "Mãi mãi và mãi mãi Anh luôn nằm trong tim em"
+  },
+  {
+    "idx": 1014,
+    "src": "-I love this song. -Me too.",
+    "tr": "- Tôi thích bài này. - Tôi cũng vậy."
+  },
+  {
+    "idx": 1015,
+    "src": "-Me too. -Me too.",
+    "tr": "- Tôi cũng vậy. - Tôi nữa."
+  },
+  {
+    "idx": 1016,
+    "src": "-I've never actually heard it before. -Hmm.",
+    "tr": "Tôi chưa từng nghe bài này."
+  },
+  {
+    "idx": 1017,
+    "src": "Together forever That's how must be",
+    "tr": "Luôn kề bên, không lìa xa Sẽ luôn vậy nhé"
+  },
+  {
+    "idx": 1018,
+    "src": "To live without you Would only be heartbreak for me...",
+    "tr": "Cuộc sống vắng anh Sẽ chỉ làm con tim em tan nát"
+  },
+  {
+    "idx": 1019,
+    "src": "-It could be a false alarm, right? - All right.",
+    "tr": "- Có thể là báo động giả, nhỉ? - Được rồi."
+  },
+  {
+    "idx": 1020,
+    "src": "We're going upstairs to the bedroom.",
+    "tr": "Lên phòng ngủ trên gác nào."
+  },
+  {
+    "idx": 1021,
+    "src": "We need towels, sponges, um... scissors, and lots of water.",
+    "tr": "Ta cần khăn tắm, miếng bọt biển, kéo và nhiều nước."
+  },
+  {
+    "idx": 1022,
+    "src": "Buckets of water. It's okay. It's okay.",
+    "tr": "Nhiều xô nước. Không sao đâu."
+  },
+  {
+    "idx": 1023,
+    "src": "-It's okay. -",
+    "tr": "Ổn thôi mà."
+  },
+  {
+    "idx": 1024,
+    "src": "- It's okay. -",
+    "tr": "Ổn thôi mà."
+  },
+  {
+    "idx": 1025,
+    "src": "Take it easy. I've got you.",
+    "tr": "Cứ bình tĩnh. Có tôi đây rồi."
+  },
+  {
+    "idx": 1026,
+    "src": "- - It's okay. It's okay.",
+    "tr": "Không sao đâu."
+  },
+  {
+    "idx": 1027,
+    "src": "Ah, the scissors are in the, um, drawer by the side of your left hand. Yeah.",
+    "tr": "Kéo nằm ở ngăn bên trái ông. Phải rồi."
+  },
+  {
+    "idx": 1028,
+    "src": "-Okay, so the baby's coming. -No, not happening.",
+    "tr": "- Được rồi, vậy là em bé sắp ra. - Không, không đâu."
+  },
+  {
+    "idx": 1029,
+    "src": "-Not happening. -It's definitely coming.",
+    "tr": "- Không phải đâu. - Chắc chắn là phải."
+  },
+  {
+    "idx": 1030,
+    "src": "-Come with me. Come with me. -This is not happening.",
+    "tr": "- Đi với tôi. - Chuyện này không thể xảy ra."
+  },
+  {
+    "idx": 1031,
+    "src": "-It's happening. Let's go. Come on. Hey. -",
+    "tr": "Nó đang diễn ra. Đi thôi. Này."
+  },
+  {
+    "idx": 1032,
+    "src": "-I have to do the water. -We'll do the water.",
+    "tr": "- Tôi phải lấy nước. - Chúng tôi lấy cho."
+  },
+  {
+    "idx": 1033,
+    "src": "Okay, here we go.",
+    "tr": "Được rồi, bắt đầu nào."
+  },
+  {
+    "idx": 1034,
+    "src": "-You two are doing great. -Oh, shut up.",
+    "tr": "- Hai cô làm tốt lắm. - Im đi."
+  },
+  {
+    "idx": 1035,
+    "src": "One more time.",
+    "tr": "Một lần nữa."
+  },
+  {
+    "idx": 1036,
+    "src": "Come on. Come on.",
+    "tr": "Cố lên."
+  },
+  {
+    "idx": 1037,
+    "src": "It's okay. It's okay.",
+    "tr": "Không sao đâu."
+  },
+  {
+    "idx": 1038,
+    "src": "It's a boy.",
+    "tr": "Là bé trai."
+  },
+  {
+    "idx": 1039,
+    "src": "Oh.",
+    "tr": "Ồ."
+  },
+  {
+    "idx": 1040,
+    "src": "No.",
+    "tr": "KHÔNG."
+  },
+  {
+    "idx": 1041,
+    "src": "And your auntie thought you'd be a girl.",
+    "tr": "Thế mà dì con nghĩ con là con gái."
+  },
+  {
+    "idx": 1042,
+    "src": "Hey, new guy. New guy, let me in.",
+    "tr": "Này, người mới. Cho tôi vào."
+  },
+  {
+    "idx": 1043,
+    "src": "Just come and unlock the door. Come on.",
+    "tr": "Lại đây mở cửa đi. Nhanh nào."
+  },
+  {
+    "idx": 1044,
+    "src": "Let me out. What are you doing?",
+    "tr": "Cho tôi ra. Anh làm gì vậy?"
+  },
+  {
+    "idx": 1045,
+    "src": "What?",
+    "tr": "Sao hả?"
+  },
+  {
+    "idx": 1046,
+    "src": "What are you doing?",
+    "tr": "Anh làm gì vậy?"
+  },
+  {
+    "idx": 1047,
+    "src": "Gary?",
+    "tr": "Gary?"
+  },
+  {
+    "idx": 1048,
+    "src": "Gary!",
+    "tr": "Gary!"
+  },
+  {
+    "idx": 1049,
+    "src": "Hey.",
+    "tr": "Này."
+  },
+  {
+    "idx": 1050,
+    "src": "Tom! He put the birds in the freezer.",
+    "tr": "Tom! Hắn cho lũ chim vào tủ lạnh."
+  },
+  {
+    "idx": 1051,
+    "src": "Tom, I told you he's fucking crazy.",
+    "tr": "Tom, tôi đã bảo là hắn bị điên rồi."
+  },
+  {
+    "idx": 1052,
+    "src": "Ga--",
+    "tr": "Ga..."
+  },
+  {
+    "idx": 1053,
+    "src": "Tom. Get the shotgun.",
+    "tr": "Tom. Lấy súng đi."
+  },
+  {
+    "idx": 1054,
+    "src": "He's crazy.",
+    "tr": "Hắn điên rồi."
+  },
+  {
+    "idx": 1055,
+    "src": "What the fuck are you doing? We let you into this house. We let--",
+    "tr": "Mày làm gì thế hả? Bọn tao đã cho mày vào nhà. Bọn ta đã cho..."
+  },
+  {
+    "idx": 1056,
+    "src": "No! No! Fuck.",
+    "tr": "Không! Khốn kiếp."
+  },
+  {
+    "idx": 1057,
+    "src": "Fucking asshole. I knew you were a fucking lunatic.",
+    "tr": "Đồ chó đẻ. Tao biết mày là thằng mất trí mà."
+  },
+  {
+    "idx": 1058,
+    "src": "You fucking piece of shit. We saved you.",
+    "tr": "Đồ khốn. Bọn tao đã cứu mày."
+  },
+  {
+    "idx": 1059,
+    "src": "Fuck!",
+    "tr": "Chết tiệt!"
+  },
+  {
+    "idx": 1060,
+    "src": "- Almost there. -That's right. That's right.",
+    "tr": "Đúng rồi."
+  },
+  {
+    "idx": 1061,
+    "src": "Yes! Yes!",
+    "tr": "Phải đó!"
+  },
+  {
+    "idx": 1062,
+    "src": "Yes.",
+    "tr": "Đúng."
+  },
+  {
+    "idx": 1063,
+    "src": "Oh.",
+    "tr": "Ồ."
+  },
+  {
+    "idx": 1064,
+    "src": "You did it, Mama. You did it.",
+    "tr": "Cô làm được rồi, bà mẹ. Em bé ra rồi."
+  },
+  {
+    "idx": 1065,
+    "src": "Oh.",
+    "tr": "Ồ."
+  },
+  {
+    "idx": 1066,
+    "src": "Hello.",
+    "tr": "Xin chào."
+  },
+  {
+    "idx": 1067,
+    "src": "You look so beautiful.",
+    "tr": "Các cô đẹp quá."
+  },
+  {
+    "idx": 1068,
+    "src": "What's going on down there?",
+    "tr": "Chuyện gì dưới đó thế?"
+  },
+  {
+    "idx": 1069,
+    "src": "Can I see?",
+    "tr": "Tôi ngắm nó nhé?"
+  },
+  {
+    "idx": 1070,
+    "src": "So beautiful.",
+    "tr": "Xinh quá."
+  },
+  {
+    "idx": 1071,
+    "src": "Thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 1072,
+    "src": "Can I see yours?",
+    "tr": "Cho tôi ngắm con cô nhé?"
+  },
+  {
+    "idx": 1073,
+    "src": "Wow.",
+    "tr": "Ôi chao."
+  },
+  {
+    "idx": 1074,
+    "src": "Hum.",
+    "tr": "Ừm."
+  },
+  {
+    "idx": 1075,
+    "src": "Thank you.",
+    "tr": "Cảm ơn."
+  },
+  {
+    "idx": 1076,
+    "src": "Look at this.",
+    "tr": "Nhìn này."
+  },
+  {
+    "idx": 1077,
+    "src": "Look at this.",
+    "tr": "Nhìn này."
+  },
+  {
+    "idx": 1078,
+    "src": "- Olympia, cover your eyes. -Isn't it beautiful?",
+    "tr": "- Chúa ơi. Olympia, che mắt lại. - Đẹp nhỉ?"
+  },
+  {
+    "idx": 1079,
+    "src": "No. Why are you doing this? Gary, please don't do this.",
+    "tr": "Không. Sao ông lại làm thế? Gary, xin đừng làm vậy."
+  },
+  {
+    "idx": 1080,
+    "src": "-Look. -Gary, please don't do this.",
+    "tr": "- Nhìn đi. - Gary, đừng mở ra."
+  },
+  {
+    "idx": 1081,
+    "src": "-Show the baby. - No, no, no, Olympia.",
+    "tr": "- Cho em bé thấy đi. - Không, Olympia."
+  },
+  {
+    "idx": 1082,
+    "src": "Olympia, cover the baby's eyes.",
+    "tr": "Olympia, che mắt em bé đi."
+  },
+  {
+    "idx": 1083,
+    "src": "Olympia.",
+    "tr": "Olympia."
+  },
+  {
+    "idx": 1084,
+    "src": "See?",
+    "tr": "Hãy nhìn đi!"
+  },
+  {
+    "idx": 1085,
+    "src": "-Show your baby. - Olympia, let me see your baby.",
+    "tr": "- Cho em bé thấy đi. - Olympia, cho tôi xem con cô."
+  },
+  {
+    "idx": 1086,
+    "src": "-You're not so bad. -Olympia, let me see your baby.",
+    "tr": "- Chúng không tệ lắm. - Cho tôi xem con cô."
+  },
+  {
+    "idx": 1087,
+    "src": "Keep the baby's eyes covered. Let me see your baby, just for one minute.",
+    "tr": "Che mắt em bé lại. Cho tôi xem đứa bé, một phút thôi."
+  },
+  {
+    "idx": 1088,
+    "src": "Olympia, let me hold your baby just for one minute!",
+    "tr": "Olympia, cho tôi bế đứa bé một phút!"
+  },
+  {
+    "idx": 1089,
+    "src": "Just one minute.",
+    "tr": "Một phút thôi."
+  },
+  {
+    "idx": 1090,
+    "src": "Let me hold her for one minute, okay?",
+    "tr": "Cho tôi bé nó một phút thôi nhé?"
+  },
+  {
+    "idx": 1091,
+    "src": "-One minute. - See.",
+    "tr": "- Một phút thôi. - Nhìn đi."
+  },
+  {
+    "idx": 1092,
+    "src": "- Okay? - See.",
+    "tr": "- Được chứ? - Nhìn đi."
+  },
+  {
+    "idx": 1093,
+    "src": "See!",
+    "tr": "Nhìn đi!"
+  },
+  {
+    "idx": 1094,
+    "src": "No. Oh, no. Oh, please, no. Oh!",
+    "tr": "Không. Ôi không. Xin đừng."
+  },
+  {
+    "idx": 1095,
+    "src": "-See it. See it. -No, no, no. No, no, no.",
+    "tr": "- Nhìn nó đi. - Không."
+  },
+  {
+    "idx": 1096,
+    "src": "Hey, Malorie.",
+    "tr": "Này, Malorie."
+  },
+  {
+    "idx": 1097,
+    "src": "Give me the children.",
+    "tr": "Đưa bọn trẻ cho tôi."
+  },
+  {
+    "idx": 1098,
+    "src": "Give me the kids.",
+    "tr": "Đưa mấy đứa bé cho tôi."
+  },
+  {
+    "idx": 1099,
+    "src": "Give me the children or I'll take them!",
+    "tr": "Đưa đây không tôi đoạt lấy chúng!"
+  },
+  {
+    "idx": 1100,
+    "src": "Hey, asshole.",
+    "tr": "Này, thằng chó."
+  },
+  {
+    "idx": 1101,
+    "src": "Hey.",
+    "tr": "Này."
+  },
+  {
+    "idx": 1102,
+    "src": "What are you doing here?",
+    "tr": "Ông làm gì ở đây?"
+  },
+  {
+    "idx": 1103,
+    "src": "Have you come to see?",
+    "tr": "Ông lên để nhìn nó à?"
+  },
+  {
+    "idx": 1104,
+    "src": "Open your eyes.",
+    "tr": "Mở mắt ra đi."
+  },
+  {
+    "idx": 1105,
+    "src": "Don't be frightened.",
+    "tr": "Đừng sợ."
+  },
+  {
+    "idx": 1106,
+    "src": "Look at me. Look at me.",
+    "tr": "Nhìn tôi này."
+  },
+  {
+    "idx": 1107,
+    "src": "Look at me. Look at me!",
+    "tr": "Nhìn tôi đây này!"
+  },
+  {
+    "idx": 1108,
+    "src": "Ow.",
+    "tr": "Ôi."
+  },
+  {
+    "idx": 1109,
+    "src": "I'm sorry.",
+    "tr": "Tôi xin lỗi."
+  },
+  {
+    "idx": 1110,
+    "src": "I'm sorry that you didn't get to see.",
+    "tr": "Xin lỗi vì ông không được thấy."
+  },
+  {
+    "idx": 1111,
+    "src": "It is beautiful.",
+    "tr": "Nó đẹp lắm."
+  },
+  {
+    "idx": 1112,
+    "src": "So beautiful.",
+    "tr": "Rất đẹp."
+  },
+  {
+    "idx": 1113,
+    "src": "I'm sorry.",
+    "tr": "Tôi xin lỗi."
+  },
+  {
+    "idx": 1114,
+    "src": "It shall cleanse the world.",
+    "tr": "Nó sẽ thanh tẩy thế giới."
+  },
+  {
+    "idx": 1115,
+    "src": "Please don't. Please don't hurt us. Please stay away from us.",
+    "tr": "Xin đừng. Đừng hại chúng tôi. Làm ơn tránh xa chúng tôi ra. Làm ơn."
+  },
+  {
+    "idx": 1116,
+    "src": "Please. Please. Please. Please.",
+    "tr": "Xin đừng. Đừng hại chúng tôi. Làm ơn tránh xa chúng tôi ra. Làm ơn."
+  },
+  {
+    "idx": 1117,
+    "src": "Please don't do this. Don't do this. Please don't do this.",
+    "tr": "Xin đừng làm vậy."
+  },
+  {
+    "idx": 1118,
+    "src": "It's okay. It's okay. It's okay.",
+    "tr": "Không sao đâu."
+  },
+  {
+    "idx": 1119,
+    "src": "Listen to the clicks.",
+    "tr": "Hãy nghe tiếng gõ."
+  },
+  {
+    "idx": 1120,
+    "src": "Listen to the sounds, if they're softer or louder.",
+    "tr": "Lắng nghe âm thanh, xem chúng nhỏ hơn hoặc lớn hơn."
+  },
+  {
+    "idx": 1121,
+    "src": "Listen to this.",
+    "tr": "Nghe tiếng động nào."
+  },
+  {
+    "idx": 1122,
+    "src": "Listen.",
+    "tr": "Hãy lắng nghe."
+  },
+  {
+    "idx": 1123,
+    "src": "If they're louder, you're in an open space. Do you hear that?",
+    "tr": "Khi tiếng lớn hơn, tức ta ở nơi trống trải. Nghe thấy chứ?"
+  },
+  {
+    "idx": 1124,
+    "src": "But if they're softer, something is very close.",
+    "tr": "Nhưng nếu nhỏ hơn, tức là có gì đó ở rất gần."
+  },
+  {
+    "idx": 1125,
+    "src": "Please. Anyone. Hello? Hello?",
+    "tr": "Làm ơn. Có ai không? A lô."
+  },
+  {
+    "idx": 1126,
+    "src": "Hello, hel--",
+    "tr": "A lô, a..."
+  },
+  {
+    "idx": 1127,
+    "src": "Hello?",
+    "tr": "A lô."
+  },
+  {
+    "idx": 1128,
+    "src": "Check it out. Yeah.",
+    "tr": "Hãy kiểm tra nó. Vâng."
+  },
+  {
+    "idx": 1129,
+    "src": "There is nothing here.",
+    "tr": "Ở đây chẳng có gì cả."
+  },
+  {
+    "idx": 1130,
+    "src": "- Let's go to another spot. - Fucking time.",
+    "tr": "- Chúng ta đi chỗ khác đi. - Thời gian chết tiệt."
+  },
+  {
+    "idx": 1131,
+    "src": "-Hey. -Hey.",
+    "tr": "Chào em. Chào anh."
+  },
+  {
+    "idx": 1132,
+    "src": "What's wrong?",
+    "tr": "Sao thế?"
+  },
+  {
+    "idx": 1133,
+    "src": "I heard some of them again.",
+    "tr": "Em lại nghe thấy chúng."
+  },
+  {
+    "idx": 1134,
+    "src": "What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 1135,
+    "src": "A few of 'em...",
+    "tr": "Vài người bọn chúng..."
+  },
+  {
+    "idx": 1136,
+    "src": "driving around.",
+    "tr": "lái xe loanh quanh."
+  },
+  {
+    "idx": 1137,
+    "src": "Driving around like they're not blindfolded.",
+    "tr": "Như thể chúng không bịt mắt."
+  },
+  {
+    "idx": 1138,
+    "src": "Okay.",
+    "tr": "Được."
+  },
+  {
+    "idx": 1139,
+    "src": "No more runs alone.",
+    "tr": "Không đi một mình nữa."
+  },
+  {
+    "idx": 1140,
+    "src": "Okay.",
+    "tr": "Ừ."
+  },
+  {
+    "idx": 1141,
+    "src": "- -What's this?",
+    "tr": "Cái gì đây?"
+  },
+  {
+    "idx": 1142,
+    "src": "I was thinking like a warning system for the kids.",
+    "tr": "Em nghĩ nó sẽ là thiết bị báo động cho bọn trẻ."
+  },
+  {
+    "idx": 1143,
+    "src": "-If they're in trouble, ring the bell. -Right. That's nice.",
+    "tr": "Nếu gặp chuyện thì rung chuông. Phải. Hay đấy."
+  },
+  {
+    "idx": 1144,
+    "src": "How about this?",
+    "tr": "Cái này thì sao?"
+  },
+  {
+    "idx": 1145,
+    "src": "Oh, it's...",
+    "tr": "Nó..."
+  },
+  {
+    "idx": 1146,
+    "src": "It's purely survival.",
+    "tr": "Nó chỉ là vật sót lại."
+  },
+  {
+    "idx": 1147,
+    "src": "-Purely survival? -Yeah.",
+    "tr": "- Chỉ là vật sót lại? - Ừ."
+  },
+  {
+    "idx": 1148,
+    "src": "- - Hello?",
+    "tr": "A lô."
+  },
+  {
+    "idx": 1149,
+    "src": "Hello?",
+    "tr": "A lô."
+  },
+  {
+    "idx": 1150,
+    "src": "Is anyone there? Hello?",
+    "tr": "Có ai ở đó không? A lô."
+  },
+  {
+    "idx": 1151,
+    "src": "Testing. Testing.",
+    "tr": "Kiểm tra."
+  },
+  {
+    "idx": 1152,
+    "src": "If there is anyone there, please respond.",
+    "tr": "Nếu có ai ở đó, xin hãy trả lời."
+  },
+  {
+    "idx": 1153,
+    "src": "-Hello? - Hello.",
+    "tr": "- A lô. - Xin chào."
+  },
+  {
+    "idx": 1154,
+    "src": "Who is this?",
+    "tr": "Ai thế?"
+  },
+  {
+    "idx": 1155,
+    "src": "My name is Rick.",
+    "tr": "- Tôi là Rick. - Đừng."
+  },
+  {
+    "idx": 1156,
+    "src": "Who is this?",
+    "tr": "Anh là ai?"
+  },
+  {
+    "idx": 1157,
+    "src": "Rick, this is Tom.",
+    "tr": "Rick, tôi là Tom."
+  },
+  {
+    "idx": 1158,
+    "src": "We have a place.",
+    "tr": "Chúng tôi có một nơi ở."
+  },
+  {
+    "idx": 1159,
+    "src": "A compound with enough supplies--",
+    "tr": "Một khu nhà khép kín với đầy đủ nhu yếu phẩm..."
+  },
+  {
+    "idx": 1160,
+    "src": "We have a community.",
+    "tr": "Ở đây có cộng đồng."
+  },
+  {
+    "idx": 1161,
+    "src": "It's safe here.",
+    "tr": "Nơi này an toàn."
+  },
+  {
+    "idx": 1162,
+    "src": "We're down by the river's end.",
+    "tr": "Chúng tôi ở cuối con sông."
+  },
+  {
+    "idx": 1163,
+    "src": "-Where are you? - Don't answer that.",
+    "tr": "- Anh đang ở đâu? - Đừng trả lời."
+  },
+  {
+    "idx": 1164,
+    "src": "Near Pike's Quarry.",
+    "tr": "Gần Pike's Quarry."
+  },
+  {
+    "idx": 1165,
+    "src": "Jesus. You're a ways away. How many of you are there?",
+    "tr": "Trời. Anh ở xa quá. Anh có bao nhiêu người ở đó?"
+  },
+  {
+    "idx": 1166,
+    "src": "-Four of us. -Hmm-mm.",
+    "tr": "Bốn."
+  },
+  {
+    "idx": 1167,
+    "src": "Are any of them children?",
+    "tr": "Có trẻ con không?"
+  },
+  {
+    "idx": 1168,
+    "src": "-Don't, do not say anything. -It's okay. It's okay.",
+    "tr": "- Đừng, đừng nói gì cả. - Không sao đâu."
+  },
+  {
+    "idx": 1169,
+    "src": "No. Why?",
+    "tr": "Không. Vì sao thế?"
+  },
+  {
+    "idx": 1170,
+    "src": "Because the fastest way to get here is by the river,",
+    "tr": "Vì đường sông là cách nhanh nhất để đến đây,"
+  },
+  {
+    "idx": 1171,
+    "src": "and I don't think you could make it with kids.",
+    "tr": "và tôi nghĩ anh sẽ không đến được nếu đi cùng trẻ con."
+  },
+  {
+    "idx": 1172,
+    "src": "Wait, the river?",
+    "tr": "Chờ đã, con sông?"
+  },
+  {
+    "idx": 1173,
+    "src": "Float downstream as far as you can.",
+    "tr": "Xuôi theo dòng nước xa nhất có thể."
+  },
+  {
+    "idx": 1174,
+    "src": "Stay on the water until you hit the rapids.",
+    "tr": "Hãy ở trên sông đến khi gặp con ghềnh."
+  },
+  {
+    "idx": 1175,
+    "src": "The water is fast there. It's dangerous.",
+    "tr": "Nước ở đó rất xiết. Nguy hiểm lắm."
+  },
+  {
+    "idx": 1176,
+    "src": "We've lost some people.",
+    "tr": "Chúng tôi đã mất vài người."
+  },
+  {
+    "idx": 1177,
+    "src": "You need to see clearly.",
+    "tr": "Anh cần thấy rõ."
+  },
+  {
+    "idx": 1178,
+    "src": "-What does that mean? -What do you mean, see clearly?",
+    "tr": "- Nghĩa là sao? - Thấy rõ là sao?"
+  },
+  {
+    "idx": 1179,
+    "src": "You will have to look.",
+    "tr": "Anh sẽ phải nhìn."
+  },
+  {
+    "idx": 1180,
+    "src": "-I'm telling you. -Rick, we'll have blindfolds on.",
+    "tr": "Rick, chúng tôi phải bịt mắt. Chúng tôi không nhìn được."
+  },
+  {
+    "idx": 1181,
+    "src": "We can't look.",
+    "tr": "Rick, chúng tôi phải bịt mắt. Chúng tôi không nhìn được."
+  },
+  {
+    "idx": 1182,
+    "src": "I'm glad you said that.",
+    "tr": "Mừng là anh nói thế."
+  },
+  {
+    "idx": 1183,
+    "src": "Someone will have to take a--",
+    "tr": "Sẽ có người phải..."
+  },
+  {
+    "idx": 1184,
+    "src": "Prepare for two days' journey at the pace of the river's current.",
+    "tr": "Với tốc độ dòng chảy, hãy chuẩn bị cho chuyến đi hai ngày."
+  },
+  {
+    "idx": 1185,
+    "src": "Bring supplies for longer.",
+    "tr": "Đem đồ dự trữ nếu lâu hơn."
+  },
+  {
+    "idx": 1186,
+    "src": "How do I find you after the rapids, Rick?",
+    "tr": "Làm sao tìm được anh sau khi qua chỗ ghềnh?"
+  },
+  {
+    "idx": 1187,
+    "src": "You'll hear the birds.",
+    "tr": "Sẽ có tiếng chim."
+  },
+  {
+    "idx": 1188,
+    "src": "We've got a lot of them. Just follow the sound to us.",
+    "tr": "Chúng tôi có nhiều chim. Đi theo tiếng chim để đến đây."
+  },
+  {
+    "idx": 1189,
+    "src": "Down a small embankment, you'll find a wall with a gate.",
+    "tr": "Đi dọc theo con đê nhỏ, anh sẽ thấy một bức tường có cửa."
+  },
+  {
+    "idx": 1190,
+    "src": "That's our--",
+    "tr": "Đó là..."
+  },
+  {
+    "idx": 1191,
+    "src": "-That's their what? -That's our what?",
+    "tr": "- Đó là gì? - Đó là gì?"
+  },
+  {
+    "idx": 1192,
+    "src": "Rick?",
+    "tr": "Rick?"
+  },
+  {
+    "idx": 1193,
+    "src": "Rick?",
+    "tr": "Rick?"
+  },
+  {
+    "idx": 1194,
+    "src": "It could be real.",
+    "tr": "Có thể là thật."
+  },
+  {
+    "idx": 1195,
+    "src": "-No. -Could be the truth.",
+    "tr": "- Không. - Có thể thật."
+  },
+  {
+    "idx": 1196,
+    "src": "-Could be is not good enough. -What if Rick could help us?",
+    "tr": "- Chưa đáng tin. - Nếu Rick giúp được thì sao?"
+  },
+  {
+    "idx": 1197,
+    "src": "And what if Rick is one of them?",
+    "tr": "Thế nếu Rick là một trong số chúng?"
+  },
+  {
+    "idx": 1198,
+    "src": "Huh?",
+    "tr": "Hả?"
+  },
+  {
+    "idx": 1199,
+    "src": "Wait, he knew about the birds.",
+    "tr": "Khoan, anh ta biết về chim."
+  },
+  {
+    "idx": 1200,
+    "src": "Oh, my God. Gary knew about the birds and he put them in the freezer.",
+    "tr": "Trời ạ. Gary cũng biết về chim và cho chúng vào tủ lạnh."
+  },
+  {
+    "idx": 1201,
+    "src": "I cannot believe you're actually thinking about this.",
+    "tr": "Thật khó tin là anh cân nhắc chuyện này."
+  },
+  {
+    "idx": 1202,
+    "src": "Every house has run out of food. We have to move.",
+    "tr": "Nhà nào cũng hết đồ ăn rồi. Ta phải đi."
+  },
+  {
+    "idx": 1203,
+    "src": "You really don't think I know that? You don't think I know that?",
+    "tr": "Anh tưởng em không biết ư? Anh tưởng thế ư?"
+  },
+  {
+    "idx": 1204,
+    "src": "When I was little, we had a boat just like this.",
+    "tr": "Hồi nhỏ, bố có một con thuyền y như thế."
+  },
+  {
+    "idx": 1205,
+    "src": "And every single summer, we would take it to the lake.",
+    "tr": "Mỗi mùa hè, bọn bố đem nó ra hồ."
+  },
+  {
+    "idx": 1206,
+    "src": "Every summer.",
+    "tr": "Hè nào cũng vậy."
+  },
+  {
+    "idx": 1207,
+    "src": "You guys would have loved it up there. They had trees. They had flowers.",
+    "tr": "Các con sẽ thích nơi đó lắm. Ở đó có cây cối, hoa."
+  },
+  {
+    "idx": 1208,
+    "src": "The water was warm, the clouds were in the sky.",
+    "tr": "Dòng nước ấm, nhiều mây trên trời."
+  },
+  {
+    "idx": 1209,
+    "src": "We'd all play in the water. All the kids, all the children.",
+    "tr": "Chúng ta có thể chơi dưới nước. Mọi trẻ con, mọi bạn nhỏ."
+  },
+  {
+    "idx": 1210,
+    "src": "We would all just run up and down the shore.",
+    "tr": "Chúng ta có thể chạy nhảy ở bờ hồ."
+  },
+  {
+    "idx": 1211,
+    "src": "There were other children in the world?",
+    "tr": "Trên thế giới có bạn nhỏ khác ư?"
+  },
+  {
+    "idx": 1212,
+    "src": "Yeah, just like you. Just like you.",
+    "tr": "Ừ, như con. Như con vậy."
+  },
+  {
+    "idx": 1213,
+    "src": "- -Like you.",
+    "tr": "Như con."
+  },
+  {
+    "idx": 1214,
+    "src": "One day, we saw this really, really big oak tree.",
+    "tr": "Có một hôm, bọn bố thấy một cây sồi rất to."
+  },
+  {
+    "idx": 1215,
+    "src": "It was bigger than this house.",
+    "tr": "Nó to hơn căn nhà này."
+  },
+  {
+    "idx": 1216,
+    "src": "It was so big and old, I couldn't see the top of it.",
+    "tr": "Nó to và già cỗi đến nỗi không thể thấy ngọn."
+  },
+  {
+    "idx": 1217,
+    "src": "-Guess what we did? -Climbed it.",
+    "tr": "- Bọn bố đã làm gì? - Trèo lên."
+  },
+  {
+    "idx": 1218,
+    "src": "We climbed it. Yes, we climbed it.",
+    "tr": "Đúng. Bọn bố đã trèo lên."
+  },
+  {
+    "idx": 1219,
+    "src": "We climbed it and climbed it until we got to the top.",
+    "tr": "Bọn bố leo lên tới ngọn."
+  },
+  {
+    "idx": 1220,
+    "src": "Guess what we saw when we got to the top?",
+    "tr": "Bọn bố đã thấy gì khi ở trên đó?"
+  },
+  {
+    "idx": 1221,
+    "src": "Boy! Girl! Time for bed.",
+    "tr": "Trai! Gái! Đến giờ đi ngủ rồi."
+  },
+  {
+    "idx": 1222,
+    "src": "But Tom's telling a story.",
+    "tr": "Nhưng bố Tom đang kể chuyện."
+  },
+  {
+    "idx": 1223,
+    "src": "-Mal, let me just-- We're almost done. -I'm not gonna say it again. Come on.",
+    "tr": "- Mal, để anh...Sắp xong rồi. - Mẹ không nói lại đâu. Mau."
+  },
+  {
+    "idx": 1224,
+    "src": "Girl, come on.",
+    "tr": "Gái, đi nào."
+  },
+  {
+    "idx": 1225,
+    "src": "Right now.",
+    "tr": "Mau."
+  },
+  {
+    "idx": 1226,
+    "src": "Come on.",
+    "tr": "Đi nào."
+  },
+  {
+    "idx": 1227,
+    "src": "Right now.",
+    "tr": "Ngay lập tức."
+  },
+  {
+    "idx": 1228,
+    "src": "Bed!",
+    "tr": "Đi ngủ!"
+  },
+  {
+    "idx": 1229,
+    "src": "- What are you doing? -What are you doing?",
+    "tr": "- Anh làm gì vậy? - Em làm gì thế?"
+  },
+  {
+    "idx": 1230,
+    "src": "Now they think they're gonna go outside and climb trees with all these new kids",
+    "tr": "Giờ chúng nghĩ chúng sẽ ra ngoài trèo cây cùng bạn mới"
+  },
+  {
+    "idx": 1231,
+    "src": "-and see butterflies and flowers! -It's a story.",
+    "tr": "- và ngắm hoa bắt bướm! - Là câu chuyện thôi."
+  },
+  {
+    "idx": 1232,
+    "src": "It's not a story. It's a lie.",
+    "tr": "Không phải câu chuyện. Mà là dối trá."
+  },
+  {
+    "idx": 1233,
+    "src": "Because they'll never climb trees, they are never gonna make new friends.",
+    "tr": "Vì chúng sẽ chả bao giờ trèo cây hay có bạn mới."
+  },
+  {
+    "idx": 1234,
+    "src": "-Why make them believe that? -They have to believe in something.",
+    "tr": "- Sao lại khiến chúng tin thế? - Chúng phải tin vào gì đó."
+  },
+  {
+    "idx": 1235,
+    "src": "What is this for if they don't have anything to believe in?",
+    "tr": "Sống để làm gì nếu không có niềm tin?"
+  },
+  {
+    "idx": 1236,
+    "src": "-So that they survive! -Surviving is not living.",
+    "tr": "- Để tồn tại! - Tồn tại không phải là sống."
+  },
+  {
+    "idx": 1237,
+    "src": "They're gonna die if they listen to you!",
+    "tr": "Chúng sẽ chết nếu nghe lời anh!"
+  },
+  {
+    "idx": 1238,
+    "src": "Life is more than just what is. It's what could be. What you could make it.",
+    "tr": "Cuộc sống hơn thế. Nó là những gì có thể xảy ra. Có thể thực hiện."
+  },
+  {
+    "idx": 1239,
+    "src": "You need to promise them dreams that may never come true.",
+    "tr": "Ta cần hứa với chúng những giấc mơ viển vông."
+  },
+  {
+    "idx": 1240,
+    "src": "You need to love them knowing that you may lose them at any second.",
+    "tr": "Hãy yêu chúng khi biết ta có thể mất chúng bất cứ lúc nào, được chứ?"
+  },
+  {
+    "idx": 1241,
+    "src": "They deserve dreams. They deserve love. They deserve hope. They deserve a mother.",
+    "tr": "Chúng đáng được ước mơ, yêu thương, hy vọng. Chúng xứng đáng có mẹ."
+  },
+  {
+    "idx": 1242,
+    "src": "They deserve a mother.",
+    "tr": "Chúng xứng đáng có một bà mẹ."
+  },
+  {
+    "idx": 1243,
+    "src": "You haven't given them names, Mal. Their names are Boy and Girl!",
+    "tr": "Em chưa đặt tên cho chúng. Em gọi chúng là Trai và Gái!"
+  },
+  {
+    "idx": 1244,
+    "src": "Think about that.",
+    "tr": "Nghĩ mà xem."
+  },
+  {
+    "idx": 1245,
+    "src": "Every single decision I have made has been for them.",
+    "tr": "Mọi quyết định của em đều là vì chúng."
+  },
+  {
+    "idx": 1246,
+    "src": "Every single one.",
+    "tr": "Từng quyết định một."
+  },
+  {
+    "idx": 1247,
+    "src": "You know what I saw?",
+    "tr": "Em biết anh đã thấy gi không?"
+  },
+  {
+    "idx": 1248,
+    "src": "At the top of the tree?",
+    "tr": "Ở trên ngọn cây ấy?"
+  },
+  {
+    "idx": 1249,
+    "src": "I saw a nest.",
+    "tr": "Anh thấy một tổ chim."
+  },
+  {
+    "idx": 1250,
+    "src": "With five birds.",
+    "tr": "Có năm con chim."
+  },
+  {
+    "idx": 1251,
+    "src": "Sitting on the top branch.",
+    "tr": "Ngự trên cành cây cao nhất."
+  },
+  {
+    "idx": 1252,
+    "src": "And then they just flew away.",
+    "tr": "Rồi chúng bay đi."
+  },
+  {
+    "idx": 1253,
+    "src": "Got it. Got it. Sit. Sit!",
+    "tr": "Được rồi. Ngồi xuống!"
+  },
+  {
+    "idx": 1254,
+    "src": "It's safe. Come in.",
+    "tr": "An toàn rồi. Vào đi."
+  },
+  {
+    "idx": 1255,
+    "src": "Wow.",
+    "tr": "Chà."
+  },
+  {
+    "idx": 1256,
+    "src": "No, you did not.",
+    "tr": "Không thể nào."
+  },
+  {
+    "idx": 1257,
+    "src": "-They're probably stale. -Yeah.",
+    "tr": "- Chúng có thể đã hỏng. - Ừ."
+  },
+  {
+    "idx": 1258,
+    "src": "Come here.",
+    "tr": "Lại đây."
+  },
+  {
+    "idx": 1259,
+    "src": "Just how I like 'em.",
+    "tr": "Đúng kiểu anh thích."
+  },
+  {
+    "idx": 1260,
+    "src": "I'm sorry.",
+    "tr": "Em xin lỗi."
+  },
+  {
+    "idx": 1261,
+    "src": "-Sorry. -Me too.",
+    "tr": "- Xin lỗi. - Anh cũng vậy."
+  },
+  {
+    "idx": 1262,
+    "src": "Come here.",
+    "tr": "Lại đây."
+  },
+  {
+    "idx": 1263,
+    "src": "Kids.",
+    "tr": "Các con."
+  },
+  {
+    "idx": 1264,
+    "src": "This is strawberry.",
+    "tr": "Đây là dâu tây."
+  },
+  {
+    "idx": 1265,
+    "src": "This is what strawberry tastes like.",
+    "tr": "Vị dâu tây là như thế đó."
+  },
+  {
+    "idx": 1266,
+    "src": "-What's that? -Quiet.",
+    "tr": "- Gì thế ạ? - Im lặng."
+  },
+  {
+    "idx": 1267,
+    "src": "Shh.",
+    "tr": "Suỵt."
+  },
+  {
+    "idx": 1268,
+    "src": "Anybody home?",
+    "tr": "Có ai ở nhà không?"
+  },
+  {
+    "idx": 1269,
+    "src": "Take the kids out the back. I'll distract them.",
+    "tr": "Đưa bọn trẻ ra đằng sau, anh sẽ đánh lạc hướng."
+  },
+  {
+    "idx": 1270,
+    "src": "If I'm not home in 15 minutes, you take the kids to the boat and you go.",
+    "tr": "15 phút nữa mà anh chưa về, thì đưa bọn trẻ ra thuyền và rời đi."
+  },
+  {
+    "idx": 1271,
+    "src": "-I'm not leaving you! -Mal.",
+    "tr": "- Em sẽ không bỏ anh lại! - Mal."
+  },
+  {
+    "idx": 1272,
+    "src": "-No, I'm not leaving you. -Listen to me.",
+    "tr": "- Em sẽ không bỏ anh. - Nghe này."
+  },
+  {
+    "idx": 1273,
+    "src": "I love you so much.",
+    "tr": "Anh yêu em nhiều lắm."
+  },
+  {
+    "idx": 1274,
+    "src": "I love you. Go.",
+    "tr": "Anh yêu em. Đi đi."
+  },
+  {
+    "idx": 1275,
+    "src": "-No! -Go. Please go.",
+    "tr": "- Không! - Đi đi. Làm ơn đi đi."
+  },
+  {
+    "idx": 1276,
+    "src": "Be good. Go.",
+    "tr": "Ngoan nhé. Đi đi."
+  },
+  {
+    "idx": 1277,
+    "src": "Go!",
+    "tr": "Đi mau đi!"
+  },
+  {
+    "idx": 1278,
+    "src": "I'm coming out!",
+    "tr": "Tôi ra đây!"
+  },
+  {
+    "idx": 1279,
+    "src": "- Hey there, friend. -Can I help you?",
+    "tr": "- Chào anh bạn. - Tôi giúp được gì không?"
+  },
+  {
+    "idx": 1280,
+    "src": "I don't think so, friend.",
+    "tr": "Tôi nghĩ là không."
+  },
+  {
+    "idx": 1281,
+    "src": "We can help you though.",
+    "tr": "Bọn tôi có thể giúp anh."
+  },
+  {
+    "idx": 1282,
+    "src": "No. Go!",
+    "tr": "Không. Biến đi!"
+  },
+  {
+    "idx": 1283,
+    "src": "-Take off your blindfold. -Stand back.",
+    "tr": "- Tháo bịt mắt ra. - Lùi lại."
+  },
+  {
+    "idx": 1284,
+    "src": "-Stand back! -She's not moving.",
+    "tr": "- Lùi lại! - Cô ấy sẽ đứng yên."
+  },
+  {
+    "idx": 1285,
+    "src": "Hey. Got a woman and two kids over here.",
+    "tr": "Này. Có một phụ nữ và hai đứa trẻ ở kia."
+  },
+  {
+    "idx": 1286,
+    "src": "They're coming.",
+    "tr": "Chúng đang đến."
+  },
+  {
+    "idx": 1287,
+    "src": "They won't hurt you.",
+    "tr": "Chúng không làm đau đâu."
+  },
+  {
+    "idx": 1288,
+    "src": "Fuck it. Fuck it.",
+    "tr": "Chết tiệt."
+  },
+  {
+    "idx": 1289,
+    "src": "On the contrary...",
+    "tr": "Trái lại..."
+  },
+  {
+    "idx": 1290,
+    "src": "it's a beautiful thing, friend.",
+    "tr": "nó còn xinh đẹp nữa, anh bạn à."
+  },
+  {
+    "idx": 1291,
+    "src": "Listen to me. I'm only gonna say this once.",
+    "tr": "Nghe mẹ đây. Mẹ nói một lần thôi."
+  },
+  {
+    "idx": 1292,
+    "src": "We are going on the trip now. It's going to be rough.",
+    "tr": "Chúng ta sẽ có một chuyến đi. Nó sẽ rất gian nan."
+  },
+  {
+    "idx": 1293,
+    "src": "You have to do every single thing I say or we will not make it.",
+    "tr": "Phải nghe theo mẹ không thì ta sẽ không đến được."
+  },
+  {
+    "idx": 1294,
+    "src": "Understand?",
+    "tr": "Các con hiểu chưa?"
+  },
+  {
+    "idx": 1295,
+    "src": "Where's Tom?",
+    "tr": "Bố Tom đâu rồi ạ?"
+  },
+  {
+    "idx": 1296,
+    "src": "He's not coming.",
+    "tr": "Bố sẽ không đi."
+  },
+  {
+    "idx": 1297,
+    "src": "It's time. It's time. It's time.",
+    "tr": "Đến lúc rồi."
+  },
+  {
+    "idx": 1298,
+    "src": "You remember the rapids?",
+    "tr": "Còn nhớ con ghềnh chứ?"
+  },
+  {
+    "idx": 1299,
+    "src": "Remember I told you about the rapids?",
+    "tr": "Mẹ đã kể về nó, nhớ chứ?"
+  },
+  {
+    "idx": 1300,
+    "src": "Well, they're close.",
+    "tr": "Sắp gặp nó rồi."
+  },
+  {
+    "idx": 1301,
+    "src": "It is very dangerous and there's only one way for me to navigate through them.",
+    "tr": "Nó rất nguy hiểm và chỉ có một cách để mẹ chèo qua chúng."
+  },
+  {
+    "idx": 1302,
+    "src": "Somebody has to look.",
+    "tr": "Một đứa phải nhìn."
+  },
+  {
+    "idx": 1303,
+    "src": "-I'll look. -No. I will decide! Okay? I will decide.",
+    "tr": "- Để con. - Không. Mẹ sẽ quyết định! Được chứ?"
+  },
+  {
+    "idx": 1304,
+    "src": "Just give me-- Just give me a second.",
+    "tr": "Đợi mẹ chút."
+  },
+  {
+    "idx": 1305,
+    "src": "I'll do it.",
+    "tr": "Con sẽ làm."
+  },
+  {
+    "idx": 1306,
+    "src": "I love you so much.",
+    "tr": "Anh yêu em nhiều lắm."
+  },
+  {
+    "idx": 1307,
+    "src": "Nobody's looking.",
+    "tr": "Không ai phải nhìn."
+  },
+  {
+    "idx": 1308,
+    "src": "Okay, nobody's looking.",
+    "tr": "Sẽ không ai phải nhìn."
+  },
+  {
+    "idx": 1309,
+    "src": "Okay?",
+    "tr": "Được chứ?"
+  },
+  {
+    "idx": 1310,
+    "src": "Do your eyes. Let's do eyes.",
+    "tr": "Bịt mắt. Bịt mắt lại nào."
+  },
+  {
+    "idx": 1311,
+    "src": "Come on. Get on your knees. Stay down low. Hold on tight.",
+    "tr": "Nào. Quỳ xuống. Cúi thấp xuống. Bám chắc vào."
+  },
+  {
+    "idx": 1312,
+    "src": "Don't move. Hold tight.",
+    "tr": "Không nhúc nhích. Bám chắc."
+  },
+  {
+    "idx": 1313,
+    "src": "Hold tight. Don't let go. We're gonna be okay.",
+    "tr": "Bám chắc. Đừng buông ra. Chúng ta sẽ ổn thôi."
+  },
+  {
+    "idx": 1314,
+    "src": "Hold on!",
+    "tr": "Bám chắc!"
+  },
+  {
+    "idx": 1315,
+    "src": "Please hold on. Hold on!",
+    "tr": "Làm ơn bám chắc vào."
+  },
+  {
+    "idx": 1316,
+    "src": "Ah!",
+    "tr": "À!"
+  },
+  {
+    "idx": 1317,
+    "src": "Ah!",
+    "tr": "À!"
+  },
+  {
+    "idx": 1318,
+    "src": "Girl! Boy!",
+    "tr": "Gái! Trai!"
+  },
+  {
+    "idx": 1319,
+    "src": "Girl! Boy!",
+    "tr": "Gái! Trai!"
+  },
+  {
+    "idx": 1320,
+    "src": "Girl! Boy! Boy?",
+    "tr": "Gái! Trai!"
+  },
+  {
+    "idx": 1321,
+    "src": "Girl!",
+    "tr": "Gái!"
+  },
+  {
+    "idx": 1322,
+    "src": "Malorie.",
+    "tr": "Mẹ Malorie."
+  },
+  {
+    "idx": 1323,
+    "src": "Boy!",
+    "tr": "Trai!"
+  },
+  {
+    "idx": 1324,
+    "src": "-Keep calling me! - Help!",
+    "tr": "- Cứ gọi mẹ đi! - Cứu con!"
+  },
+  {
+    "idx": 1325,
+    "src": "- Malorie. -Keep calling me.",
+    "tr": "- Mẹ Malorie. - Cứ gọi mẹ đi."
+  },
+  {
+    "idx": 1326,
+    "src": "Malorie!",
+    "tr": "Mẹ Malorie!"
+  },
+  {
+    "idx": 1327,
+    "src": "-I'm right here. -Malorie!",
+    "tr": "- Mẹ đây. - Mẹ Malorie!"
+  },
+  {
+    "idx": 1328,
+    "src": "-I'm coming. Where are you? -Malorie.",
+    "tr": "- Mẹ đến đây. Con đang ở đâu? - Malorie."
+  },
+  {
+    "idx": 1329,
+    "src": "-Where's Girl? Girl? Girl? -",
+    "tr": "Gái đâu? Gái ơi?"
+  },
+  {
+    "idx": 1330,
+    "src": "-Keep ringing. I hear you. Keep ringing. -",
+    "tr": "Rung tiếp đi. Mẹ nghe thấy rồi."
+  },
+  {
+    "idx": 1331,
+    "src": "Keep ringing, Girl.",
+    "tr": "Rung tiếp đi, Gái."
+  },
+  {
+    "idx": 1332,
+    "src": "Keep ringing. Keep ringing.",
+    "tr": "Tiếp tục rung chuông đi."
+  },
+  {
+    "idx": 1333,
+    "src": "Good girl.",
+    "tr": "Giỏi lắm."
+  },
+  {
+    "idx": 1334,
+    "src": "Okay. Good job. Get up. Stand up.",
+    "tr": "Được rồi. Con làm tốt lắm. Đứng dậy nào."
+  },
+  {
+    "idx": 1335,
+    "src": "Oh, good. Good, good, good.",
+    "tr": "Ồ, tốt. Tốt, tốt, tốt."
+  },
+  {
+    "idx": 1336,
+    "src": "Good girl. Okay. Do you guys hear those birds?",
+    "tr": "Giỏi lắm. Rồi. Các con nghe thấy tiếng chim chứ?"
+  },
+  {
+    "idx": 1337,
+    "src": "That's where we're headed. We just follow that sound.",
+    "tr": "Ta sẽ đến chỗ đó. Ta sẽ đi theo tiếng chim."
+  },
+  {
+    "idx": 1338,
+    "src": "- -Stay behind me.",
+    "tr": "Theo sau mẹ."
+  },
+  {
+    "idx": 1339,
+    "src": "Psst.",
+    "tr": ""
+  },
+  {
+    "idx": 1340,
+    "src": "Dumb-dumb. Hey, dumb-dumb.",
+    "tr": "Ngẩn ngơ. Này, ngẩn ngơ."
+  },
+  {
+    "idx": 1341,
+    "src": "Open your eyes, Malorie. Dummy. I'm right here.",
+    "tr": "Mở mắt ra đi. Malorie. Đồ ngốc. Em ở ngay đây."
+  },
+  {
+    "idx": 1342,
+    "src": "No, no, no, no, no.",
+    "tr": "Không."
+  },
+  {
+    "idx": 1343,
+    "src": "No, you're not.",
+    "tr": "Không đâu."
+  },
+  {
+    "idx": 1344,
+    "src": "No, no, no. No, no, no.",
+    "tr": "Không."
+  },
+  {
+    "idx": 1345,
+    "src": "Malorie, look at me.",
+    "tr": "Malorie, nhìn anh này."
+  },
+  {
+    "idx": 1346,
+    "src": "Look at me. Malorie, look at me.",
+    "tr": "Nhìn anh này. Malorie, nhìn anh này."
+  },
+  {
+    "idx": 1347,
+    "src": "-Malorie, look at me. -It's not real. It's not real.",
+    "tr": "- Malorie, nhìn anh này. - Nó không phải thật."
+  },
+  {
+    "idx": 1348,
+    "src": "It's not real. It's not real. it's not real.",
+    "tr": "Nó không có thật. Nó không có thật. nó không có thật."
+  },
+  {
+    "idx": 1349,
+    "src": "- Malorie? - Malorie?",
+    "tr": "- Mẹ Malorie? - Mẹ Malorie?"
+  },
+  {
+    "idx": 1350,
+    "src": "Malorie?",
+    "tr": "Mẹ Malorie?"
+  },
+  {
+    "idx": 1351,
+    "src": "Malorie?",
+    "tr": "Mẹ Malorie?"
+  },
+  {
+    "idx": 1352,
+    "src": "Malorie. Malorie.",
+    "tr": "Malorie."
+  },
+  {
+    "idx": 1353,
+    "src": "Look at me, Malorie.",
+    "tr": "Malorie. Nhìn em này, Malorie."
+  },
+  {
+    "idx": 1354,
+    "src": "-Boy. Girl. - Malorie.",
+    "tr": "- Trai. Gái. - Malorie."
+  },
+  {
+    "idx": 1355,
+    "src": "Don't move. Stay right where you are!",
+    "tr": "Đừng đi đâu. Ở yên đó!"
+  },
+  {
+    "idx": 1356,
+    "src": "Open your eyes.",
+    "tr": "Mở mắt ra đi."
+  },
+  {
+    "idx": 1357,
+    "src": "Open your eyes.",
+    "tr": "Mở mắt ra đi."
+  },
+  {
+    "idx": 1358,
+    "src": "Malorie, open your eyes.",
+    "tr": "Malorie, mở mắt ra đi."
+  },
+  {
+    "idx": 1359,
+    "src": "Boy. Girl. Where are you?",
+    "tr": "Trai. Gái. Các con đâu rồi?"
+  },
+  {
+    "idx": 1360,
+    "src": "Come with me. Look at me.",
+    "tr": "Đi với mẹ nào. Nhìn mẹ này."
+  },
+  {
+    "idx": 1361,
+    "src": "I need you. Just look at me.",
+    "tr": "Mẹ cần con. Nhìn mẹ đi này."
+  },
+  {
+    "idx": 1362,
+    "src": "Can I really take off my blindfold?",
+    "tr": "Con được tháo bịt mắt rồi ư?"
+  },
+  {
+    "idx": 1363,
+    "src": "- Boy! - It's safe?",
+    "tr": "- Trai! - An toàn rồi ạ?"
+  },
+  {
+    "idx": 1364,
+    "src": "No, that's not me.",
+    "tr": "Đó không phải mẹ."
+  },
+  {
+    "idx": 1365,
+    "src": "No, no, no. Keep your blindfold on.",
+    "tr": "Không. Đừng tháo bịt mắt."
+  },
+  {
+    "idx": 1366,
+    "src": "Boy, that's not real.",
+    "tr": "Trai, đó không phải thật."
+  },
+  {
+    "idx": 1367,
+    "src": "Keep your blindfold on. Listen to me.",
+    "tr": "Cứ đeo bịt mắt đi. Hãy nghe mẹ."
+  },
+  {
+    "idx": 1368,
+    "src": "Listen to my voice! This is my voice!",
+    "tr": "Hãy nghe giọng mẹ, đây là giọng mẹ!"
+  },
+  {
+    "idx": 1369,
+    "src": "Girl, come with me. Look at me.",
+    "tr": "Gái, đi với mẹ nào. Nhìn mẹ này."
+  },
+  {
+    "idx": 1370,
+    "src": "Take the blindfold off. You can look at me.",
+    "tr": "Bỏ bịt mắt ra đi. Con nhìn mẹ được rồi."
+  },
+  {
+    "idx": 1371,
+    "src": "Isn't it dangerous if I look?",
+    "tr": "Chả phải sẽ nguy hiểm nếu con nhìn ư?"
+  },
+  {
+    "idx": 1372,
+    "src": "No. No, I'm right here. I'm right here! Do not take off your blindfold!",
+    "tr": "Không, mẹ ở đây. Đừng bỏ bịt mắt xuống."
+  },
+  {
+    "idx": 1373,
+    "src": "Please listen to me!",
+    "tr": "Hãy lắng nghe mẹ!"
+  },
+  {
+    "idx": 1374,
+    "src": "- Malorie. -What? No.",
+    "tr": "- Malorie. - Cái gì? Không."
+  },
+  {
+    "idx": 1375,
+    "src": "-Please open your eyes. -No. Girl, call out to me.",
+    "tr": "- Chị mở mắt ra đi. - Không. Gái, gọi mẹ đi."
+  },
+  {
+    "idx": 1376,
+    "src": "-It's just beautiful. -Call out to me, please. Where are you?",
+    "tr": "- Nó đẹp lắm. - Gọi mẹ đi, làm ơn. Con đang ở đâu?"
+  },
+  {
+    "idx": 1377,
+    "src": "Boy. Girl. Where are you? Don't take my children.",
+    "tr": "Trai. Gái. Các con đang ở đâu? Đừng bắt con tôi."
+  },
+  {
+    "idx": 1378,
+    "src": "Do not take my children!",
+    "tr": "Đừng có bắt con tôi!"
+  },
+  {
+    "idx": 1379,
+    "src": "-Oh, baby, keep ringing. Keep ringing. -",
+    "tr": "Con yêu, rung tiếp đi."
+  },
+  {
+    "idx": 1380,
+    "src": "Keep ringing, baby. I'm coming. Keep ringing.",
+    "tr": "Rung tiếp đi. Mẹ đến đây. Cứ rung đi."
+  },
+  {
+    "idx": 1381,
+    "src": "Come on, keep ringing. Keep ringing.",
+    "tr": "Nào. Rung tiếp đi."
+  },
+  {
+    "idx": 1382,
+    "src": "Oh, my God. I've got you.",
+    "tr": "Chúa ơi. Tìm được con rồi."
+  },
+  {
+    "idx": 1383,
+    "src": "I've got you. We're good. Where's Girl? Where's Girl? Where's Girl?",
+    "tr": "Ổn cả. Chúng ta ổn. Gái đâu?"
+  },
+  {
+    "idx": 1384,
+    "src": "Girl. Girl! Girl!",
+    "tr": "Gái ơi. Gái!"
+  },
+  {
+    "idx": 1385,
+    "src": "Where's Girl?",
+    "tr": "Gái đâu?"
+  },
+  {
+    "idx": 1386,
+    "src": "She's scared of you.",
+    "tr": "Em ấy sợ mẹ."
+  },
+  {
+    "idx": 1387,
+    "src": "What?",
+    "tr": "Cái gì?"
+  },
+  {
+    "idx": 1388,
+    "src": "She's scared of you.",
+    "tr": "Em ấy sợ mẹ."
+  },
+  {
+    "idx": 1389,
+    "src": "It's okay.",
+    "tr": "Không sao đâu."
+  },
+  {
+    "idx": 1390,
+    "src": "Uh...",
+    "tr": "Ờ..."
+  },
+  {
+    "idx": 1391,
+    "src": "Oh, I'm so sorry.",
+    "tr": "Mẹ rất xin lỗi."
+  },
+  {
+    "idx": 1392,
+    "src": "I'm so sorry, sweet girl. I'm so sorry.",
+    "tr": "Mẹ xin lỗi, con gái yêu. Mẹ rất xin lỗi."
+  },
+  {
+    "idx": 1393,
+    "src": "I was wrong. I shouldn't have been so harsh.",
+    "tr": "Mẹ đã sai. Mẹ không nên gay gắt thế."
+  },
+  {
+    "idx": 1394,
+    "src": "I shouldn't have stopped you from playing.",
+    "tr": "Mẹ không nên ngăn cấm con chơi đùa."
+  },
+  {
+    "idx": 1395,
+    "src": "I shouldn't have ended Tom's story because it wasn't finished.",
+    "tr": "Mẹ không nên dừng câu chuyện của Tom vì nó chưa kết thúc."
+  },
+  {
+    "idx": 1396,
+    "src": "When he climbed to the very top of that giant oak tree,",
+    "tr": "Khi bố con leo lên ngọn cây sồi khổng lồ ấy,"
+  },
+  {
+    "idx": 1397,
+    "src": "he saw the most beautiful things.",
+    "tr": "bố đã thấy những thứ mĩ lệ nhất."
+  },
+  {
+    "idx": 1398,
+    "src": "He saw hundreds of children playing games.",
+    "tr": "Bố con đã thấy hàng trăm trẻ con nô đùa."
+  },
+  {
+    "idx": 1399,
+    "src": "Hundreds.",
+    "tr": "Hàng trăm đấy."
+  },
+  {
+    "idx": 1400,
+    "src": "And he saw birds...",
+    "tr": "Rồi bố thấy những con chim..."
+  },
+  {
+    "idx": 1401,
+    "src": "all different colored birds,",
+    "tr": "đủ mọi màu sắc"
+  },
+  {
+    "idx": 1402,
+    "src": "and... and he saw us.",
+    "tr": "rồi bố thấy chúng ta."
+  },
+  {
+    "idx": 1403,
+    "src": "He saw us from the very top.",
+    "tr": "Bố thấy chúng ta từ trên cao."
+  },
+  {
+    "idx": 1404,
+    "src": "He saw us together, and we have to be together.",
+    "tr": "Bố thấy chúng ta ở bên nhau, và chúng ta phải ở bên nhau"
+  },
+  {
+    "idx": 1405,
+    "src": "And it's not just a story.",
+    "tr": "và đó không chỉ là câu chuyện."
+  },
+  {
+    "idx": 1406,
+    "src": "It's not, because I have so much I want to show you.",
+    "tr": "Không hề, vì mẹ có rất nhiều thứ muốn cho con xem."
+  },
+  {
+    "idx": 1407,
+    "src": "I have so much I want you to see. Okay?",
+    "tr": "Mẹ có nhiều thứ muốn con thấy. Được chứ?"
+  },
+  {
+    "idx": 1408,
+    "src": "But we have to do it together, okay?",
+    "tr": "Nhưng chúng ta phải làm cùng nhau, được chứ?"
+  },
+  {
+    "idx": 1409,
+    "src": "So I just need you to come to me right now, okay? Please?",
+    "tr": "Mẹ chỉ cần con đến chỗ mẹ ngay bây giờ, được chứ? Xin con đấy?"
+  },
+  {
+    "idx": 1410,
+    "src": "Just come to me.",
+    "tr": "Hãy đến chỗ mẹ."
+  },
+  {
+    "idx": 1411,
+    "src": "Baby, come to me, okay?",
+    "tr": "Con yêu, lại đây đi, được chứ?"
+  },
+  {
+    "idx": 1412,
+    "src": "Oh! Ah.",
+    "tr": "Ồ! À."
+  },
+  {
+    "idx": 1413,
+    "src": "I love you so much. I love you so much. I love you so much.",
+    "tr": "Mẹ yêu các con nhiều lắm."
+  },
+  {
+    "idx": 1414,
+    "src": "I love you so much.",
+    "tr": "Mẹ yêu các con nhiều lắm."
+  },
+  {
+    "idx": 1415,
+    "src": "We need to find the birds, okay? Find the birds.",
+    "tr": "Chúng ta phải đi tìm lũ chim, được chứ? Hãy tìm chúng."
+  },
+  {
+    "idx": 1416,
+    "src": "I want you to listen for the birds, okay?",
+    "tr": "Hãy lắng nghe tiếng chim, nhé?"
+  },
+  {
+    "idx": 1417,
+    "src": "Listen for the birds.",
+    "tr": "Lắng nghe tiếng chim."
+  },
+  {
+    "idx": 1418,
+    "src": "Okay, listen for the birds.",
+    "tr": "Rồi, nghe tiếng chim đi."
+  },
+  {
+    "idx": 1419,
+    "src": "Listen for the birds. Just listen for the birds.",
+    "tr": "Lắng nghe tiếng chim. Chỉ lắng nghe chúng thôi."
+  },
+  {
+    "idx": 1420,
+    "src": "- Malorie. -",
+    "tr": "Malorie!"
+  },
+  {
+    "idx": 1421,
+    "src": "Malorie.",
+    "tr": "Malorie!"
+  },
+  {
+    "idx": 1422,
+    "src": "Be quiet. Quiet. Quiet. Quiet.",
+    "tr": "Im lặng. Im lặng."
+  },
+  {
+    "idx": 1423,
+    "src": "Malorie, I know you're scared, but it's me.",
+    "tr": "Anh biết em sợ, nhưng anh đây."
+  },
+  {
+    "idx": 1424,
+    "src": "Please. Where are you, Mal? I need help!",
+    "tr": "Làm ơn. Em đang ở đâu, Mal? Anh cần giúp!"
+  },
+  {
+    "idx": 1425,
+    "src": "Just take a peek and find me.",
+    "tr": "Hé mắt ra nhìn và tìm anh đi."
+  },
+  {
+    "idx": 1426,
+    "src": "Come on.",
+    "tr": "Đi nào."
+  },
+  {
+    "idx": 1427,
+    "src": "Come on.",
+    "tr": "Nhanh lên."
+  },
+  {
+    "idx": 1428,
+    "src": "Go to the birds. Where are the birds?",
+    "tr": "Tới chỗ lũ chim. Chúng ở đâu?"
+  },
+  {
+    "idx": 1429,
+    "src": "Where are the birds? The birds. Where are the birds?",
+    "tr": "Lũ chim ở đâu? Lũ chim. Chúng ở đâu?"
+  },
+  {
+    "idx": 1430,
+    "src": "That way.",
+    "tr": "Hướng đó."
+  },
+  {
+    "idx": 1431,
+    "src": "I can't hear the birds! I can't hear the birds!",
+    "tr": "Mẹ không nghe thấy tiếng chim."
+  },
+  {
+    "idx": 1432,
+    "src": "It's too loud. It's too noisy!",
+    "tr": "Tiếng to và ồn quá."
+  },
+  {
+    "idx": 1433,
+    "src": "Malorie! It's too loud!",
+    "tr": "Mẹ Malorie! Ồn quá."
+  },
+  {
+    "idx": 1434,
+    "src": "This way!",
+    "tr": "Hướng này!"
+  },
+  {
+    "idx": 1435,
+    "src": "Step. Step.",
+    "tr": "Bước lên nào. Bước lên."
+  },
+  {
+    "idx": 1436,
+    "src": "Hello! Hello! Hello!",
+    "tr": "Xin chào! Xin chào!"
+  },
+  {
+    "idx": 1437,
+    "src": "Open the door. Please open the door!",
+    "tr": "Mở cửa ra. Làm ơn hãy mở cửa!"
+  },
+  {
+    "idx": 1438,
+    "src": "My name is Malorie. I'm Malorie. I have children.",
+    "tr": "Tên tôi là Malorie. Tôi là Malorie. Tôi có trẻ con."
+  },
+  {
+    "idx": 1439,
+    "src": "Please find Rick and tell Rick we followed the river and we followed the birds.",
+    "tr": "Hãy tìm và bảo Rick là chúng tôi đi dọc con sông và theo tiếng chim."
+  },
+  {
+    "idx": 1440,
+    "src": "Malorie!",
+    "tr": "Malorie!"
+  },
+  {
+    "idx": 1441,
+    "src": "-Help! -Look at me, Malorie!",
+    "tr": "- Giúp với! - Nhìn anh đi!"
+  },
+  {
+    "idx": 1442,
+    "src": "-Please! -Look at me, Malorie!",
+    "tr": "- Làm ơn! - Nhìn anh đi, Malorie!"
+  },
+  {
+    "idx": 1443,
+    "src": "Malorie.",
+    "tr": "Mẹ Malorie!"
+  },
+  {
+    "idx": 1444,
+    "src": "Okay. Just take the children. Just take the children.",
+    "tr": "Được. Cho bọn trẻ vào cũng được."
+  },
+  {
+    "idx": 1445,
+    "src": "Take the children. They're just children. Please let my children in!",
+    "tr": "Hãy cho bọn trẻ vào, chúng là trẻ con. Xin hãy cho chúng vào!"
+  },
+  {
+    "idx": 1446,
+    "src": "-Please! Open the door! -Look at me!",
+    "tr": "- Làm ơn! Mở cửa ra! - Nhìn anh này!"
+  },
+  {
+    "idx": 1447,
+    "src": "Let me see your eyes! Let me see your eyes!",
+    "tr": "- Cho tôi xem mắt! - Được rồi."
+  },
+  {
+    "idx": 1448,
+    "src": "Okay.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 1449,
+    "src": "She's okay.",
+    "tr": "Cô ấy ổn."
+  },
+  {
+    "idx": 1450,
+    "src": "She's okay. They're all okay.",
+    "tr": "Cô ấy ổn. Họ đều không sao."
+  },
+  {
+    "idx": 1451,
+    "src": "Get Rick.",
+    "tr": "Gọi Rick đi."
+  },
+  {
+    "idx": 1452,
+    "src": "It's okay.",
+    "tr": "Ổn rồi."
+  },
+  {
+    "idx": 1453,
+    "src": "Malorie?",
+    "tr": "- Malorie? - Vâng."
+  },
+  {
+    "idx": 1454,
+    "src": "Yes.",
+    "tr": "- Malorie? - Vâng."
+  },
+  {
+    "idx": 1455,
+    "src": "I'm Rick. Come with me.",
+    "tr": "Tôi là Rick. Đi theo tôi."
+  },
+  {
+    "idx": 1456,
+    "src": "Okay.",
+    "tr": "Được."
+  },
+  {
+    "idx": 1457,
+    "src": "Right this way.",
+    "tr": "Lối này."
+  },
+  {
+    "idx": 1458,
+    "src": "You're inside and you're safe.",
+    "tr": "Cô đã ở trong và an toàn rồi."
+  },
+  {
+    "idx": 1459,
+    "src": "You can take your blindfolds off.",
+    "tr": "Bỏ bịt mắt ra được rồi."
+  },
+  {
+    "idx": 1460,
+    "src": "Come with me.",
+    "tr": "Theo tôi nào."
+  },
+  {
+    "idx": 1461,
+    "src": "The birds.",
+    "tr": "Lũ chim."
+  },
+  {
+    "idx": 1462,
+    "src": "They warn the sighted people whenever those things are around.",
+    "tr": "Chúng cảnh báo cho người có thị lực mỗi khi sinh vật đó tới gần."
+  },
+  {
+    "idx": 1463,
+    "src": "It's not much, but it's something.",
+    "tr": "Không nhiều, nhưng có còn hơn không."
+  },
+  {
+    "idx": 1464,
+    "src": "I'm going to get you some dry clothes.",
+    "tr": "Tôi sẽ lấy cho cô ít quần áo khô."
+  },
+  {
+    "idx": 1465,
+    "src": "Hey.",
+    "tr": "Này."
+  },
+  {
+    "idx": 1466,
+    "src": "What do you guys say we let the birds go and be with their friends?",
+    "tr": "Các con thấy sao nếu mẹ thả lũ chim ra cho chúng chơi với bạn?"
+  },
+  {
+    "idx": 1467,
+    "src": "Shall we do that?",
+    "tr": "Làm thế nhé?"
+  },
+  {
+    "idx": 1468,
+    "src": "Okay.",
+    "tr": "Được rồi."
+  },
+  {
+    "idx": 1469,
+    "src": "Malorie?",
+    "tr": "Malorie?"
+  },
+  {
+    "idx": 1470,
+    "src": "Malorie Hayes?",
+    "tr": "Malorie Hayes?"
+  },
+  {
+    "idx": 1471,
+    "src": "Dr. Lapham.",
+    "tr": "Bác sĩ Lapham."
+  },
+  {
+    "idx": 1472,
+    "src": "And what are your names?",
+    "tr": "Các cháu tên gì nào?"
+  },
+  {
+    "idx": 1473,
+    "src": "Girl.",
+    "tr": "Cháu là Gái."
+  },
+  {
+    "idx": 1474,
+    "src": "Boy.",
+    "tr": "Cháu là Trai."
+  },
+  {
+    "idx": 1475,
+    "src": "Actually...",
+    "tr": "Thật ra..."
+  },
+  {
+    "idx": 1476,
+    "src": "your name is Olympia.",
+    "tr": "tên con là Olympia."
+  },
+  {
+    "idx": 1477,
+    "src": "Yeah.",
+    "tr": "Phải."
+  },
+  {
+    "idx": 1478,
+    "src": "Named after the sweetest girl I ever met.",
+    "tr": "Đặt theo tên cô gái đáng yêu nhất mẹ từng gặp."
+  },
+  {
+    "idx": 1479,
+    "src": "And your name...",
+    "tr": "Còn tên con là..."
+  },
+  {
+    "idx": 1480,
+    "src": "Your name is Tom.",
+    "tr": "Tên con là Tom."
+  },
+  {
+    "idx": 1481,
+    "src": "Tom.",
+    "tr": "Tom."
+  },
+  {
+    "idx": 1482,
+    "src": "And I am their mother.",
+    "tr": "Còn tôi là mẹ của chúng."
+  },
+  {
+    "idx": 1483,
+    "src": "Would you like to play with the other kids?",
+    "tr": "Muốn ra chơi với các bạn khác chứ?"
+  },
+  {
+    "idx": 1484,
+    "src": "You want to go play?",
+    "tr": "Con muốn ra chơi chứ?"
+  },
+  {
+    "idx": 1485,
+    "src": "You want to go play?",
+    "tr": "Còn con?"
+  },
+  {
+    "idx": 1486,
+    "src": "Thank you. Thank you very much.",
+    "tr": "Cảm ơn. Cảm ơn rất nhiều."
+  }
+]
